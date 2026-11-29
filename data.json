@@ -1,28 +1,43 @@
 {
-  "date": "29 November 2026",
+  "date": "30 November 2026",
   "lead": {
-    "title": "Google's Ads API turns on headline overlays for new Demand Gen videos - PPC Land",
-    "deck": "Google's Ads API turns on headline overlays for new Demand Gen videos PPC Land. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRzNYcXpieG13WnVWU3Q3dU53bi01b2hCODBWdU83RW9tSDQ4R21ybDRWR1RlbEk1SXFDMnhYWUNZajZveTNLSl95OXJZSDNiNVVlOHlPZlFjeFY2aENXSzJhWm9Pb2RmeHZXUjdDeU8yVGhjenRKRjNsZlB4WENJUXNrSHNXSmlWdDFoTEdvYw?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "source": "PPC Land",
+    "title": "Canva Goes All-In on AI Agents as MCP Hits General Availability With New APIs and Canva Craft - Pragativadi",
+    "deck": "Canva Goes All-In on AI Agents as MCP Hits General Availability With New APIs and Canva Craft Pragativadi. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOGJtaG04MWNlNUt1SUZOU0RVZzFJTi1US1ZlVmRJSU5udVNRakJ3NWxoeS1peVlHcEVSSFB4MFprSXpLMVYwVDFjLTBtclZzSWY3ZFM3UW1RTEd2S2VXaVMzSW1oZTAzUU8zelFJRmJDZzJHOFllNC12RmhvUjlNeWNqZm9pWm1Zc0lNT21hU3Z3Q1dVWWFaQmFxZVpEYTVSVHlwSlV5ZGlSTDV6d1pGVVZTMmVDQWxPSkE?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "source": "Pragativadi",
     "when": "29 Nov 2026",
     "image": ""
   },
   "note": "Rolling news edition refreshed frequently. Official-source searches run first, followed by broader discovery. Search indexing and source availability can delay or omit very recent announcements; this is not a guarantee of instant or exhaustive coverage.",
   "ticker": [
+    "Canva Goes All-In on AI Agents as MCP Hits General Availability With New APIs and Canva Craft - Pragativadi",
+    "Google Ads lets new Performance Max campaigns limit Display spend at setup - PPC Land",
+    "Google Advertising and Measurement Developer Blog | Ads - Google Blog - Google",
     "Google's Ads API turns on headline overlays for new Demand Gen videos - PPC Land",
     "Use of AI agents in shopping poses problems for e-commerce platforms; here’s why - CNBC TV18",
-    "Top 10 Best Digital Marketing Agencies In Mumbai In 2027 - Inventiva",
-    "AI Shopping Agents Barely Register This Black Friday, Accounting for Just 0.4% of Transactions - BigGo Finance",
     "Google's automated campaigns break 10x more often since August, PPC lead says - PPC Land",
-    "Top 10 Best Digital Marketing Agencies In India In 2027 - Inventiva",
-    "LinkedIn says Trustpilot's lead form completions rose 229% in nine markets - PPC Land",
-    "Top 10 Best E-commerce Analytics Tools In India In 2027 - Inventiva"
+    "LinkedIn says Trustpilot's lead form completions rose 229% in nine markets - PPC Land"
   ],
   "sections": [
     {
       "name": "Google Ads",
       "stories": [
+        {
+          "title": "Google Ads lets new Performance Max campaigns limit Display spend at setup - PPC Land",
+          "summary": "Google Ads lets new Performance Max campaigns limit Display spend at setup PPC Land. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+          "source": "PPC Land",
+          "when": "29 Nov 2026",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdDJWbkhNMjI5bWtHYTdhNVdvd3I3UXFGV3FDa0JzajBZSzFjT0k0R0psYWZSOWJSM0dpRHluNjVoUzZfa25SM1JKc19od0hqT0ttVGZMSUo2ZC05TUhDTlhJUEhYQ3VMNXpLRExkdUFhU1BwOXNXX0NNRzZVOHhXZ01zby11OUx1TnpBZEUyVzhZWlYxM2hZ?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
+        {
+          "title": "Google Advertising and Measurement Developer Blog | Ads - Google Blog - Google",
+          "summary": "Google Advertising and Measurement Developer Blog | Ads - Google Blog Google. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+          "source": "Google",
+          "when": "29 Nov 2026",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sVXY5R3liQWhNVE9wYWt5VWh6V3hHcGlJOXlBeldzbUJvRzJPWXRPNXc0QlBfYWYwbXc1Z1czYUVqYXh6Yjl2MlZBbEs1dXBBc2EydmNtcDlEaTZrN2FUSk5JaldOazVBaDBrd0NqSG5KQTBL?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
         {
           "title": "Google's Ads API turns on headline overlays for new Demand Gen videos - PPC Land",
           "summary": "Google's Ads API turns on headline overlays for new Demand Gen videos PPC Land. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
@@ -133,7 +148,8 @@
           "source": "Inventiva",
           "when": "28 Nov 2026",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcHNkUlpaRUZHRWZpTVdpdWtsaUVHb19ISGIyZzdIbDlCaU5TWV9mSE1sYnJwZXhaYXJ0UFZLdTNRREV4dGQ3QkprQWViQkxMVDZNeXgzSTFGM0dMZkc1eTZwNG9ySFRvRHFpUUV6OE5lbFVGM05adDFZYXA2R1RHWWZQRDhfSHJmSTJhU0lrVnVWUVY4bUtN?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         },
         {
           "title": "Top 10 Best Digital Marketing Agencies In India In 2027 - Inventiva",
@@ -141,7 +157,8 @@
           "source": "Inventiva",
           "when": "28 Nov 2026",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRVNUZEtxLWc1ejJkYnh4cG5rWXktbjZwUmRYR2ZyV2JMUktORWFfV184WHVnZkJLbW5haUJ2MVZrVEtxeUx6dktESzFtUE4wMXh3UmpibDBscGdUYjBsOEVoTnVEN0VaV1BqNFBrQjgyQ09SLWRwOVA0MWdrZjVGbXdPN3NfZVlQYndYME5TZXBpRjVJRFE?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         },
         {
           "title": "Top 10 Best E-commerce Analytics Tools In India In 2027 - Inventiva",
@@ -149,7 +166,8 @@
           "source": "Inventiva",
           "when": "28 Nov 2026",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU0VyN1JHeHB0Y1FjYWFSSDJJa1ROVWhqejVLT2lLUHd6emdBdUJzWmd1czRuX19EMm5YRWhMX2F1elVXLWVIZDFNam1wSWhQSURJUU1lck1QNTE3cTFpSXJvaHlmLVFFM09MYnhjZU9idzl0VUhCMy0tcDk2RzVhLXR5VVE2dGcxNlRFTmRNOEhJOHJZMUE?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         }
       ]
     },
@@ -188,37 +206,9 @@
           "title": "Canva Goes All-In on AI Agents as MCP Hits General Availability With New APIs and Canva Craft - Pragativadi",
           "summary": "Canva Goes All-In on AI Agents as MCP Hits General Availability With New APIs and Canva Craft Pragativadi. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
           "source": "Pragativadi",
-          "when": "27 Nov 2026",
+          "when": "29 Nov 2026",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOGJtaG04MWNlNUt1SUZOU0RVZzFJTi1US1ZlVmRJSU5udVNRakJ3NWxoeS1peVlHcEVSSFB4MFprSXpLMVYwVDFjLTBtclZzSWY3ZFM3UW1RTEd2S2VXaVMzSW1oZTAzUU8zelFJRmJDZzJHOFllNC12RmhvUjlNeWNqZm9pWm1Zc0lNT21hU3Z3Q1dVWWFaQmFxZVpEYTVSVHlwSlV5ZGlSTDV6d1pGVVZTMmVDQWxPSkE?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
-          "status": "YTD UPDATE — carried forward because no fresh update was verified"
-        },
-        {
-          "title": "Media Mister Launches SMM Panel With AI Integration, API Automation, and Membership Rewards - Springfield News-Leader",
-          "summary": "Media Mister Launches SMM Panel With AI Integration, API Automation, and Membership Rewards Springfield News-Leader. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "Springfield News-Leader",
-          "when": "27 Nov 2026",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS0draHlNTDNqQl9QblFlUURxMzNwOXkwYTVCMGNXX0xadEpTV3FESWVNS1JRR3ZQbXZ0bVhkLVV6T2E0aDIyWkhBN2JhdHJyQXpoYm52N3NJTl9TMVUwT0lVZ1VmY2RDUjM4SXVJS3JrZC1ISENfWnpCSUpnMHVtb2FnSFg1aTNQYzFpM25GNjlZSkVvWE0ydFVRSFFNXzNOZG5KNTh6ODlLUUF5dGhLZ3htamVQRXpDT2RkZFVKOG1ZWi1KY1dzZDVSVl9HZXAxRTZvMExDVVdnNjRiZFE?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
-          "status": "YTD UPDATE — carried forward because no fresh update was verified"
-        },
-        {
-          "title": "10 Best Influencer Marketing APIs Compared - Influencer Marketing Hub",
-          "summary": "10 Best Influencer Marketing APIs Compared Influencer Marketing Hub. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "Influencer Marketing Hub",
-          "when": "27 Nov 2026",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53SXVNRGtEV1RwZ0h1MUlEX3ktTGxBblUwX2owejRlVnhlcWJaQXUyaDJfR1owT2c4dHMtQUZPanNGMXVLbDhDNXNYdlFCWEpfa3dvZjlGWXFWRHdRbEFtai1tU0VnMTN6eW51SjBEZzBKSXlu?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
-          "status": "YTD UPDATE — carried forward because no fresh update was verified"
-        },
-        {
-          "title": "How to use Agentic Mail in Hostinger - Hostinger",
-          "summary": "How to use Agentic Mail in Hostinger Hostinger. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "Hostinger",
-          "when": "27 Nov 2026",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGS1NYVUY0enZzQkRWNl91bnlySDBKVUJuTDYydFM4bVdQbkhmODlyNkRuTFNxb2pWaWM3Tm96S05GUEF3blI4d3VnM25SZkxUbnM3RHZrSFB6S3VHWFc1SFhxQkJkS01nM3licGhXVVFaRDAxMkd5SUFBTQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
-          "status": "YTD UPDATE — carried forward because no fresh update was verified"
+          "image": ""
         }
       ]
     },
@@ -232,14 +222,6 @@
           "when": "28 Nov 2026",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOUdGZlo0V2p1cy00STc3czBKUkdSUVNNWktRQWgyUmpVQ2ZEUTNXeXF0cGN2Z3FaV2VFemk4c2lqckQyQ05Xcmp1WVVXaXdvQ05ERXZRTFQzdzVsYWJieFhkT1BkVU5DQWtpMVJqaWhyN3dmMGdQZTQyYUJ2R192eEZUOHpOUHoxUk9PZVRfTVBjMUNEdk1DMzRnaHhsV2RNSTNTN0JhZldmcURCdFFHdjREUGJSd19FV1lpTzF6Y3ZPeGJDamfSAcsBQVVfeXFMTUNXTEQ2cGo2SFRINW94QlA3b1JlNmZIcHFmc2NpOHZtZ0ZCejZ3VmJUOTl3TVVqUTBieUk5SHp5alJPUG9SdkRRNHJlMENySlJYOGEyOTJCcmpVNmhHYmVfdmMyYmtrc25yWTlBUllQMnJSWTJVTG54SjdjeFVOb2ZTSTlYM2N2c3BRU1Nxbll3RXl3QlowRElZcGNfZFc2MUQwZWZ3dEJFUWFhVkwwcjZveXhrNWxUM1JtaVpuLWYxVV8wTlNyVHdZYlE?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
-        },
-        {
-          "title": "AI Shopping Agents Barely Register This Black Friday, Accounting for Just 0.4% of Transactions - BigGo Finance",
-          "summary": "AI Shopping Agents Barely Register This Black Friday, Accounting for Just 0.4% of Transactions BigGo Finance. For ecommerce teams, this can affect discovery, product feeds, agentic shopping, conversion paths or advertising efficiency.",
-          "source": "BigGo Finance",
-          "when": "28 Nov 2026",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWY1Z4OEZ3MUl1ZFR2dTJMZUJoeVZhX1pxSk5SUE9KQlVxZllDRXFCdzJuNXhaTEU0YWctUXVDanBZUkQ1dTNlYmM5THFKc09yc2dmZjdzLXNISzZGMDBzSEwza1R2eTJyUGlzcGVSRVNnQlowekE?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
         }
       ]
     }
@@ -249,10 +231,22 @@
     "intro": "Repeated facts are compressed so the edition highlights what each source adds beyond the common story.",
     "topics": [
       {
-        "topic": "Google's automated campaigns break 10x more often since August, PPC lead says - PPC Land",
+        "topic": "Google Ads lets new Performance Max campaigns limit Display spend at setup - PPC Land",
         "status": "Cross-source coverage",
-        "common_context": "Google's automated campaigns break 10x more often since August, PPC lead says PPC Land",
+        "common_context": "Google Ads lets new Performance Max campaigns limit Display spend at setup PPC Land",
         "unique_points": [
+          {
+            "source": "PPC Land",
+            "when": "29 Nov 2026",
+            "point": "Google Ads lets new Performance Max campaigns limit Display spend at setup PPC Land",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdDJWbkhNMjI5bWtHYTdhNVdvd3I3UXFGV3FDa0JzajBZSzFjT0k0R0psYWZSOWJSM0dpRHluNjVoUzZfa25SM1JKc19od0hqT0ttVGZMSUo2ZC05TUhDTlhJUEhYQ3VMNXpLRExkdUFhU1BwOXNXX0NNRzZVOHhXZ01zby11OUx1TnpBZEUyVzhZWlYxM2hZ?oc=5&hl=en-US&gl=US&ceid=US:en"
+          },
+          {
+            "source": "Google",
+            "when": "29 Nov 2026",
+            "point": "Google Advertising and Measurement Developer Blog | Ads - Google Blog Google",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sVXY5R3liQWhNVE9wYWt5VWh6V3hHcGlJOXlBeldzbUJvRzJPWXRPNXc0QlBfYWYwbXc1Z1czYUVqYXh6Yjl2MlZBbEs1dXBBc2EydmNtcDlEaTZrN2FUSk5JaldOazVBaDBrd0NqSG5KQTBL?oc=5&hl=en-US&gl=US&ceid=US:en"
+          },
           {
             "source": "PPC Land",
             "when": "29 Nov 2026",
@@ -264,58 +258,6 @@
             "when": "29 Nov 2026",
             "point": "Google's Ads API turns on headline overlays for new Demand Gen videos PPC Land",
             "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRzNYcXpieG13WnVWU3Q3dU53bi01b2hCODBWdU83RW9tSDQ4R21ybDRWR1RlbEk1SXFDMnhYWUNZajZveTNLSl95OXJZSDNiNVVlOHlPZlFjeFY2aENXSzJhWm9Pb2RmeHZXUjdDeU8yVGhjenRKRjNsZlB4WENJUXNrSHNXSmlWdDFoTEdvYw?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "PPC Land",
-            "when": "28 Nov 2026",
-            "point": "LinkedIn says Trustpilot's lead form completions rose 229% in nine markets PPC Land",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaS1scS1IS3V2STdBd29uS1lZQ3NrM1BXLVhfSmdNNllUZXRSSy1maTNqaTN4U1EzYkVnNTFrbEVzSC1pRHpmTnhTSENETUtnMG5ZWFZQeDNudmtEbUlLVHYyT0g5NVBSMVdIeERDcVVUTFpuSzBGOF8ya1E2d254RDVCZkh2NUNUYWc2dDRzVXlFMEFC?oc=5&hl=en-US&gl=US&ceid=US:en"
-          }
-        ],
-        "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
-      },
-      {
-        "topic": "Use of AI agents in shopping poses problems for e-commerce platforms; here’s why - CNBC TV18",
-        "status": "Cross-source coverage",
-        "common_context": "Use of AI agents in shopping poses problems for e-commerce platforms; here’s why CNBC TV18",
-        "unique_points": [
-          {
-            "source": "CNBC TV18",
-            "when": "28 Nov 2026",
-            "point": "Use of AI agents in shopping poses problems for e-commerce platforms; here’s why CNBC TV18",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOUdGZlo0V2p1cy00STc3czBKUkdSUVNNWktRQWgyUmpVQ2ZEUTNXeXF0cGN2Z3FaV2VFemk4c2lqckQyQ05Xcmp1WVVXaXdvQ05ERXZRTFQzdzVsYWJieFhkT1BkVU5DQWtpMVJqaWhyN3dmMGdQZTQyYUJ2R192eEZUOHpOUHoxUk9PZVRfTVBjMUNEdk1DMzRnaHhsV2RNSTNTN0JhZldmcURCdFFHdjREUGJSd19FV1lpTzF6Y3ZPeGJDamfSAcsBQVVfeXFMTUNXTEQ2cGo2SFRINW94QlA3b1JlNmZIcHFmc2NpOHZtZ0ZCejZ3VmJUOTl3TVVqUTBieUk5SHp5alJPUG9SdkRRNHJlMENySlJYOGEyOTJCcmpVNmhHYmVfdmMyYmtrc25yWTlBUllQMnJSWTJVTG54SjdjeFVOb2ZTSTlYM2N2c3BRU1Nxbll3RXl3QlowRElZcGNfZFc2MUQwZWZ3dEJFUWFhVkwwcjZveXhrNWxUM1JtaVpuLWYxVV8wTlNyVHdZYlE?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "BigGo Finance",
-            "when": "28 Nov 2026",
-            "point": "AI Shopping Agents Barely Register This Black Friday, Accounting for Just 0.4% of Transactions BigGo Finance",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWY1Z4OEZ3MUl1ZFR2dTJMZUJoeVZhX1pxSk5SUE9KQlVxZllDRXFCdzJuNXhaTEU0YWctUXVDanBZUkQ1dTNlYmM5THFKc09yc2dmZjdzLXNISzZGMDBzSEwza1R2eTJyUGlzcGVSRVNnQlowekE?oc=5&hl=en-US&gl=US&ceid=US:en"
-          }
-        ],
-        "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
-      },
-      {
-        "topic": "Top 10 Best E-commerce Analytics Tools In India In 2027 - Inventiva",
-        "status": "Cross-source coverage",
-        "common_context": "Top 10 Best E-commerce Analytics Tools In India In 2027 Inventiva",
-        "unique_points": [
-          {
-            "source": "Inventiva",
-            "when": "28 Nov 2026",
-            "point": "Top 10 Best E-commerce Analytics Tools In India In 2027 Inventiva",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU0VyN1JHeHB0Y1FjYWFSSDJJa1ROVWhqejVLT2lLUHd6emdBdUJzWmd1czRuX19EMm5YRWhMX2F1elVXLWVIZDFNam1wSWhQSURJUU1lck1QNTE3cTFpSXJvaHlmLVFFM09MYnhjZU9idzl0VUhCMy0tcDk2RzVhLXR5VVE2dGcxNlRFTmRNOEhJOHJZMUE?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "Inventiva",
-            "when": "28 Nov 2026",
-            "point": "Top 10 Best Digital Marketing Agencies In Mumbai In 2027 Inventiva",
-            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcHNkUlpaRUZHRWZpTVdpdWtsaUVHb19ISGIyZzdIbDlCaU5TWV9mSE1sYnJwZXhaYXJ0UFZLdTNRREV4dGQ3QkprQWViQkxMVDZNeXgzSTFGM0dMZkc1eTZwNG9ySFRvRHFpUUV6OE5lbFVGM05adDFZYXA2R1RHWWZQRDhfSHJmSTJhU0lrVnVWUVY4bUtN?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "Inventiva",
-            "when": "28 Nov 2026",
-            "point": "Top 10 Best Digital Marketing Agencies In India In 2027 Inventiva",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRVNUZEtxLWc1ejJkYnh4cG5rWXktbjZwUmRYR2ZyV2JMUktORWFfV184WHVnZkJLbW5haUJ2MVZrVEtxeUx6dktESzFtUE4wMXh3UmpibDBscGdUYjBsOEVoTnVEN0VaV1BqNFBrQjgyQ09SLWRwOVA0MWdrZjVGbXdPN3NfZVlQYndYME5TZXBpRjVJRFE?oc=5&hl=en-US&gl=US&ceid=US:en"
           }
         ],
         "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."

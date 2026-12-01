@@ -10,14 +10,14 @@
   },
   "note": "Rolling news edition refreshed frequently. Official-source searches run first, followed by broader discovery. Search indexing and source availability can delay or omit very recent announcements; this is not a guarantee of instant or exhaustive coverage.",
   "ticker": [
+    "Securing Agentic Automation: Navigating UiPath’s Agent Gateway, Platform MCP Servers, and Deterministic RPA Architecture + Video - Howl.Link",
     "ActiveCampaign Connects Active Intelligence to Google Ads via MCP - Demand Gen Report",
-    "ZooWork – AI Agent Platform, Workflow Automation & Business Tool Integrations - Quasa.io",
+    "NiceNIC Expands AI Domain MCP, Zero-Deposit API, and Global ccTLD Registration at Year 20 - EIN News",
+    "How Amazon, Kohl’s, and Walmart approach agentic commerce - Marketing Tech News",
+    "AI in Online Advertising: 5 Key Trends from November 2026 - JumpFly, Inc.",
     "Creatify turns Wix store products into AI video ads for TikTok and Reels - PPC Land",
     "Automation and more in GitHub Copilot for JetBrains - The GitHub Blog",
-    "Blastra Expands MCP Distribution Across 50+ Directories as Autonomous Agents Face Metadata Drift and Accountability Gaps + Video - Howl.Link",
-    "Edimakor V5.4.0 Update Expands AI Video Creation with Cinematic Video Mode, AI Swap, New Text, and Ad Templates - Send2Press",
-    "Update your app SDK version for Google Ads conversion measurement - Google Help",
-    "Google Ads lets new Performance Max campaigns limit Display spend at setup - PPC Land"
+    "Edimakor V5.4.0 Update Expands AI Video Creation with Cinematic Video Mode, AI Swap, New Text, and Ad Templates - Send2Press"
   ],
   "sections": [
     {
@@ -28,15 +28,15 @@
           "summary": "Update your app SDK version for Google Ads conversion measurement Google Help. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
           "source": "Google Help",
           "when": "30 Nov 2026",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13UEx4bHgyX3JBTnN5MHIyaVRHU2I1WkxDX1J5bjdXME55QmJBenluTmxaNXpMUzdweTZjZGZ1cUFSSDBBY09xVWN0U1VNaDhXdktyNFA3YjFCUXh3cVo1aFFMWUVaNk8tUktmY2RYcw?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdHh3TTlBYy1IRkZjRS1UR1JySEhxc3dJZU0wUDRWZ3U0cE9WbGUwSnpCWVpqNXlmRVRMUjVsZGotdmV4Q1NrTEtaVHFfMnVjLWExQXlKYzJQQk1yT2tfV1lsNE55eHdhZXpEU0xSSnVhU1RkOWxTbi1JS2c5TzhmX29Gc1MwbDc2TGc?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         },
         {
-          "title": "Google Ads lets new Performance Max campaigns limit Display spend at setup - PPC Land",
-          "summary": "Google Ads lets new Performance Max campaigns limit Display spend at setup PPC Land. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
-          "source": "PPC Land",
-          "when": "29 Nov 2026",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdDJWbkhNMjI5bWtHYTdhNVdvd3I3UXFGV3FDa0JzajBZSzFjT0k0R0psYWZSOWJSM0dpRHluNjVoUzZfa25SM1JKc19od0hqT0ttVGZMSUo2ZC05TUhDTlhJUEhYQ3VMNXpLRExkdUFhU1BwOXNXX0NNRzZVOHhXZ01zby11OUx1TnpBZEUyVzhZWlYxM2hZ?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "title": "Please update your “GST/HST Registration Number” or you may be subject to higher taxes. - Google Help",
+          "summary": "Please update your “GST/HST Registration Number” or you may be subject to higher taxes. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+          "source": "Google Help",
+          "when": "1 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQlhJYWtSY2x6NDB5QWo3bjlqVWdoNFp6Q2RHelVoRW1jNTNNZmhuMzFOOGp1OFNTVl9kQzVjb1BzZUhDQ0JvM0FCc3Y3Z19MRzVJNnU1Rl96alIxd1dwUFlQaUVqcXJaSDhZTTV2NUtrcWtQcjNGM1lSRzBQQWZkWlkwS2ZMNkhSeHNfRG9TZ3NUbXdNUm1Rd2Nia1pkNklvdzdIQ2Ytc1JpTE1CcGZZZ1ZWd1Z0SWFhU19wc2pReTVwek5lQzBQaXNaeTlFMmZBYVZsaF85OTlYeE1KVGFlQnJtLWRhOS1mdFRwbXA2SS1EYjRJWEE?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -45,11 +45,11 @@
       "name": "Microsoft Ads",
       "stories": [
         {
-          "title": "Who's suing AI and who's signing latest: Conde Nast signs Meta deal and US newspapers sue Brave Software - Press Gazette",
-          "summary": "Who's suing AI and who's signing latest: Conde Nast signs Meta deal and US newspapers sue Brave Software Press Gazette. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
-          "source": "Press Gazette",
-          "when": "30 Nov 2026",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmlBOGF2YlY3cWZ0dXBrNWU2WV8yMGtJVjFCRUx2eUs3b0NNTzBsenpyOEloaVppUlpMOGxOMWtRX3BJYkcxbV9mZ1d5VzZLMmMzM1RNcXUycnRRTGpKV21FT3dJVkpuYTdQeEdJbzgwdUpJcV9kMEVwbkN3VDZKUVV1RlNEVVI5ZGN4eA?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "title": "AI in Online Advertising: 5 Key Trends from November 2026 - JumpFly, Inc.",
+          "summary": "AI in Online Advertising: 5 Key Trends from November 2026 JumpFly, Inc. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+          "source": "JumpFly, Inc.",
+          "when": "1 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdjI5aGdNdkdYZlVla1pZMEFuaHVrbmRzU0tNRkZKWWhJTEpCT0V0R3JBSFprZjJ2VUJuaEFaWGpJYmhKcnlLQ2JTZ0szSV9JT0kyMHBlTmtoNDM4Z0lYcHQ0S0hXMzRMWGVBbzB6QTNvRWlqXzYxS3doMHJPcHVJNWVWdUxkc2lOanJENzgydw?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -71,13 +71,12 @@
       "name": "Amazon Ads",
       "stories": [
         {
-          "title": "Amazon and Meta Muse talks put retail ads in focus - ContentGrip",
-          "summary": "Amazon and Meta Muse talks put retail ads in focus ContentGrip. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "ContentGrip",
-          "when": "26 Nov 2026",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12alZGUzM1Rlg4bGxkNlNGS0RiLVBvbDlZa3Z1dkpPV1ZhbENYYm9qZnNFbDRsNTVNNG9GeFZ1Yno0Ulo5VG9PRUtCYkFvZVRfNzdrczVxUzV1d1FfU2Y3cjJaRFI?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
-          "status": "YTD UPDATE — carried forward because no fresh update was verified"
+          "title": "How Amazon, Kohl’s, and Walmart approach agentic commerce - Marketing Tech News",
+          "summary": "How Amazon, Kohl’s, and Walmart approach agentic commerce Marketing Tech News. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "Marketing Tech News",
+          "when": "1 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONEhjSTA1ZXZiVldRc3dSSjZrQmh4TXIwUXZ0a25LSnVVUURiZkN6M01oQlZhWW54bTB6ZW5Nb3dPTzFLRk5SR2Y5NWtoRnFLeHhLRU1PY25ocGtZME53ejhhQlhydmxpZVQtYjJKUnZvRnlrYnlXM0tlQldoQmNxbndOMA?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
         }
       ]
     },
@@ -166,6 +165,14 @@
           "image": ""
         },
         {
+          "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps - The GitHub Blog",
+          "summary": "Deprecating redirect URI fragments for OAuth and GitHub Apps The GitHub Blog. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "The GitHub Blog",
+          "when": "1 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS3FCQWxjZmRSNlFtTGhlWW9uaV80VkI2U1d1TE1GUlhlOXZKbTMwSW1XSzhpTUxjSDA1ZXB3M2lUYnFNamF1VFdzbHpnT2VWdUFycE5NT2hvb0xQTTg5MHY4SU5mRF9Dc2JjM3NVYmZELUowazZLLWFmWVhUZ1Z1cHR2Y3JXaUJKbUNwc2RGVGcyRHBkZVAwc3dVcE9NSnhDTXRxQg?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
+        {
           "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026 - The GitHub Blog",
           "summary": "Claude Opus 4.8 (fast) deprecated on November 30, 2026 The GitHub Blog. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
           "source": "The GitHub Blog",
@@ -203,11 +210,11 @@
           "image": ""
         },
         {
-          "title": "AI Ad Generators for Meta Ads: 10 Tools Agencies Use to Scale Creative - RESIDENT™ | A Luxury Lifestyle Magazine",
-          "summary": "AI Ad Generators for Meta Ads: 10 Tools Agencies Use to Scale Creative RESIDENT™ | A Luxury Lifestyle Magazine. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "RESIDENT™ | A Luxury Lifestyle Magazine",
-          "when": "29 Nov 2026",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSWduWDNzQnhSZEFHbjFRM2YwWFlHd2hwd0FpekU5X05JVmR3NjF4RnVFYkM0TWpJdm0yV1hfVkk1V08wcGtlY1k5eFFlRklOTS02TUxUcmFaYjJzd1lJLVF4U2FrYmowT1VRalV3aG5qbGRZMThQWTBqVzQ0VHdGRFRwYXpfM29tVGUwUldXZVRpZ0xOZC1qRGxOcl9oTFhRUm5nQ3NDaHYzMEZoZzRzTTNYWnBrTk9HcEQtWUxtMHZWeG5YSWdadFU5TDEyaG8?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "title": "Picsart Celebrates 15 Years with Record Setting Growth in new Business Segments, Enters Next Phase of Expansion - Business Wire",
+          "summary": "Picsart Celebrates 15 Years with Record Setting Growth in new Business Segments, Enters Next Phase of Expansion Business Wire. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "Business Wire",
+          "when": "1 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNdWRCemVDRnB1VU1kQ2FrRTVqY3JhNWZmTzNqSXdXY0FVOUVnOTFobGFaMXN6T2YzZlppbkVrd3RnUnFEYTVjSUlaOXVYY2tXQmNkTi1ZWnpkQzIzSkdNemQxTmI4T2Y0LU1oRTh1Vm5CMFNDTUR2Y0VZUjNWaTdhTkpCbjBfYU1pX0hRRERjMU14eU1qeFEyYV9zQW5HYVZfem8xcHYtbUgxa0RRN0RxcE5aS2lBMnJ5aHRVazlrQ2tEaG9EMlAwRERpS2JKMV95WGtCU1JONkZ5ZTFGYmZybDc5R0x4cDcyaVJDaGpkcms3cnlteUNubFllMA?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -216,19 +223,27 @@
       "name": "MarTech & Automation",
       "stories": [
         {
-          "title": "ZooWork – AI Agent Platform, Workflow Automation & Business Tool Integrations - Quasa.io",
-          "summary": "ZooWork – AI Agent Platform, Workflow Automation & Business Tool Integrations Quasa.io. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "Quasa.io",
+          "title": "Securing Agentic Automation: Navigating UiPath’s Agent Gateway, Platform MCP Servers, and Deterministic RPA Architecture + Video - Howl.Link",
+          "summary": "Securing Agentic Automation: Navigating UiPath’s Agent Gateway, Platform MCP Servers, and Deterministic RPA Architecture + Video Howl.Link. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "Howl.Link",
           "when": "1 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaEh2QXVpbTBzcGJIdDkzUTh1MEtKbUZUNURUWnhYaHI5OHFsY2ZoazZlN2pLVlZHN3JOVDVoUEI1TkFVZ050b0QxNWNNZE5DZGJrQWxoSG9GeVFKZmVwLXFaTDBLcEhyOUp5MlhNWlp4d0V2MUxFV0hsRU1sX3laeW1pTGZYeGgtbnliMVdUemxoZS1LWDRKalk2bw?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9UVlFSV01GSEJyZlZuU05xbWMxb0o2a0tXaVJNdWpMN1ZDZGxnUWJRZVBpUDY0UVRQNzJz?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         },
         {
-          "title": "Blastra Expands MCP Distribution Across 50+ Directories as Autonomous Agents Face Metadata Drift and Accountability Gaps + Video - Howl.Link",
-          "summary": "Blastra Expands MCP Distribution Across 50+ Directories as Autonomous Agents Face Metadata Drift and Accountability Gaps + Video Howl.Link. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "Howl.Link",
+          "title": "NiceNIC Expands AI Domain MCP, Zero-Deposit API, and Global ccTLD Registration at Year 20 - EIN News",
+          "summary": "NiceNIC Expands AI Domain MCP, Zero-Deposit API, and Global ccTLD Registration at Year 20 EIN News. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "EIN News",
           "when": "30 Nov 2026",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4ybXE1dzNseHJDN3U2VGV3dFVJbzRTNW9WZ0l3anZKQzlsWW54MFdyM3pOczNLN3JZU2Fz?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSnk2djVnY0syQTctcFpLWHJCZC0zNlE3RWRPTTk2QllDa3RZdVBkWVg0Y2dsSUpvWlFmQTM5bEdsUkJLN2hFUE04ZmxDbjdGR1gxNVp1d1VKUFZKYmRNYVcyYkdqWGFLWi1iZ2JwN0tSQWJ6UFExbjFhNGhqaGs4ZjVoaXRpS1JRRnFhUFQ0WlBoeGJLalF4dTBfcUNfS05PbzlwdUNZY1NpenVpUVlqOG1JZnYzTU43SWJKWDluQTNjV2RsQ3ZMcw?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
+        {
+          "title": "Google Is Changing The Rules For AI Agents Accessing Gmail And Drive - Forbes",
+          "summary": "Google Is Changing The Rules For AI Agents Accessing Gmail And Drive Forbes. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "Forbes",
+          "when": "30 Nov 2026",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRjAyT3hoNFREX01uVmFOSHRST0lmOHBqcWlyRGdmaS1fOE4yd2pTdC1SM1VnVm1tY3FlY3VjZXZ3d1dFVTJjS3ZjTDk3aWU3UGNGbmZzdlk5cWVmNmF5UFY4NlBKZmYxY1ByMURaNzNoMXM0RGZueU9GXzgtMnpNeU9fVWlCeERTaFQ3RGl6V0h5akhvWC1hVGlDT0w1OEFTajM0V0hTYzY0OWx1RHFCV2N1NHM0Vkk?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -237,11 +252,27 @@
       "name": "Ecommerce",
       "stories": [
         {
+          "title": "How Amazon, Kohl’s, and Walmart approach agentic commerce - Marketing Tech News",
+          "summary": "How Amazon, Kohl’s, and Walmart approach agentic commerce Marketing Tech News. For ecommerce teams, this can affect discovery, product feeds, agentic shopping, conversion paths or advertising efficiency.",
+          "source": "Marketing Tech News",
+          "when": "1 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONEhjSTA1ZXZiVldRc3dSSjZrQmh4TXIwUXZ0a25LSnVVUURiZkN6M01oQlZhWW54bTB6ZW5Nb3dPTzFLRk5SR2Y5NWtoRnFLeHhLRU1PY25ocGtZME53ejhhQlhydmxpZVQtYjJKUnZvRnlrYnlXM0tlQldoQmNxbndOMA?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
+        {
           "title": "Adobe Finds AI Traffic Doubled on Black Friday: 3 Ecommerce Fixes - DesignRush",
           "summary": "Adobe Finds AI Traffic Doubled on Black Friday: 3 Ecommerce Fixes DesignRush. For ecommerce teams, this can affect discovery, product feeds, agentic shopping, conversion paths or advertising efficiency.",
           "source": "DesignRush",
           "when": "30 Nov 2026",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVUpnc2tmdWZOa3RuUFdXLWdtUmNEdUY2N2VJRnJjMEN4QTBFZTNxdGdqQ2ZocUFJRll0UzhxN2xicFEzMkhwbzhvTHNiRVEzeE4zNVMyTE1MMG84anhFQjR2UmpvWF9NejV1WnBMVV92ZmVYbGdNbWswR21sVnltVThpOFd4UUE?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
+        {
+          "title": "Meta's AI Shopping Ambitions Could Get a Major Boost From an Unlikely Partner - TradingView",
+          "summary": "Meta's AI Shopping Ambitions Could Get a Major Boost From an Unlikely Partner TradingView. For ecommerce teams, this can affect discovery, product feeds, agentic shopping, conversion paths or advertising efficiency.",
+          "source": "TradingView",
+          "when": "30 Nov 2026",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbm83VXFNYVFKa0FkbXlLbURHQ0tNNHpEdG5wMGM1cnVjc1ZDZ2F5QTdmTGZxbFhKTWFuN253SkpBWmtLM1dGNmRqcjRCOEFscW0wTHJBbHFXX0M5UVBMcVdpbHJsamtsWlVVWHpScFd1VDA4T2pWTFlDbUVKZ3g4WlJFWFVGRVI2MEx2VXVCb0hETmcyVDRrZE44SWFKQW9BLXloX3N3YWZpUXJmaFExNmFMR1YxWGVpMHdtMHctOWI2eVRlYm9EcFRQY2ZKY2V4ZUl6dg?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         },
         {
@@ -260,10 +291,16 @@
     "intro": "Repeated facts are compressed so the edition highlights what each source adds beyond the common story.",
     "topics": [
       {
-        "topic": "ActiveCampaign Connects Active Intelligence to Google Ads via MCP - Demand Gen Report",
+        "topic": "Please update your “GST/HST Registration Number” or you may be subject to higher taxes. - Google Help",
         "status": "Cross-source coverage",
-        "common_context": "ActiveCampaign Connects Active Intelligence to Google Ads via MCP Demand Gen Report",
+        "common_context": "Please update your “GST/HST Registration Number” or you may be subject to higher taxes.",
         "unique_points": [
+          {
+            "source": "Google Help",
+            "when": "1 Dec 2026",
+            "point": "Please update your “GST/HST Registration Number” or you may be subject to higher taxes.",
+            "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQlhJYWtSY2x6NDB5QWo3bjlqVWdoNFp6Q2RHelVoRW1jNTNNZmhuMzFOOGp1OFNTVl9kQzVjb1BzZUhDQ0JvM0FCc3Y3Z19MRzVJNnU1Rl96alIxd1dwUFlQaUVqcXJaSDhZTTV2NUtrcWtQcjNGM1lSRzBQQWZkWlkwS2ZMNkhSeHNfRG9TZ3NUbXdNUm1Rd2Nia1pkNklvdzdIQ2Ytc1JpTE1CcGZZZ1ZWd1Z0SWFhU19wc2pReTVwek5lQzBQaXNaeTlFMmZBYVZsaF85OTlYeE1KVGFlQnJtLWRhOS1mdFRwbXA2SS1EYjRJWEE?oc=5&hl=en-US&gl=US&ceid=US:en"
+          },
           {
             "source": "Demand Gen Report",
             "when": "1 Dec 2026",
@@ -274,47 +311,27 @@
             "source": "Google Help",
             "when": "30 Nov 2026",
             "point": "Update your app SDK version for Google Ads conversion measurement Google Help",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13UEx4bHgyX3JBTnN5MHIyaVRHU2I1WkxDX1J5bjdXME55QmJBenluTmxaNXpMUzdweTZjZGZ1cUFSSDBBY09xVWN0U1VNaDhXdktyNFA3YjFCUXh3cVo1aFFMWUVaNk8tUktmY2RYcw?oc=5&hl=en-US&gl=US&ceid=US:en"
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdHh3TTlBYy1IRkZjRS1UR1JySEhxc3dJZU0wUDRWZ3U0cE9WbGUwSnpCWVpqNXlmRVRMUjVsZGotdmV4Q1NrTEtaVHFfMnVjLWExQXlKYzJQQk1yT2tfV1lsNE55eHdhZXpEU0xSSnVhU1RkOWxTbi1JS2c5TzhmX29Gc1MwbDc2TGc?oc=5&hl=en-US&gl=US&ceid=US:en"
           }
         ],
         "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
       },
       {
-        "topic": "Creatify turns Wix store products into AI video ads for TikTok and Reels - PPC Land",
+        "topic": "AI in Online Advertising: 5 Key Trends from November 2026 - JumpFly, Inc.",
         "status": "Cross-source coverage",
-        "common_context": "Creatify turns Wix store products into AI video ads for TikTok and Reels PPC Land",
+        "common_context": "AI in Online Advertising: 5 Key Trends from November 2026 JumpFly, Inc.",
         "unique_points": [
           {
-            "source": "PPC Land",
+            "source": "JumpFly, Inc.",
             "when": "1 Dec 2026",
-            "point": "Creatify turns Wix store products into AI video ads for TikTok and Reels PPC Land",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSVBDenBPSGVFUEpvZGlrbm5Xa2pkVDVnM3FhQ2RyN2lITXJZX0x4R182MWFiSWUwTWNSRFNPVVhycVhDVGxtRC1hLW5wMExhR19vcWpGZkF4WUJ6V2xUMUJlc1NKM0gxcVhfSVJ6V3FQVEY3R3VFbl9ZdUw3S1M0anY0ZDRRSGJOTGtWRDB2SlZxUU1Y?oc=5&hl=en-US&gl=US&ceid=US:en"
+            "point": "AI in Online Advertising: 5 Key Trends from November 2026 JumpFly, Inc.",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdjI5aGdNdkdYZlVla1pZMEFuaHVrbmRzU0tNRkZKWWhJTEpCT0V0R3JBSFprZjJ2VUJuaEFaWGpJYmhKcnlLQ2JTZ0szSV9JT0kyMHBlTmtoNDM4Z0lYcHQ0S0hXMzRMWGVBbzB6QTNvRWlqXzYxS3doMHJPcHVJNWVWdUxkc2lOanJENzgydw?oc=5&hl=en-US&gl=US&ceid=US:en"
           },
-          {
-            "source": "PPC Land",
-            "when": "29 Nov 2026",
-            "point": "Google Ads lets new Performance Max campaigns limit Display spend at setup PPC Land",
-            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdDJWbkhNMjI5bWtHYTdhNVdvd3I3UXFGV3FDa0JzajBZSzFjT0k0R0psYWZSOWJSM0dpRHluNjVoUzZfa25SM1JKc19od0hqT0ttVGZMSUo2ZC05TUhDTlhJUEhYQ3VMNXpLRExkdUFhU1BwOXNXX0NNRzZVOHhXZ01zby11OUx1TnpBZEUyVzhZWlYxM2hZ?oc=5&hl=en-US&gl=US&ceid=US:en"
-          }
-        ],
-        "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
-      },
-      {
-        "topic": "Claude Opus 4.8 (fast) deprecated on November 30, 2026 - The GitHub Blog",
-        "status": "Cross-source coverage",
-        "common_context": "Claude Opus 4.8 (fast) deprecated on November 30, 2026 The GitHub Blog",
-        "unique_points": [
           {
             "source": "The GitHub Blog",
             "when": "1 Dec 2026",
             "point": "Claude Opus 4.8 (fast) deprecated on November 30, 2026 The GitHub Blog",
             "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTFFMbll1VmhxdFFieHYxeEpLTkNLc1QzNEcxNDhjNlotUWNfb0dkMVpUQUYzSWlvR3JwRkdhR1hCdm9sN1BFclF1NTBWUVZkOXcxeVlUVV9FVXZoOGRWUXY4OHZ0YXFFU2Z6bmQ2VGpSR2EzdWJrTU9nSFFYeEZ4YUM2SVZrS2VDWjFpQ21TS0FIb2pQS2NXcQ?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "The GitHub Blog",
-            "when": "1 Dec 2026",
-            "point": "Automation and more in GitHub Copilot for JetBrains The GitHub Blog",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb0IzSXZpeVd6aGFDOEpEWmpaYngxTG93MmdtRFBoQmpiTmRNdS1xQlZfT1ZTVWVFUEFHVzNIYWV6MmdpV1FhelZRbk54UWpHX2RSeU9YTGp3amRPMFFueGZjQm1yZjNjSkgzSHN3emxUc0xVekdubkNLSUNrS1NOdjdkOFVCSjBVNEpKQXhtdkFDNkc0eGJtQQ?oc=5&hl=en-US&gl=US&ceid=US:en"
           },
           {
             "source": "The GitHub Blog",
@@ -326,21 +343,41 @@
         "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
       },
       {
-        "topic": "Blastra Expands MCP Distribution Across 50+ Directories as Autonomous Agents Face Metadata Drift and Accountability Gaps + Video - Howl.Link",
+        "topic": "Deprecating redirect URI fragments for OAuth and GitHub Apps - The GitHub Blog",
         "status": "Cross-source coverage",
-        "common_context": "Blastra Expands MCP Distribution Across 50+ Directories as Autonomous Agents Face Metadata Drift and Accountability Gaps + Video Howl.Link",
+        "common_context": "Deprecating redirect URI fragments for OAuth and GitHub Apps The GitHub Blog",
         "unique_points": [
           {
-            "source": "Howl.Link",
-            "when": "30 Nov 2026",
-            "point": "Blastra Expands MCP Distribution Across 50+ Directories as Autonomous Agents Face Metadata Drift and Accountability Gaps + Video Howl.Link",
-            "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4ybXE1dzNseHJDN3U2VGV3dFVJbzRTNW9WZ0l3anZKQzlsWW54MFdyM3pOczNLN3JZU2Fz?oc=5&hl=en-US&gl=US&ceid=US:en"
+            "source": "The GitHub Blog",
+            "when": "1 Dec 2026",
+            "point": "Deprecating redirect URI fragments for OAuth and GitHub Apps The GitHub Blog",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS3FCQWxjZmRSNlFtTGhlWW9uaV80VkI2U1d1TE1GUlhlOXZKbTMwSW1XSzhpTUxjSDA1ZXB3M2lUYnFNamF1VFdzbHpnT2VWdUFycE5NT2hvb0xQTTg5MHY4SU5mRF9Dc2JjM3NVYmZELUowazZLLWFmWVhUZ1Z1cHR2Y3JXaUJKbUNwc2RGVGcyRHBkZVAwc3dVcE9NSnhDTXRxQg?oc=5&hl=en-US&gl=US&ceid=US:en"
           },
           {
-            "source": "Send2Press",
+            "source": "The GitHub Blog",
+            "when": "1 Dec 2026",
+            "point": "Automation and more in GitHub Copilot for JetBrains The GitHub Blog",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb0IzSXZpeVd6aGFDOEpEWmpaYngxTG93MmdtRFBoQmpiTmRNdS1xQlZfT1ZTVWVFUEFHVzNIYWV6MmdpV1FhelZRbk54UWpHX2RSeU9YTGp3amRPMFFueGZjQm1yZjNjSkgzSHN3emxUc0xVekdubkNLSUNrS1NOdjdkOFVCSjBVNEpKQXhtdkFDNkc0eGJtQQ?oc=5&hl=en-US&gl=US&ceid=US:en"
+          }
+        ],
+        "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
+      },
+      {
+        "topic": "Meta's AI Shopping Ambitions Could Get a Major Boost From an Unlikely Partner - TradingView",
+        "status": "Cross-source coverage",
+        "common_context": "Meta's AI Shopping Ambitions Could Get a Major Boost From an Unlikely Partner TradingView",
+        "unique_points": [
+          {
+            "source": "TradingView",
             "when": "30 Nov 2026",
-            "point": "Edimakor V5.4.0 Update Expands AI Video Creation with Cinematic Video Mode, AI Swap, New Text, and Ad Templates Send2Press",
-            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWmdRTS14eDlTbkFFc05qeVFuNVo5Um5sck9aSEwyZ1FMZ1pYVjZ5SVJyTTFTOXRTR19pa0cxVkRGYUN5T2ZfQXNnRHJINnNMNDFNa21OUTV4UFBNMV8xOVZCVnVwNnhGcGVkQWFDdmR4a2E5dlpzR3JBVlF4eU13WWQ0S254emRxSllZUUlnZndhcGQxNkl5bFZubGNXSHRhc19kR2ZCSzJid3pTeFdIU3NYaDRLbFdsRUlLV1Jwa1g5UERsUlNtaTRXYXREaDNWb29nYUhJZjA?oc=5&hl=en-US&gl=US&ceid=US:en"
+            "point": "Meta's AI Shopping Ambitions Could Get a Major Boost From an Unlikely Partner TradingView",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbm83VXFNYVFKa0FkbXlLbURHQ0tNNHpEdG5wMGM1cnVjc1ZDZ2F5QTdmTGZxbFhKTWFuN253SkpBWmtLM1dGNmRqcjRCOEFscW0wTHJBbHFXX0M5UVBMcVdpbHJsamtsWlVVWHpScFd1VDA4T2pWTFlDbUVKZ3g4WlJFWFVGRVI2MEx2VXVCb0hETmcyVDRrZE44SWFKQW9BLXloX3N3YWZpUXJmaFExNmFMR1YxWGVpMHdtMHctOWI2eVRlYm9EcFRQY2ZKY2V4ZUl6dg?oc=5&hl=en-US&gl=US&ceid=US:en"
+          },
+          {
+            "source": "Business Insider",
+            "when": "30 Nov 2026",
+            "point": "AI could kill Amazon and other shopping giants — and become an even more powerful middleman Business Insider",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMFZscUV2TENkZnFWcF9SeS1nY0NjMDhzV0RScmNTaTRyOTMtQjNJMWJxb3ZzZnFsQlJVZ1RCeWlrdU0yTF8yc0RpeVNjMEJSdFJscDVwb3F4dHUwdGtIZnFYQ0V1N3BRZE9NNE9BYnlmU0NpRlhNa3ltMHlPbTR3VndR?oc=5&hl=en-US&gl=US&ceid=US:en"
           }
         ],
         "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."

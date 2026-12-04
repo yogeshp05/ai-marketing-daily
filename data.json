@@ -1,5 +1,5 @@
 {
-  "date": "4 December 2026",
+  "date": "5 December 2026",
   "lead": {
     "title": "Migoo Helps Small Marketing Teams Create AI Video Ads Without a Dedicated Video Editor - ACCESS Newswire",
     "deck": "Migoo Helps Small Marketing Teams Create AI Video Ads Without a Dedicated Video Editor ACCESS Newswire. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
@@ -12,17 +12,25 @@
   "ticker": [
     "Migoo Helps Small Marketing Teams Create AI Video Ads Without a Dedicated Video Editor - ACCESS Newswire",
     "Salesforce and OpenAI Introduce ChatGPTforce, Bringing the Power of the #1 AI CRM into ChatGPT - SMEStreet",
-    "Daily Search Forum Recap: December 3, 2026 - Search Engine Roundtable",
-    "Salesforce and OpenAI introduce ChatGPTforce to bring CRM workflows into ChatGPT - Tech Edition",
-    "Salesforce and OpenAI expand ChatGPT partnership - https://marketingreport.one/",
-    "21 prosecutors ask AI companies to stop chatbots from aiding gun violence - MLQ.ai",
-    "Do Not Ignore This: Anthropic, Google, OpenAI, Six Other Tech Giants Urge Faster Shift To Post-Quantum - Free Press Journal",
-    "The real reasons AI companies are claiming they are going to kill us all - New York Post"
+    "ChatGPTforce: Salesforce and OpenAI Integrate CRM, AI Agents and Voice - DQ",
+    "How to run your own Hostinger API MCP server - Hostinger",
+    "Automated bidding for video reach and video view campaigns - Google Help",
+    "How we measure alignment - OpenAI",
+    "New Updates to Messenger Kids: A Simpler Experience for Parents, With More Controls - Facebook",
+    "AdButler Adds Self-Service and Sales Measurement to Catalyst - Wisevoter"
   ],
   "sections": [
     {
       "name": "Google Ads",
       "stories": [
+        {
+          "title": "Automated bidding for video reach and video view campaigns - Google Help",
+          "summary": "Automated bidding for video reach and video view campaigns Google Help. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+          "source": "Google Help",
+          "when": "4 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UVkZndlVLMklDbWkxcDJvU2dybDZfTTlmUjdJSzlQekN4ZzFQaGRFVkYwSVpuaDdJRW9jOGVZU0lQR2wyMUlKTFZWRFNCQ09RM1BnZHByZVNyY3BhQXZuR2JxTHJIVUFFWGxMeE9iWQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
         {
           "title": "Stay ahead of culture with YouTube Insights. - blog.google",
           "summary": "Stay ahead of culture with YouTube Insights. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
@@ -42,7 +50,8 @@
           "source": "Search Engine Roundtable",
           "when": "3 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aSmw0dThvMXNyRTFaT3ZTQlpIMWoxMzVHTE1DVm00aW5Ceks2a1BxMEUxZGpYNkhsNDBXWS1QQ3EzemRIdXdfaWJ4MklfUWhBRUdEUlRvNUl3a1JyTE1aVmFoNUlFclE?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         }
       ]
     },
@@ -58,14 +67,6 @@
           "image": ""
         },
         {
-          "title": "Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration - Facebook",
-          "summary": "Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration Facebook. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
-          "source": "Facebook",
-          "when": "4 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUNYaEJ3elQ2cTdkMWM0QVpZeHNTaTljMmQ4NEpHSkxCM1VwTjRMR0xlcENMNDUyVTZkNWp4UUNISmVnMVJnOU5hWHVnSHpPODY5UDE2QWVwcG5GV0pmVE9QUUc3TWI1ZU16cmRuY3N4ZmJha1lWaXBISEJTb0JyZzloRXRXRzZ1dkxRRGNHUGg2R1AzWkctMHRLeHJ1a3owV3RmNklhSWI3Q20xVW1tSWdYb1h5ZDg4ZjRDTGllNHQyQmJuTWNv0gHMAUFVX3lxTE1NcTZVaTBpZDlabVFKLXlfelRHV0JYUTZZT1lVX18xQ21uN1lZNWU1R083YWE4MVVYOTZlLU1xT3ZxcG90bTIyN0RKZ2tPTl9pZjh2a1k5Z0Y0TmJVbWFIUTVEWEZJSFpPWFY0MWNwRzc4MWJXSDhTZlRkeDRNSkEtWU93RnU5Yl81Sm9xZWNmSXhnU1ZSTU8xMm12eFVza05FOW9yUzE4cXhMWXdsSWROalA5RXVUNVhHWXZ0dXhVYm5scGhrekVTdDNtLQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
           "title": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe - Facebook",
           "summary": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe Facebook. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
           "source": "Facebook",
@@ -78,7 +79,7 @@
           "summary": "Meet Muse Charm, the First Device Made Just for Your Muse Facebook. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
           "source": "Facebook",
           "when": "3 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVnR3UXpDcFFNWnhkMkxUdmV1by05bTUxcGozR2FhdXRjNkZqcjVTendPUkRhTHhWZW5VbklKeGRmMHFiWEpQdXJRTzFITER0YkluRy1TakxQaEdzR2FsSXltazUyMXU2d29DVUtrSEFwaGpzakJETXVNQTJyakVUSnB1Rm1SRWdqQUdyMC1uaDlSaVN4UjB0SC0wZ9IBoAFBVV95cUxPSlZSaVZ5TDlqWEJsZThldGh5N3Ztbkh4ZmtQZEdkc3Eyb1dSOWh0dFVacHdMckZYVHRQTExnSnQ1b2dwb2dwazdwLVJCbHIxSVIxRUhxUjVhYkJxUVBWUXNEUU9rMWcxZnhZWTZGNzd4QTRvak02UzVSb2M0N2lxTy00dGRReDJRQWk4QjlocjlPVE9Od3RBcEx0dlRfODB0?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVnR3UXpDcFFNWnhkMkxUdmV1by05bTUxcGozR2FhdXRjNkZqcjVTendPUkRhTHhWZW5VbklKeGRmMHFiWEpQdXJRTzFITER0YkluRy1TakxQaEdzR2FsSXltazUyMXU2d29DVUtrSEFwaGpzakJETXVNQTJyakVUSnB1Rm1SRWdqQUdyMC1uaDlSaVN4UjB0SC0wZ9IBoAFBVV95cUxPSlZSaVZ5TDlqWEJsZThldGh5N3Ztbkh4ZmtQZEdkc3Eyb1dSOWh0dFVacHdMckZYVHRQTExnSnQ1b2dwb2dwazdwLVJCbHIxSVIxRUhxUjVhYkJxUVBWUXNEUU9rMWcxZnhZWTZGNzd4QTRvak02UzVSb2M0N2lxTy00dGRReDJRQWk4QjlocjlPVE9Od3RBcEx0dlRfODB0?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -119,7 +120,8 @@
           "source": "MarTech",
           "when": "3 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBra2tjM1Z6R0tQZmxSUHdPTFNsNlczNWdlUjRLVFFMUEtBMHlTSnJxTnJ5dUNPMFNFeXFzdkxDV25pX0l1eWp3bXJSOTZyRzlORm9CaU05S25iMVUzdVMxTHZzeGc5eFNOTDVHRHpxZVkwY09hWEtn?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         }
       ]
     },
@@ -171,27 +173,11 @@
           "image": ""
         },
         {
-          "title": "Salesforce and OpenAI introduce ChatGPTforce to bring CRM workflows into ChatGPT - Tech Edition",
-          "summary": "Salesforce and OpenAI introduce ChatGPTforce to bring CRM workflows into ChatGPT Tech Edition. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "Tech Edition",
-          "when": "3 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOb1I4V01EWjY0a05za2xCbzJXNEF2VnFzWjAyZzh6eFliejZ1UUhYVy1VbVlybmJCZDFYVzVHLUlLTFVvMXpNNjZjZk5ya0Z3OXpraXNFWkJrRkttZUpDR0JaQmZVb2pHNTM4bTZLRGZ5a2c0NUFhR0J2cDFjYWhzT3pTcGpJTWxLOXJ4R3ZtZjJTWjhOdXNBNzdjMkExZXVGYVlmaDhXOA?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
-          "title": "Salesforce and OpenAI expand ChatGPT partnership - https://marketingreport.one/",
-          "summary": "Salesforce and OpenAI expand ChatGPT partnership https://marketingreport.one/. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "https://marketingreport.one/",
-          "when": "3 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbW9NRDFHX2dsakUtOEUtbGNmT0dRakJudEFhNGNLZUE1VmkwTl8zaWNiLXdSOXFsUmdqWWlqeHZBZEpHT25nM0I1MEFPaEFXcEFpLVJ4U0Y4ZzVzUjVGVjJndHZWRFNaNHBTU0hZTzkxUU83QmpVRlhkR3RCbVpyNDR6RlhQTkNKcmczSS10NEtOcVhPSTVMOFZZWnM2eGM?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
-          "title": "21 prosecutors ask AI companies to stop chatbots from aiding gun violence - MLQ.ai",
-          "summary": "21 prosecutors ask AI companies to stop chatbots from aiding gun violence MLQ.ai. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "MLQ.ai",
+          "title": "ChatGPTforce: Salesforce and OpenAI Integrate CRM, AI Agents and Voice - DQ",
+          "summary": "ChatGPTforce: Salesforce and OpenAI Integrate CRM, AI Agents and Voice DQ. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "DQ",
           "when": "4 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM2VSOTRMeUFEcGRsTE5NZUJ5WDM5WVJqZ1N1TU1iUVpqUHZ0dndvRHFLbVEwWWlTVjhmMkdFSkZuSlFxSVRXVkdvcUFZQ2FvWWpFaThFN254RjBBYmZpZUdjNXZsMnVaQlR4MGhFajRQUlZpY1ZGSDczRU9abk1SUWZXZ2Z0aWVvbmVIYlNvN29rMHlUcXdxbkFR?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYUdoTEtWV05rTVNNZUpkaVd2Z0JNT0FpU21hZkxLVTh6am1ZR2ptNUxqN210T0ZObW1WcXFyZFlBaVQyX1JRQXp2Y3lqMXdick1hUWRkX0JPU1dxSGdzdzJ6TGdLMzJ0WmUzTjQyTXJUV252bEphNDNWazNQbnlLMjZDampzSWhTQlRHU1JXemJZWnB2YWtDb0wxWFB6ZkHSAZ8BQVVfeXFMUGFHaExLVldOa01TTWVKZGlXdmdCTU9BaVNtYWZMS1U4emptWUdqbTVMajdtdE9GTm1tVnFxcmRZQWlUMl9SUUF6dmN5ajF3YnJNYVFkZF9CT1NXcUhnc3cyekxnSzMydFplM040Mk1yVFdudmxKYTQzVmszUG55SzI2Q2pqc0loU0JUR1NSV3piWVpwdmFrQ29MMVhQemZB?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -214,14 +200,6 @@
           "when": "3 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xNVBUdmlBTDRLdm45NURXNHZ3cUV6djAzdEV4eHE5ZzRlNy0yMFR6SmN5U2w2dW1PTEpuT29UX1g1MWZEbFZUR0szQjhxYTN5SFA5UTJ4dTNLZnJ6bVI0?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
-        },
-        {
-          "title": "The latest AI-powered martech news and releases - MarTech",
-          "summary": "The latest AI-powered martech news and releases MarTech. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "MarTech",
-          "when": "3 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBra2tjM1Z6R0tQZmxSUHdPTFNsNlczNWdlUjRLVFFMUEtBMHlTSnJxTnJ5dUNPMFNFeXFzdkxDV25pX0l1eWp3bXJSOTZyRzlORm9CaU05S25iMVUzdVMxTHZzeGc5eFNOTDVHRHpxZVkwY09hWEtn?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
         }
       ]
     },
@@ -229,11 +207,11 @@
       "name": "MarTech & Automation",
       "stories": [
         {
-          "title": "The latest AI-powered martech news and releases - MarTech",
-          "summary": "The latest AI-powered martech news and releases MarTech. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "MarTech",
-          "when": "3 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBra2tjM1Z6R0tQZmxSUHdPTFNsNlczNWdlUjRLVFFMUEtBMHlTSnJxTnJ5dUNPMFNFeXFzdkxDV25pX0l1eWp3bXJSOTZyRzlORm9CaU05S25iMVUzdVMxTHZzeGc5eFNOTDVHRHpxZVkwY09hWEtn?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "title": "How to run your own Hostinger API MCP server - Hostinger",
+          "summary": "How to run your own Hostinger API MCP server Hostinger. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "Hostinger",
+          "when": "4 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNkNvUkRRLVlzRE9tdU9BNm4yMGFTNXVCRHh5cS1zRC1VUUc4eU9lTVRiaFZMbUxyZXJ0Qm4wMUpacVJ0V3pqRUREUVBEZXp2cy0tSWo5alFDMXpHcFhST2Y1dER2V0w3Vy1qLUU5YTFPd3ZHWkNETTZQSFBTT0d2Nw?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -269,22 +247,10 @@
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOTE5Rm9EX2ZOT2pLVjVLYkQ0SkZfaGdsYnVpM3doTVA4b1RTYlNacDQwV281QU0xLWh2MGNSR2QxUkQyRE11dFJxVTlwVnBRUjVVdk53c0N0ZjBqcE44T1R2OWxSdUdRNUFfMVd1Q2lJMkxjM0lBUDI1WnVKYl8yUnNBYWtUWDNQdXRr?oc=5&hl=en-US&gl=US&ceid=US:en"
           },
           {
-            "source": "Free Press Journal",
+            "source": "DQ",
             "when": "4 Dec 2026",
-            "point": "Do Not Ignore This: Anthropic, Google, OpenAI, Six Other Tech Giants Urge Faster Shift To Post-Quantum Free Press Journal",
-            "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTWJPNkJRT1VPWDR6Qjlod0kxU24tM05xMi16N2d4OUFRRDVhajlpejZUX3RUQmdWU2RWU2xFLXF5UVlwbDg1eGpDSFB2T0Z1b1RxM2dvVXBFdExYZW16WVpnTktkd1ZzQzZ1dmgzSk81SE9mM2N0RFpRV2pnaXJNQ2RaNXJNWVFwLWVNVjB4QTZJbHlYVUdoTkMtZk56bTh3ZlBUckNjaV9MVVRJeVNXdFVyMDlSX0tadnpWSHB1Y0xMamhwRjZMN3JXak1hdW5CTndLOVZraUhWNmRsaEtDUUpNcGdzU2FvbjNibHhnRTRyYjlYcExOeXppZ9IBgAJBVV95cUxQdnl1MVFHdUZtdVRaUC1tQWpHSWFNd1N0S1MxTXZBSkF4VzJxRUg3bkxwSG5Tc2JOd3pDaXZGNEFSVlVlTWZRaTdDdWtCai01eHRuVlpPZGkxZmVhSGlRR1NXcUc3c3lobjd3cU85VEhjb3RQUkd3ZFd6TXRweXltU3ZhbGd3YURnUXNyYmhQSHgyckg5OVI3Sy0wSlRBMDlIQVVQLWtGRWdLcXI0RFJTMW40N0VPMjk4ejJ3Qnhkekg4UUktSjloUGNCMXVTQVZ6VWRsN2FRNTI5ZHZJMnBvWUxoME5JeVBXMTFjUXdVc2RpZHBGZWZFZjdNYTBwX3lm?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "Tech Edition",
-            "when": "3 Dec 2026",
-            "point": "Salesforce and OpenAI introduce ChatGPTforce to bring CRM workflows into ChatGPT Tech Edition",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOb1I4V01EWjY0a05za2xCbzJXNEF2VnFzWjAyZzh6eFliejZ1UUhYVy1VbVlybmJCZDFYVzVHLUlLTFVvMXpNNjZjZk5ya0Z3OXpraXNFWkJrRkttZUpDR0JaQmZVb2pHNTM4bTZLRGZ5a2c0NUFhR0J2cDFjYWhzT3pTcGpJTWxLOXJ4R3ZtZjJTWjhOdXNBNzdjMkExZXVGYVlmaDhXOA?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "https://marketingreport.one/",
-            "when": "3 Dec 2026",
-            "point": "Salesforce and OpenAI expand ChatGPT partnership https://marketingreport.one/",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbW9NRDFHX2dsakUtOEUtbGNmT0dRakJudEFhNGNLZUE1VmkwTl8zaWNiLXdSOXFsUmdqWWlqeHZBZEpHT25nM0I1MEFPaEFXcEFpLVJ4U0Y4ZzVzUjVGVjJndHZWRFNaNHBTU0hZTzkxUU83QmpVRlhkR3RCbVpyNDR6RlhQTkNKcmczSS10NEtOcVhPSTVMOFZZWnM2eGM?oc=5&hl=en-US&gl=US&ceid=US:en"
+            "point": "ChatGPTforce: Salesforce and OpenAI Integrate CRM, AI Agents and Voice DQ",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYUdoTEtWV05rTVNNZUpkaVd2Z0JNT0FpU21hZkxLVTh6am1ZR2ptNUxqN210T0ZObW1WcXFyZFlBaVQyX1JRQXp2Y3lqMXdick1hUWRkX0JPU1dxSGdzdzJ6TGdLMzJ0WmUzTjQyTXJUV252bEphNDNWazNQbnlLMjZDampzSWhTQlRHU1JXemJZWnB2YWtDb0wxWFB6ZkHSAZ8BQVVfeXFMUGFHaExLVldOa01TTWVKZGlXdmdCTU9BaVNtYWZMS1U4emptWUdqbTVMajdtdE9GTm1tVnFxcmRZQWlUMl9SUUF6dmN5ajF3YnJNYVFkZF9CT1NXcUhnc3cyekxnSzMydFplM040Mk1yVFdudmxKYTQzVmszUG55SzI2Q2pqc0loU0JUR1NSV3piWVpwdmFrQ29MMVhQemZB?oc=5&hl=en-US&gl=US&ceid=US:en"
           }
         ],
         "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."

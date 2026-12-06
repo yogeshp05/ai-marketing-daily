@@ -1,5 +1,5 @@
 {
-  "date": "6 December 2026",
+  "date": "7 December 2026",
   "lead": {
     "title": "Update your app SDK version for Google Ads conversion measurement - Google Help",
     "deck": "Update your app SDK version for Google Ads conversion measurement Google Help. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
@@ -10,13 +10,10 @@
   },
   "note": "Rolling news edition refreshed frequently. Official-source searches run first, followed by broader discovery. Search indexing and source availability can delay or omit very recent announcements; this is not a guarantee of instant or exhaustive coverage.",
   "ticker": [
-    "Salesforce and OpenAI bring CRM workflows to ChatGPT: Can AI agents transform enterprise operations? - ET Edge Insights",
     "Update your app SDK version for Google Ads conversion measurement - Google Help",
     "Bing Puts Sponsored Product Carousels Inside AI Overviews - https://www.thekeyword.co/",
     "Google Ads Help - Google Help",
-    "Salesforce and OpenAI bring enterprise CRM into ChatGPT - DQ",
-    "VOC.AI Opens Amazon Review Data to Product Teams, Marketers - openPR.com",
-    "BiViSee Publishes Closed-Loop Revenue Attribution Framework Connecting Lead Generation With Sales Outcomes - USA Today"
+    "Salesforce and OpenAI bring enterprise CRM into ChatGPT - DQ"
   ],
   "sections": [
     {
@@ -150,7 +147,8 @@
           "source": "USA Today",
           "when": "5 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMjZpMnVwVVhnby1Ba2djbFg1OWVEOWFnUzB0dXRlcEZaLWlZMXVyMC1MWEkzczVLWjk3azYydzFSckZGYjA2SWp0WF9OMzg3NG5EYUpuYjRVeE5PYUZGZ1dTOWZTSmgxUjhEUkZ3TWptdFV4MklKbENrdFFNRC1IakF1VFRaNmlKdnZqSkhNWkhvbjVyOGwtS3NsejUyd3FIQWRobzJwYlNiUFh2VGVUT0thR1hTQzg2WjNXRWYyMlNJVE94T3o0bmFDRzNWUWg2THBNMENKdEl6TjI2RmdTTGFtdzNzZUFFdFMyOEoySQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         }
       ]
     },
@@ -158,27 +156,11 @@
       "name": "AI & Agents",
       "stories": [
         {
-          "title": "Salesforce and OpenAI bring CRM workflows to ChatGPT: Can AI agents transform enterprise operations? - ET Edge Insights",
-          "summary": "Salesforce and OpenAI bring CRM workflows to ChatGPT: Can AI agents transform enterprise operations? For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "ET Edge Insights",
-          "when": "5 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPNXR0UHVoU1gtanI3eERVMHNYcnczWkR1X080OGhLdFNzS2tfbVBtc2xCV1RuV2NOTDRsNnhLeGtjZ0NVU0w4aVpGaTktUDYzV1FhOUJqbGNmQkNONFlUUkk4SlYtZmhJYUhHSHR3RUhhNFo4N2xnc0x5Ri1BM0YwWGZKTllyaTlPSktIbU9qS3VvYV9qZmR6bVR0SFBLaF80TTB4bjNpTU11Z1JSckRZREVib1ZGMU94WUxyakVNNW1BNkNqdGNkUVJlaGxOOWFwclVRdVVCa2Rta3k0V212TnZfeV9IYnZ2OFZjbmFVRnhfMDhG?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
           "title": "Salesforce and OpenAI bring enterprise CRM into ChatGPT - DQ",
           "summary": "Salesforce and OpenAI bring enterprise CRM into ChatGPT DQ. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
           "source": "DQ",
           "when": "5 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYnhSVWMySnc2WXNBWFNOTW1MaWt6UnZrYW1ua0hwRFRmT0xRTDVkakU4bG02SFpNM0tFYVBuMEVHZ0I0aG9YVDhrUnB0OWtIZnQzUFp1YnluQ0tIOUp1ZUdBRWU1T2ItSEQ1WnQybnF4V05HTDNXY0V6VG9RcW82MTVILU1IVUtzWC1nSVNsRmlibW5GMzQ2SkJ3dmFnM0U5UUHSAaIBQVVfeXFMT2J4UlVjMkp3NllzQVhTTk1tTGlrelJ2a2FtbmtIcERUZk9MUUw1ZGpFOGxtNkhaTTNLRWFQbjBFR2dCNGhvWFQ4a1JwdDlrSGZ0M1BadWJ5bkNLSDlKdWVHQUVlNU9iLUhENVp0Mm5xeFdOR0wzV2NFelRvUXFvNjE1SC1NSFVLc1gtZ0lTbEZpYm1uRjM0NkpCd3ZhZzNFOVFB?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
-          "title": "VOC.AI Opens Amazon Review Data to Product Teams, Marketers - openPR.com",
-          "summary": "VOC.AI Opens Amazon Review Data to Product Teams, Marketers openPR.com. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "openPR.com",
-          "when": "5 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRmdobGltWUI0LWNEeXBmNEFjT1JEMWMzWWxSdGhYR0RodVhDcXF1MV8tbXR2N3JNU1J3SlNYc1RHUmdsZDZQeVFFS0xtbXF6Z0FON2Vwb0x3eDZfQWt1ZF9VT3llYWpCSFhvNkduQ1poelNzaURTTUJaT2ZuUjNNby0tRUY2alRiYlNlckdqQWg5RFlidFVFZzln?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -230,26 +212,6 @@
     "title": "Summary — What’s Actually New",
     "intro": "Repeated facts are compressed so the edition highlights what each source adds beyond the common story.",
     "topics": [
-      {
-        "topic": "Salesforce and OpenAI bring enterprise CRM into ChatGPT - DQ",
-        "status": "Cross-source coverage",
-        "common_context": "Salesforce and OpenAI bring enterprise CRM into ChatGPT DQ",
-        "unique_points": [
-          {
-            "source": "DQ",
-            "when": "5 Dec 2026",
-            "point": "Salesforce and OpenAI bring enterprise CRM into ChatGPT DQ",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYnhSVWMySnc2WXNBWFNOTW1MaWt6UnZrYW1ua0hwRFRmT0xRTDVkakU4bG02SFpNM0tFYVBuMEVHZ0I0aG9YVDhrUnB0OWtIZnQzUFp1YnluQ0tIOUp1ZUdBRWU1T2ItSEQ1WnQybnF4V05HTDNXY0V6VG9RcW82MTVILU1IVUtzWC1nSVNsRmlibW5GMzQ2SkJ3dmFnM0U5UUHSAaIBQVVfeXFMT2J4UlVjMkp3NllzQVhTTk1tTGlrelJ2a2FtbmtIcERUZk9MUUw1ZGpFOGxtNkhaTTNLRWFQbjBFR2dCNGhvWFQ4a1JwdDlrSGZ0M1BadWJ5bkNLSDlKdWVHQUVlNU9iLUhENVp0Mm5xeFdOR0wzV2NFelRvUXFvNjE1SC1NSFVLc1gtZ0lTbEZpYm1uRjM0NkpCd3ZhZzNFOVFB?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "ET Edge Insights",
-            "when": "5 Dec 2026",
-            "point": "Salesforce and OpenAI bring CRM workflows to ChatGPT: Can AI agents transform enterprise operations?",
-            "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPNXR0UHVoU1gtanI3eERVMHNYcnczWkR1X080OGhLdFNzS2tfbVBtc2xCV1RuV2NOTDRsNnhLeGtjZ0NVU0w4aVpGaTktUDYzV1FhOUJqbGNmQkNONFlUUkk4SlYtZmhJYUhHSHR3RUhhNFo4N2xnc0x5Ri1BM0YwWGZKTllyaTlPSktIbU9qS3VvYV9qZmR6bVR0SFBLaF80TTB4bjNpTU11Z1JSckRZREVib1ZGMU94WUxyakVNNW1BNkNqdGNkUVJlaGxOOWFwclVRdVVCa2Rta3k0V212TnZfeV9IYnZ2OFZjbmFVRnhfMDhG?oc=5&hl=en-US&gl=US&ceid=US:en"
-          }
-        ],
-        "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
-      },
       {
         "topic": "Google Ads Help - Google Help",
         "status": "Cross-source coverage",

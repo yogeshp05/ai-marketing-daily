@@ -1,23 +1,22 @@
 {
   "date": "6 December 2026",
   "lead": {
-    "title": "How Updates to Meta's AI Models Help App Advertisers Optimize for Longer-Term Value - Facebook",
-    "deck": "How Updates to Meta's AI Models Help App Advertisers Optimize for Longer-Term Value Facebook. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqOEVjWm1LTW5DbUk1eDhQWFlwN3ZuZHZOdzR4RGRiUjFRMjdFeFRpQlRrbkxGdnEtd1E4dlIzekVVZ2pFS0cxMVZ6eUtrcjFsczdrUmpsSWtWVDZjX2Z2dUlyTHR2WXQ3RFUxZHhoZk9RSVhX?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "source": "Facebook",
+    "title": "Update your app SDK version for Google Ads conversion measurement - Google Help",
+    "deck": "Update your app SDK version for Google Ads conversion measurement Google Help. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdHh3TTlBYy1IRkZjRS1UR1JySEhxc3dJZU0wUDRWZ3U0cE9WbGUwSnpCWVpqNXlmRVRMUjVsZGotdmV4Q1NrTEtaVHFfMnVjLWExQXlKYzJQQk1yT2tfV1lsNE55eHdhZXpEU0xSSnVhU1RkOWxTbi1JS2c5TzhmX29Gc1MwbDc2TGc?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "source": "Google Help",
     "when": "5 Dec 2026",
     "image": ""
   },
   "note": "Rolling news edition refreshed frequently. Official-source searches run first, followed by broader discovery. Search indexing and source availability can delay or omit very recent announcements; this is not a guarantee of instant or exhaustive coverage.",
   "ticker": [
-    "How Updates to Meta's AI Models Help App Advertisers Optimize for Longer-Term Value - Facebook",
     "Salesforce and OpenAI bring CRM workflows to ChatGPT: Can AI agents transform enterprise operations? - ET Edge Insights",
     "Update your app SDK version for Google Ads conversion measurement - Google Help",
     "Bing Puts Sponsored Product Carousels Inside AI Overviews - https://www.thekeyword.co/",
+    "Google Ads Help - Google Help",
     "Salesforce and OpenAI bring enterprise CRM into ChatGPT - DQ",
     "VOC.AI Opens Amazon Review Data to Product Teams, Marketers - openPR.com",
-    "BiViSee Publishes Closed-Loop Revenue Attribution Framework Connecting Lead Generation With Sales Outcomes - USA Today",
-    "Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration - Facebook"
+    "BiViSee Publishes Closed-Loop Revenue Attribution Framework Connecting Lead Generation With Sales Outcomes - USA Today"
   ],
   "sections": [
     {
@@ -29,6 +28,14 @@
           "source": "Google Help",
           "when": "5 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdHh3TTlBYy1IRkZjRS1UR1JySEhxc3dJZU0wUDRWZ3U0cE9WbGUwSnpCWVpqNXlmRVRMUjVsZGotdmV4Q1NrTEtaVHFfMnVjLWExQXlKYzJQQk1yT2tfV1lsNE55eHdhZXpEU0xSSnVhU1RkOWxTbi1JS2c5TzhmX29Gc1MwbDc2TGc?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
+        {
+          "title": "Google Ads Help - Google Help",
+          "summary": ". For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+          "source": "Google Help",
+          "when": "5 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSTU1QmIxRDI1bnRiRDA3cFljclQ0MmFWOUtXSnBVejBrSFR6Z1R0RFlwT2UzZkxlbExESzVGc193Qnhka00wRUN6S1cxQ2FaeFFDZDE5ZVlSTmh3Q3MtNWdwSW9GMGVDOENqZlRvbVZVTG1EWkVzOVVrTUNnZWNhOHMxaUtQdDZTVnBXVi0zZGZNTGFNU3NWbUFIaVNkTmd5NXIxSFVwd0lEbGlUSHdzQTlrWTJUUmVObk9FTw?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -55,7 +62,8 @@
           "source": "Facebook",
           "when": "5 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqOEVjWm1LTW5DbUk1eDhQWFlwN3ZuZHZOdzR4RGRiUjFRMjdFeFRpQlRrbkxGdnEtd1E4dlIzekVVZ2pFS0cxMVZ6eUtrcjFsczdrUmpsSWtWVDZjX2Z2dUlyTHR2WXQ3RFUxZHhoZk9RSVhX?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         },
         {
           "title": "Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration - Facebook",
@@ -63,7 +71,8 @@
           "source": "Facebook",
           "when": "4 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUNYaEJ3elQ2cTdkMWM0QVpZeHNTaTljMmQ4NEpHSkxCM1VwTjRMR0xlcENMNDUyVTZkNWp4UUNISmVnMVJnOU5hWHVnSHpPODY5UDE2QWVwcG5GV0pmVE9QUUc3TWI1ZU16cmRuY3N4ZmJha1lWaXBISEJTb0JyZzloRXRXRzZ1dkxRRGNHUGg2R1AzWkctMHRLeHJ1a3owV3RmNklhSWI3Q20xVW1tSWdYb1h5ZDg4ZjRDTGllNHQyQmJuTWNv0gHMAUFVX3lxTE1NcTZVaTBpZDlabVFKLXlfelRHV0JYUTZZT1lVX18xQ21uN1lZNWU1R083YWE4MVVYOTZlLU1xT3ZxcG90bTIyN0RKZ2tPTl9pZjh2a1k5Z0Y0TmJVbWFIUTVEWEZJSFpPWFY0MWNwRzc4MWJXSDhTZlRkeDRNSkEtWU93RnU5Yl81Sm9xZWNmSXhnU1ZSTU8xMm12eFVza05FOW9yUzE4cXhMWXdsSWROalA5RXVUNVhHWXZ0dXhVYm5scGhrekVTdDNtLQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         }
       ]
     },
@@ -76,7 +85,8 @@
           "source": "Wisevoter",
           "when": "4 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQXZzWWtkLVhrWmN2emx4YWxsYW55MlZ5R2tvcjd2dUxld0JiUVhJbUk5SWlpVDdIQmI3WExhVWloS1V5ZHNzbEpfb0V1RzVIRTNiQ2lVUUtvSFl3YWNTcmpPb2M3Mnl2Vm0zRy1TY2lndHlYMGVLUmFNZzM3ZHM2UldtT3FabzE5Z1BVa21jbnJVU1l3T3l1a0JmX04?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         }
       ]
     },
@@ -221,32 +231,6 @@
     "intro": "Repeated facts are compressed so the edition highlights what each source adds beyond the common story.",
     "topics": [
       {
-        "topic": "Update your app SDK version for Google Ads conversion measurement - Google Help",
-        "status": "Cross-source coverage",
-        "common_context": "Update your app SDK version for Google Ads conversion measurement Google Help",
-        "unique_points": [
-          {
-            "source": "Google Help",
-            "when": "5 Dec 2026",
-            "point": "Update your app SDK version for Google Ads conversion measurement Google Help",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdHh3TTlBYy1IRkZjRS1UR1JySEhxc3dJZU0wUDRWZ3U0cE9WbGUwSnpCWVpqNXlmRVRMUjVsZGotdmV4Q1NrTEtaVHFfMnVjLWExQXlKYzJQQk1yT2tfV1lsNE55eHdhZXpEU0xSSnVhU1RkOWxTbi1JS2c5TzhmX29Gc1MwbDc2TGc?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "Facebook",
-            "when": "5 Dec 2026",
-            "point": "How Updates to Meta's AI Models Help App Advertisers Optimize for Longer-Term Value Facebook",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqOEVjWm1LTW5DbUk1eDhQWFlwN3ZuZHZOdzR4RGRiUjFRMjdFeFRpQlRrbkxGdnEtd1E4dlIzekVVZ2pFS0cxMVZ6eUtrcjFsczdrUmpsSWtWVDZjX2Z2dUlyTHR2WXQ3RFUxZHhoZk9RSVhX?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "Facebook",
-            "when": "4 Dec 2026",
-            "point": "Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration Facebook",
-            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUNYaEJ3elQ2cTdkMWM0QVpZeHNTaTljMmQ4NEpHSkxCM1VwTjRMR0xlcENMNDUyVTZkNWp4UUNISmVnMVJnOU5hWHVnSHpPODY5UDE2QWVwcG5GV0pmVE9QUUc3TWI1ZU16cmRuY3N4ZmJha1lWaXBISEJTb0JyZzloRXRXRzZ1dkxRRGNHUGg2R1AzWkctMHRLeHJ1a3owV3RmNklhSWI3Q20xVW1tSWdYb1h5ZDg4ZjRDTGllNHQyQmJuTWNv0gHMAUFVX3lxTE1NcTZVaTBpZDlabVFKLXlfelRHV0JYUTZZT1lVX18xQ21uN1lZNWU1R083YWE4MVVYOTZlLU1xT3ZxcG90bTIyN0RKZ2tPTl9pZjh2a1k5Z0Y0TmJVbWFIUTVEWEZJSFpPWFY0MWNwRzc4MWJXSDhTZlRkeDRNSkEtWU93RnU5Yl81Sm9xZWNmSXhnU1ZSTU8xMm12eFVza05FOW9yUzE4cXhMWXdsSWROalA5RXVUNVhHWXZ0dXhVYm5scGhrekVTdDNtLQ?oc=5&hl=en-US&gl=US&ceid=US:en"
-          }
-        ],
-        "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
-      },
-      {
         "topic": "Salesforce and OpenAI bring enterprise CRM into ChatGPT - DQ",
         "status": "Cross-source coverage",
         "common_context": "Salesforce and OpenAI bring enterprise CRM into ChatGPT DQ",
@@ -262,6 +246,26 @@
             "when": "5 Dec 2026",
             "point": "Salesforce and OpenAI bring CRM workflows to ChatGPT: Can AI agents transform enterprise operations?",
             "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPNXR0UHVoU1gtanI3eERVMHNYcnczWkR1X080OGhLdFNzS2tfbVBtc2xCV1RuV2NOTDRsNnhLeGtjZ0NVU0w4aVpGaTktUDYzV1FhOUJqbGNmQkNONFlUUkk4SlYtZmhJYUhHSHR3RUhhNFo4N2xnc0x5Ri1BM0YwWGZKTllyaTlPSktIbU9qS3VvYV9qZmR6bVR0SFBLaF80TTB4bjNpTU11Z1JSckRZREVib1ZGMU94WUxyakVNNW1BNkNqdGNkUVJlaGxOOWFwclVRdVVCa2Rta3k0V212TnZfeV9IYnZ2OFZjbmFVRnhfMDhG?oc=5&hl=en-US&gl=US&ceid=US:en"
+          }
+        ],
+        "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
+      },
+      {
+        "topic": "Google Ads Help - Google Help",
+        "status": "Cross-source coverage",
+        "common_context": "",
+        "unique_points": [
+          {
+            "source": "Google Help",
+            "when": "5 Dec 2026",
+            "point": "Google Ads Help - Google Help",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSTU1QmIxRDI1bnRiRDA3cFljclQ0MmFWOUtXSnBVejBrSFR6Z1R0RFlwT2UzZkxlbExESzVGc193Qnhka00wRUN6S1cxQ2FaeFFDZDE5ZVlSTmh3Q3MtNWdwSW9GMGVDOENqZlRvbVZVTG1EWkVzOVVrTUNnZWNhOHMxaUtQdDZTVnBXVi0zZGZNTGFNU3NWbUFIaVNkTmd5NXIxSFVwd0lEbGlUSHdzQTlrWTJUUmVObk9FTw?oc=5&hl=en-US&gl=US&ceid=US:en"
+          },
+          {
+            "source": "Google Help",
+            "when": "5 Dec 2026",
+            "point": "Update your app SDK version for Google Ads conversion measurement Google Help",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdHh3TTlBYy1IRkZjRS1UR1JySEhxc3dJZU0wUDRWZ3U0cE9WbGUwSnpCWVpqNXlmRVRMUjVsZGotdmV4Q1NrTEtaVHFfMnVjLWExQXlKYzJQQk1yT2tfV1lsNE55eHdhZXpEU0xSSnVhU1RkOWxTbi1JS2c5TzhmX29Gc1MwbDc2TGc?oc=5&hl=en-US&gl=US&ceid=US:en"
           }
         ],
         "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."

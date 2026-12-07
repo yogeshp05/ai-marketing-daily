@@ -1,15 +1,16 @@
 {
   "date": "7 December 2026",
   "lead": {
-    "title": "Update your app SDK version for Google Ads conversion measurement - Google Help",
-    "deck": "Update your app SDK version for Google Ads conversion measurement Google Help. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdHh3TTlBYy1IRkZjRS1UR1JySEhxc3dJZU0wUDRWZ3U0cE9WbGUwSnpCWVpqNXlmRVRMUjVsZGotdmV4Q1NrTEtaVHFfMnVjLWExQXlKYzJQQk1yT2tfV1lsNE55eHdhZXpEU0xSSnVhU1RkOWxTbi1JS2c5TzhmX29Gc1MwbDc2TGc?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "[video] Important Shipping Policy Update For March 2025 In Google Merchant Center - Google Ads Community - Google Help",
+    "deck": "[video] Important Shipping Policy Update For March 2025 In Google Merchant Center - Google Ads Community Google Help. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQVlnLWFXY1YwMmdod2l6Um5ESVJhcS1QUGpkZTZwakNteVlXU1ZkeWlsVURvaE5GZVplb2IxY0hsV3BUdWwxYnV6cldxLUhuaTZobGExeEZTd25wMU5CWXVMQWwtQzN6S05YV2ZVOXljWTd6bkNIWUg5TTdIQUlwMFRRT05GRW1TeERneXBRUXNpTTVkQ05xOFFvZU5jNDZvNFlSVmRmYVptcEZib2dJeUxUWEp6ZWY2Rl94eGsycjIwTUZBeW5fTUlyamxIYWNyNFp5b1VodUhIX2lWSXdWTg?oc=5&hl=en-US&gl=US&ceid=US:en",
     "source": "Google Help",
-    "when": "5 Dec 2026",
+    "when": "6 Dec 2026",
     "image": ""
   },
   "note": "Rolling news edition refreshed frequently. Official-source searches run first, followed by broader discovery. Search indexing and source availability can delay or omit very recent announcements; this is not a guarantee of instant or exhaustive coverage.",
   "ticker": [
+    "[video] Important Shipping Policy Update For March 2025 In Google Merchant Center - Google Ads Community - Google Help",
     "Update your app SDK version for Google Ads conversion measurement - Google Help",
     "Bing Puts Sponsored Product Carousels Inside AI Overviews - https://www.thekeyword.co/",
     "Google Ads Help - Google Help",
@@ -19,6 +20,14 @@
     {
       "name": "Google Ads",
       "stories": [
+        {
+          "title": "[video] Important Shipping Policy Update For March 2025 In Google Merchant Center - Google Ads Community - Google Help",
+          "summary": "[video] Important Shipping Policy Update For March 2025 In Google Merchant Center - Google Ads Community Google Help. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+          "source": "Google Help",
+          "when": "6 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQVlnLWFXY1YwMmdod2l6Um5ESVJhcS1QUGpkZTZwakNteVlXU1ZkeWlsVURvaE5GZVplb2IxY0hsV3BUdWwxYnV6cldxLUhuaTZobGExeEZTd25wMU5CWXVMQWwtQzN6S05YV2ZVOXljWTd6bkNIWUg5TTdIQUlwMFRRT05GRW1TeERneXBRUXNpTTVkQ05xOFFvZU5jNDZvNFlSVmRmYVptcEZib2dJeUxUWEp6ZWY2Rl94eGsycjIwTUZBeW5fTUlyamxIYWNyNFp5b1VodUhIX2lWSXdWTg?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
         {
           "title": "Update your app SDK version for Google Ads conversion measurement - Google Help",
           "summary": "Update your app SDK version for Google Ads conversion measurement Google Help. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
@@ -213,10 +222,16 @@
     "intro": "Repeated facts are compressed so the edition highlights what each source adds beyond the common story.",
     "topics": [
       {
-        "topic": "Google Ads Help - Google Help",
+        "topic": "[video] Important Shipping Policy Update For March 2025 In Google Merchant Center - Google Ads Community - Google Help",
         "status": "Cross-source coverage",
-        "common_context": "",
+        "common_context": "[video] Important Shipping Policy Update For March 2025 In Google Merchant Center - Google Ads Community Google Help",
         "unique_points": [
+          {
+            "source": "Google Help",
+            "when": "6 Dec 2026",
+            "point": "[video] Important Shipping Policy Update For March 2025 In Google Merchant Center - Google Ads Community Google Help",
+            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQVlnLWFXY1YwMmdod2l6Um5ESVJhcS1QUGpkZTZwakNteVlXU1ZkeWlsVURvaE5GZVplb2IxY0hsV3BUdWwxYnV6cldxLUhuaTZobGExeEZTd25wMU5CWXVMQWwtQzN6S05YV2ZVOXljWTd6bkNIWUg5TTdIQUlwMFRRT05GRW1TeERneXBRUXNpTTVkQ05xOFFvZU5jNDZvNFlSVmRmYVptcEZib2dJeUxUWEp6ZWY2Rl94eGsycjIwTUZBeW5fTUlyamxIYWNyNFp5b1VodUhIX2lWSXdWTg?oc=5&hl=en-US&gl=US&ceid=US:en"
+          },
           {
             "source": "Google Help",
             "when": "5 Dec 2026",

@@ -1,25 +1,36 @@
 {
-  "date": "8 December 2026",
+  "date": "9 December 2026",
   "lead": {
-    "title": "Meet Muse: Your Personal AI Agent, Now in the EU - Facebook",
-    "deck": "Meet Muse: Your Personal AI Agent, Now in the EU Facebook. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa0VTLS1qbG9HcV92RXItZDVaRWdPaFlYa2FhNXljNDAyMUoxb2Q4U1ZXR2J1UURlTkhEV0VMRklLenVXcG8yYzhoS2tIZjBfWFMzV1VUVmVGTWVMd0d0dkE1TEszTHowalFqUy0wVnpLNWQwVHpoZU9YaEIxUzhCVTNMMGp2Tjhh0gGOAUFVX3lxTE1vYUh2eFNWczBzNVBHaEZzTGdtRjNYQ3JoTDZzVTBuTGcyVXJpLUo0VTl2QUZVc0RwaVU5NHoxeDFtckNCWUhpMFA0UVkyNDQzbnpIR0dSR01NNFpZTVNlbVpaNHBscWVQUEFnc3FpTndsSTIxQWk5bTFmMHFBXzF4NGVmYzNjUXlUXzA2QlE?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "source": "Facebook",
+    "title": "[video] New Google Merchant Center Installement Attribute Update - Google Ads Community - Google Help",
+    "deck": "[video] New Google Merchant Center Installement Attribute Update - Google Ads Community Google Help. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYXZtOGx3NnNMdmJPQi1aTy1JX05tYXlYSnJYV0RjbFl6VW9TczBEYVZIMjdyX2hJVUtVSVl6Y3kyZ015ZXkwREVpZEhIdHBQb2paMnJ0QlA1THdqc2FMYjZydFByOVZ4SUhkMmNLdkhFSVJVZFRxWjZvYmJCZlhpR1Jla0o0SUl0X2tiaHhPdUNEVURrNGh1TWMzc2E2ZFYxT05vUXVwQ2JJelhEN0ZQTVVuaWZtMGc5eDBYaXpJelItdHI1bE5kNUZIcGFzSHM3?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "source": "Google Help",
     "when": "7 Dec 2026",
     "image": ""
   },
   "note": "Rolling news edition refreshed frequently. Official-source searches run first, followed by broader discovery. Search indexing and source availability can delay or omit very recent announcements; this is not a guarantee of instant or exhaustive coverage.",
   "ticker": [
+    "[video] New Google Merchant Center Installement Attribute Update - Google Ads Community - Google Help",
     "Meet Muse: Your Personal AI Agent, Now in the EU - Facebook",
     "Salesforce and OpenAI deepen ChatGPT advertising ties - MarkHub24",
     "How AI discovery is reshaping brand media budgets for 2027 - Ad Age",
-    "Salesforce lets marketers feed offline purchase data to ChatGPT ads - PPC Land",
-    "Learn How to Make Your Posts Go Further on Threads - Facebook"
+    "Who's suing AI and who's signing latest: NYT sues Elon Musk's SpaceXSI for copyright infringement - Press Gazette",
+    "Location-based Interactive Video Ads expand to AU, JP and IN - Amazon Ads",
+    "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents - Facebook",
+    "Selling on TikTok, $5 Meta Ads, and Industry News - Social Media Examiner"
   ],
   "sections": [
     {
       "name": "Google Ads",
       "stories": [
+        {
+          "title": "[video] New Google Merchant Center Installement Attribute Update - Google Ads Community - Google Help",
+          "summary": "[video] New Google Merchant Center Installement Attribute Update - Google Ads Community Google Help. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+          "source": "Google Help",
+          "when": "7 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYXZtOGx3NnNMdmJPQi1aTy1JX05tYXlYSnJYV0RjbFl6VW9TczBEYVZIMjdyX2hJVUtVSVl6Y3kyZ015ZXkwREVpZEhIdHBQb2paMnJ0QlA1THdqc2FMYjZydFByOVZ4SUhkMmNLdkhFSVJVZFRxWjZvYmJCZlhpR1Jla0o0SUl0X2tiaHhPdUNEVURrNGh1TWMzc2E2ZFYxT05vUXVwQ2JJelhEN0ZQTVVuaWZtMGc5eDBYaXpJelItdHI1bE5kNUZIcGFzSHM3?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
         {
           "title": "How AI discovery is reshaping brand media budgets for 2027 - Ad Age",
           "summary": "How AI discovery is reshaping brand media budgets for 2027 Ad Age. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
@@ -34,13 +45,12 @@
       "name": "Microsoft Ads",
       "stories": [
         {
-          "title": "Bing Puts Sponsored Product Carousels Inside AI Overviews - https://www.thekeyword.co/",
-          "summary": "Bing Puts Sponsored Product Carousels Inside AI Overviews https://www.thekeyword.co/. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
-          "source": "https://www.thekeyword.co/",
-          "when": "6 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TOTdWbnNuc2lzRzdpeVlnTmRjQWowMHh6cmF1MVUwRVdDTDE5ZHo1dFZ0SnNqRlpqZWlvbllaOWNxY3ZjSjBvN0RLU3R4Nzc0d05HdFBrNk80ODZBd2NkS0kxY2FEWDJINjBSZWVNcEFnYWs?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
-          "status": "YTD UPDATE — carried forward because no fresh update was verified"
+          "title": "Who's suing AI and who's signing latest: NYT sues Elon Musk's SpaceXSI for copyright infringement - Press Gazette",
+          "summary": "Who's suing AI and who's signing latest: NYT sues Elon Musk's SpaceXSI for copyright infringement Press Gazette. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+          "source": "Press Gazette",
+          "when": "8 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmlBOGF2YlY3cWZ0dXBrNWU2WV8yMGtJVjFCRUx2eUs3b0NNTzBsenpyOEloaVppUlpMOGxOMWtRX3BJYkcxbV9mZ1d5VzZLMmMzM1RNcXUycnRRTGpKV21FT3dJVkpuYTdQeEdJbzgwdUpJcV9kMEVwbkN3VDZKUVV1RlNEVVI5ZGN4eA?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
         }
       ]
     },
@@ -53,6 +63,22 @@
           "source": "Facebook",
           "when": "7 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa0VTLS1qbG9HcV92RXItZDVaRWdPaFlYa2FhNXljNDAyMUoxb2Q4U1ZXR2J1UURlTkhEV0VMRklLenVXcG8yYzhoS2tIZjBfWFMzV1VUVmVGTWVMd0d0dkE1TEszTHowalFqUy0wVnpLNWQwVHpoZU9YaEIxUzhCVTNMMGp2Tjhh0gGOAUFVX3lxTE1vYUh2eFNWczBzNVBHaEZzTGdtRjNYQ3JoTDZzVTBuTGcyVXJpLUo0VTl2QUZVc0RwaVU5NHoxeDFtckNCWUhpMFA0UVkyNDQzbnpIR0dSR01NNFpZTVNlbVpaNHBscWVQUEFnc3FpTndsSTIxQWk5bTFmMHFBXzF4NGVmYzNjUXlUXzA2QlE?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
+        {
+          "title": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents - Facebook",
+          "summary": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents Facebook. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+          "source": "Facebook",
+          "when": "8 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVV9EcHlReDVYaXcxMkNTZ2pCNnBNUC1UZktxU1hMTGpKc2V6dndtRWpMb1JEb25YeENWSXZ3eVRRMEFWUGtMUlFjSXF6d1Ewelpvbk83QWdaWjRjVDBNd2ZqTklwTkMwbzFVVWtwUVB2VzhVSVQyVjBFZkN2R1E2eEFkMTdBWnRvQlRTWWViS05WQXFKRkVteFBkN1Z2NFlsTTA2VndpazZEVXpHMXFJOElkWdIBuAFBVV95cUxQNmhWZ0Fib3dobkZMdzlfbFpaRE03NVFaUGdNY3M4ZUlQeUhQSVNOS0x1NTI5c0xQakx3cTJBZFpLSEtTN1lybllDeWp5TWVDdzF4Vm4xNGU3YUJGRWt1WGE0TW5rR3VSQmpiVDZIamFqNmM3cmVIMHdyX19XRk1Rc3QxaEpCMUtUcnMxbzRCdGMxMlJnLVE2Zkx4VmVNOUc0eTk5LTFqbTVVeU91Z0xORW85M0lEU2Yz?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
+        {
+          "title": "Introducing Scam Alert on WhatsApp - Facebook",
+          "summary": "Introducing Scam Alert on WhatsApp Facebook. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+          "source": "Facebook",
+          "when": "8 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jRk9rMzNBUG9MeS05c1BRTWRYcWZwYkR0b0ZvaFNWNzJFbW9VTmZtcEhZVWdwaGZfREFmSlNuYUdwSHJaSjdNMDhCb0tzZHVuQUNrcktzN0hHZ2pYdXhFaTk3Uk1PdUZiUGhxRTdvRWRQQlo2VFNZetIBfkFVX3lxTFBaVEp6cWtIa1ZaRE4xcXpzSDA3SzRValgtTWhsdGlmNXVtck8zb29nR2J6OS1MOFBOT0QtNmRlcHp2S3Q3dFFURlI2MFhNRTJuaUItNVhFMDQ3ZkRXZ2hKTGZXajNFTTkwY3JaR3dVOU5POFB2TEtibTRrR3VGQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         },
         {
@@ -69,13 +95,12 @@
       "name": "Amazon Ads",
       "stories": [
         {
-          "title": "AdButler Adds Self-Service and Sales Measurement to Catalyst - Wisevoter",
-          "summary": "AdButler Adds Self-Service and Sales Measurement to Catalyst Wisevoter. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "Wisevoter",
-          "when": "4 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQXZzWWtkLVhrWmN2emx4YWxsYW55MlZ5R2tvcjd2dUxld0JiUVhJbUk5SWlpVDdIQmI3WExhVWloS1V5ZHNzbEpfb0V1RzVIRTNiQ2lVUUtvSFl3YWNTcmpPb2M3Mnl2Vm0zRy1TY2lndHlYMGVLUmFNZzM3ZHM2UldtT3FabzE5Z1BVa21jbnJVU1l3T3l1a0JmX04?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
-          "status": "YTD UPDATE — carried forward because no fresh update was verified"
+          "title": "Location-based Interactive Video Ads expand to AU, JP and IN - Amazon Ads",
+          "summary": "Location-based Interactive Video Ads expand to AU, JP and IN Amazon Ads. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "Amazon Ads",
+          "when": "8 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSWZYMnpZZ1lqSVZQSlVBdEhmN0RTVzNQSDJVZ2Nmb0xVYnRUdElucGdNWWpyaHg2aEJiTkd6MldRM042SDFGODYyRkEtdXYwd0NRQU1RQkdKLTdxOTJ0RmVyRmR2UWlaemlTcjcycHRjSkp3Ymc2eVdyZEI4YTRaOEJTdXEwbDZIVVlVdldBWk00bjJnTG4zRmpwX0NXZ0k3Ry1odTZNMHkxYXhqazlhdm5ZeThQMEhBNXhBaFhXcEN2Q1I0d2Rn?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
         }
       ]
     },
@@ -97,13 +122,20 @@
       "name": "LinkedIn Ads",
       "stories": [
         {
-          "title": "The latest AI-powered martech news and releases - MarTech",
-          "summary": "The latest AI-powered martech news and releases MarTech. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "MarTech",
-          "when": "3 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBra2tjM1Z6R0tQZmxSUHdPTFNsNlczNWdlUjRLVFFMUEtBMHlTSnJxTnJ5dUNPMFNFeXFzdkxDV25pX0l1eWp3bXJSOTZyRzlORm9CaU05S25iMVUzdVMxTHZzeGc5eFNOTDVHRHpxZVkwY09hWEtn?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
-          "status": "YTD UPDATE — carried forward because no fresh update was verified"
+          "title": "Selling on TikTok, $5 Meta Ads, and Industry News - Social Media Examiner",
+          "summary": "Selling on TikTok, $5 Meta Ads, and Industry News Social Media Examiner. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "Social Media Examiner",
+          "when": "8 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN3J4VkRZVUFHVDJqYk1TS1dJRDZFOG5QTjZ2alJ6cTZpN2c1SVc1eDl2ZlN3b1hNRFNSb2FDMmdLMmZYRGpkMUdsNzBNT3JXLXNyekh4dGV1OEdvM3hMcUNIUG14TXRxenVkc2lqY1lVNGRqSzRRcGpoNmwtZEs4N3d1WkVaR2EtNGRZ?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
+        {
+          "title": "LinkedIn Adds Bold Text and Post Previews to Its Composer - https://www.thekeyword.co/",
+          "summary": "LinkedIn Adds Bold Text and Post Previews to Its Composer https://www.thekeyword.co/. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "https://www.thekeyword.co/",
+          "when": "8 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nMW1FUjFKNzcycm43UGJWbi1DVXVFQjJBd09XSjJFSnVrTXpJUWd0d2Vnc1VmMDJxTzlqRWRaQnBCdFhTYU5mZ1dpb1h2T3c3S3RvSVhUeFMxT25BWWExOE1qZlR0TWlyWEVmZmNtQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
         }
       ]
     },
@@ -134,13 +166,20 @@
       "name": "Analytics",
       "stories": [
         {
-          "title": "BiViSee Publishes Closed-Loop Revenue Attribution Framework Connecting Lead Generation With Sales Outcomes - USA Today",
-          "summary": "BiViSee Publishes Closed-Loop Revenue Attribution Framework Connecting Lead Generation With Sales Outcomes USA Today. For performance teams, the important question is how this changes attribution, conversion quality, reporting or optimization signals.",
-          "source": "USA Today",
-          "when": "5 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMjZpMnVwVVhnby1Ba2djbFg1OWVEOWFnUzB0dXRlcEZaLWlZMXVyMC1MWEkzczVLWjk3azYydzFSckZGYjA2SWp0WF9OMzg3NG5EYUpuYjRVeE5PYUZGZ1dTOWZTSmgxUjhEUkZ3TWptdFV4MklKbENrdFFNRC1IakF1VFRaNmlKdnZqSkhNWkhvbjVyOGwtS3NsejUyd3FIQWRobzJwYlNiUFh2VGVUT0thR1hTQzg2WjNXRWYyMlNJVE94T3o0bmFDRzNWUWg2THBNMENKdEl6TjI2RmdTTGFtdzNzZUFFdFMyOEoySQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
-          "status": "YTD UPDATE — carried forward because no fresh update was verified"
+          "title": "Release notes - Google Help",
+          "summary": ". For performance teams, the important question is how this changes attribution, conversion quality, reporting or optimization signals.",
+          "source": "Google Help",
+          "when": "8 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1WFVkZS1iSGlGczNOb1gyRnQ3QURuR3pOa1VKUy1PVEF2OGJwQjM0Q0VaakQzNTFUcGI0M3EwU1lLdFRSc3FVVlhEYy1wd1hEbXdZanVEVFAwcFhvRUUtUUcxRDVIeWlFN1E?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
+        {
+          "title": "Shirofune Adds Adobe Analytics Integration for Cross-Channel Ad Optimization - The Manila Times",
+          "summary": "Shirofune Adds Adobe Analytics Integration for Cross-Channel Ad Optimization The Manila Times. For performance teams, the important question is how this changes attribution, conversion quality, reporting or optimization signals.",
+          "source": "The Manila Times",
+          "when": "8 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQT29rMU9QdzBVLUp0Vndta1BNZ21WQXVOSVh0Sk9lUkpBbnFzUVNmMkMzZUNHdzJhcVJSX3BrVHZCTUZWa3J0cEhWX3dvVXoyMUQ2ck8ydXJiakRrbUhXTFNDY3Y2WmRlem8tNmRQUkZHb1JhMUVXSW5uTkN5d00wYUZTUEVkdkEtVXlmVkNuQkdJY2otUmhJU1FHSlh6ckRpSnlRS2d4RkkxVDFLWlZJU3hvaXhHR3hDUTR3UHFmOUZVa0NLREsxVmxTS1JoYm9hWTB1T1Q3RHBJVjR1ZE9sYVhMcE7SAeoBQVVfeXFMUEFVa3J6RHNjazJMSVU4S3lNd0QzX2pCT05GVmE1bks5ME5VNE8xRTJDU1Q3eFZNYnBHZXRNd1QyaVhwLXE4RnZUQXhORzZGUklITldrb0cwUWE4cFVKbmM3MUEweDNDcG1idWhwOE51RllycEtZd09sUTBWdEFVRGNZOWJhaHdVWDlzX0l0RzZraW8zdWRBVkF6a0VrSVRjRmRRS1RGZWZWd1pocmtUZnVKejJiVHVRVVpvVFdGcGtrQ2pSM0t3d0ZKQmNJdC1PV0cyRFpNUklPVlhRZmJxVzVqczJOd25DeW1n?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
         }
       ]
     },
@@ -197,13 +236,12 @@
       "name": "Ecommerce",
       "stories": [
         {
-          "title": "NIQ and Similarweb Launch Agentic Commerce Measurement, Linking AI Product Recommendations to Online Sales - Business Wire",
-          "summary": "NIQ and Similarweb Launch Agentic Commerce Measurement, Linking AI Product Recommendations to Online Sales Business Wire. For ecommerce teams, this can affect discovery, product feeds, agentic shopping, conversion paths or advertising efficiency.",
-          "source": "Business Wire",
-          "when": "3 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOX29MS1B0YTUzWG5PUUxuZlZYZGN3b3lCYjRVcTQyNE5FNnQ3SFhVdDhOV0RORnZQRFliVGRNNmFGRG9CMWRkeHRRaVRaV3VWdVJ2UXZ6RURJN1l4SXFXVXIxbzVqandtLTZKSGc4SGNWZzlzYTFrMTR1d1BHZ1F0Tlp1LXdJZWFZbUhoQzZ1SVpIRGtmTnN1b3ZkRFRuWTBTc05adjVqMkw5QUdaVERnRXhaeHhIZ1RWcjZlVk9ZZnpXMUZ2d1pDZ1FXNTJ2SXEySkFqUHRxUFhXc3RVbjNJM25YbEdaTlVueWxjUk9WNGdsU2ps?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
-          "status": "YTD UPDATE — carried forward because no fresh update was verified"
+          "title": "New Ecommerce Tools: December 8, 2026 - Practical Ecommerce",
+          "summary": "New Ecommerce Tools: December 8, 2026 Practical Ecommerce. For ecommerce teams, this can affect discovery, product feeds, agentic shopping, conversion paths or advertising efficiency.",
+          "source": "Practical Ecommerce",
+          "when": "8 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oZ0hpM1dYbVZ1aXlxQ0Jnc1R6eW5pR0RyRXpYcUJtVzhOTDZYZ040djNLT0lkNm9TVllmTG9FU3FfWnBZanFGR2w0ODcxMnVuT082NURrLVJjUWFwVXNEYk5aNkdUakdvUmw2dWVmQ01rMmUtbF9SM0lR?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
         }
       ]
     }
@@ -212,6 +250,32 @@
     "title": "Summary — What’s Actually New",
     "intro": "Repeated facts are compressed so the edition highlights what each source adds beyond the common story.",
     "topics": [
+      {
+        "topic": "Release notes - Google Help",
+        "status": "Cross-source coverage",
+        "common_context": "",
+        "unique_points": [
+          {
+            "source": "Google Help",
+            "when": "8 Dec 2026",
+            "point": "Release notes - Google Help",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1WFVkZS1iSGlGczNOb1gyRnQ3QURuR3pOa1VKUy1PVEF2OGJwQjM0Q0VaakQzNTFUcGI0M3EwU1lLdFRSc3FVVlhEYy1wd1hEbXdZanVEVFAwcFhvRUUtUUcxRDVIeWlFN1E?oc=5&hl=en-US&gl=US&ceid=US:en"
+          },
+          {
+            "source": "Amazon Ads",
+            "when": "8 Dec 2026",
+            "point": "Location-based Interactive Video Ads expand to AU, JP and IN Amazon Ads",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSWZYMnpZZ1lqSVZQSlVBdEhmN0RTVzNQSDJVZ2Nmb0xVYnRUdElucGdNWWpyaHg2aEJiTkd6MldRM042SDFGODYyRkEtdXYwd0NRQU1RQkdKLTdxOTJ0RmVyRmR2UWlaemlTcjcycHRjSkp3Ymc2eVdyZEI4YTRaOEJTdXEwbDZIVVlVdldBWk00bjJnTG4zRmpwX0NXZ0k3Ry1odTZNMHkxYXhqazlhdm5ZeThQMEhBNXhBaFhXcEN2Q1I0d2Rn?oc=5&hl=en-US&gl=US&ceid=US:en"
+          },
+          {
+            "source": "Google Help",
+            "when": "7 Dec 2026",
+            "point": "[video] New Google Merchant Center Installement Attribute Update - Google Ads Community Google Help",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYXZtOGx3NnNMdmJPQi1aTy1JX05tYXlYSnJYV0RjbFl6VW9TczBEYVZIMjdyX2hJVUtVSVl6Y3kyZ015ZXkwREVpZEhIdHBQb2paMnJ0QlA1THdqc2FMYjZydFByOVZ4SUhkMmNLdkhFSVJVZFRxWjZvYmJCZlhpR1Jla0o0SUl0X2tiaHhPdUNEVURrNGh1TWMzc2E2ZFYxT05vUXVwQ2JJelhEN0ZQTVVuaWZtMGc5eDBYaXpJelItdHI1bE5kNUZIcGFzSHM3?oc=5&hl=en-US&gl=US&ceid=US:en"
+          }
+        ],
+        "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
+      },
       {
         "topic": "Learn How to Make Your Posts Go Further on Threads - Facebook",
         "status": "Cross-source coverage",

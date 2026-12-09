@@ -11,13 +11,13 @@
   "note": "Rolling news edition refreshed frequently. Official-source searches run first, followed by broader discovery. Search indexing and source availability can delay or omit very recent announcements; this is not a guarantee of instant or exhaustive coverage.",
   "ticker": [
     "[video] New Google Merchant Center Installement Attribute Update - Google Ads Community - Google Help",
-    "Meet Muse: Your Personal AI Agent, Now in the EU - Facebook",
-    "Salesforce and OpenAI deepen ChatGPT advertising ties - MarkHub24",
-    "How AI discovery is reshaping brand media budgets for 2027 - Ad Age",
     "Who's suing AI and who's signing latest: NYT sues Elon Musk's SpaceXSI for copyright infringement - Press Gazette",
+    "DeepSeek V4.1-Flash document analysis API - Dynamic Business",
     "Location-based Interactive Video Ads expand to AU, JP and IN - Amazon Ads",
     "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents - Facebook",
-    "Selling on TikTok, $5 Meta Ads, and Industry News - Social Media Examiner"
+    "Selling on TikTok, $5 Meta Ads, and Industry News - Social Media Examiner",
+    "Introducing Scam Alert on WhatsApp - Facebook",
+    "Automated bidding for video reach and video view campaigns - Google Help"
   ],
   "sections": [
     {
@@ -32,11 +32,11 @@
           "image": ""
         },
         {
-          "title": "How AI discovery is reshaping brand media budgets for 2027 - Ad Age",
-          "summary": "How AI discovery is reshaping brand media budgets for 2027 Ad Age. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
-          "source": "Ad Age",
-          "when": "7 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS2dNWG1zTTVWNUc0UW1VNnlNLXgxU2p4RXRCTzE5UC0yX1BfUnR5SnFqb09SWldTYVZIWndvS1pRS2l2c0U5WTZLYmk0dVdyVW5UaUhIMG1fS291ck1EaVBJN1BzSEFiT0h3RlNPWURZWTFiYk1vY0NVUlp6dm9VNDNvSGM3dE9VWkNMZ1dXV183ZFhfcXZBS1Y0bXJUYm1MRmc?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "title": "Automated bidding for video reach and video view campaigns - Google Help",
+          "summary": "Automated bidding for video reach and video view campaigns Google Help. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+          "source": "Google Help",
+          "when": "8 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbFFNRGFVTEtOMHE4eW1VQlY1SlNTd3BWMFQxaXpTLWZkQkRPb2paX1d3WmdhUWdwSlFMME9JWlk2c2RLTndDOUFINnVoS0JfZk9pNzVLbjJ5Yjh1cDZUUkVqR1lJcmU0SjBQdEVHdkFWejBVRC1aMlJ6U2F6MWJPMk05OTRGcmxS?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -58,14 +58,6 @@
       "name": "Meta Ads",
       "stories": [
         {
-          "title": "Meet Muse: Your Personal AI Agent, Now in the EU - Facebook",
-          "summary": "Meet Muse: Your Personal AI Agent, Now in the EU Facebook. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
-          "source": "Facebook",
-          "when": "7 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa0VTLS1qbG9HcV92RXItZDVaRWdPaFlYa2FhNXljNDAyMUoxb2Q4U1ZXR2J1UURlTkhEV0VMRklLenVXcG8yYzhoS2tIZjBfWFMzV1VUVmVGTWVMd0d0dkE1TEszTHowalFqUy0wVnpLNWQwVHpoZU9YaEIxUzhCVTNMMGp2Tjhh0gGOAUFVX3lxTE1vYUh2eFNWczBzNVBHaEZzTGdtRjNYQ3JoTDZzVTBuTGcyVXJpLUo0VTl2QUZVc0RwaVU5NHoxeDFtckNCWUhpMFA0UVkyNDQzbnpIR0dSR01NNFpZTVNlbVpaNHBscWVQUEFnc3FpTndsSTIxQWk5bTFmMHFBXzF4NGVmYzNjUXlUXzA2QlE?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
           "title": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents - Facebook",
           "summary": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents Facebook. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
           "source": "Facebook",
@@ -79,14 +71,6 @@
           "source": "Facebook",
           "when": "8 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jRk9rMzNBUG9MeS05c1BRTWRYcWZwYkR0b0ZvaFNWNzJFbW9VTmZtcEhZVWdwaGZfREFmSlNuYUdwSHJaSjdNMDhCb0tzZHVuQUNrcktzN0hHZ2pYdXhFaTk3Uk1PdUZiUGhxRTdvRWRQQlo2VFNZetIBfkFVX3lxTFBaVEp6cWtIa1ZaRE4xcXpzSDA3SzRValgtTWhsdGlmNXVtck8zb29nR2J6OS1MOFBOT0QtNmRlcHp2S3Q3dFFURlI2MFhNRTJuaUItNVhFMDQ3ZkRXZ2hKTGZXajNFTTkwY3JaR3dVOU5POFB2TEtibTRrR3VGQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
-          "title": "Learn How to Make Your Posts Go Further on Threads - Facebook",
-          "summary": "Learn How to Make Your Posts Go Further on Threads Facebook. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
-          "source": "Facebook",
-          "when": "7 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORXZyODRUaUlVV0l5bjFJNUUxWlNuMzZqWDNOZTE5OTk5el82WWFlbnQyYnNiWHBrYWl2YU5oNHFtREJibmhzYkctd3FtczhzbVdmQk02NXFURXRMQzVsR0d1Rm5raTVXcndSR05YUTNJd3ZlZF9MTnhjSTBzclV2RDNYZkFkUdIBiwFBVV95cUxOT21NNTRNdDZQczd2aHFyMk5aSWlrZlRfY01EcGM3c1ZfYktvRU9zSHhpbXR0VEZjZFRtNzVXTlZLNUxTN0ZRMjU5QnlXbUZxd1RqSzRPb2J5dlBWWUhEMnBZUDF3Y2xxT1YzQ2FiLTJZNGZtbmdhZXJ5Mk0wVnhaQThzSlY1cF8tRU5N?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -187,14 +171,6 @@
       "name": "AI & Agents",
       "stories": [
         {
-          "title": "Salesforce and OpenAI deepen ChatGPT advertising ties - MarkHub24",
-          "summary": "Salesforce and OpenAI deepen ChatGPT advertising ties MarkHub24. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "MarkHub24",
-          "when": "7 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQThXTFdBNkVWNUdpeTlKanVINlFBLVZ2aWlHYW5Pb3k1S1E4MGJqSk9Na0g5Slk5Z29uZzliSjAzQ1d3eTd2VHpJZk05NVA3UkhjUUN5eXEwTzc4d0dMNVNCVXZ6TG9hTEJrRVBQejEtU1J0eTJBeW9hUFRTcVZaRVNzVmozVjBCRjFIbw?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
           "title": "Salesforce lets marketers feed offline purchase data to ChatGPT ads - PPC Land",
           "summary": "Salesforce lets marketers feed offline purchase data to ChatGPT ads PPC Land. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
           "source": "PPC Land",
@@ -222,13 +198,12 @@
       "name": "MarTech & Automation",
       "stories": [
         {
-          "title": "How to run your own Hostinger API MCP server - Hostinger",
-          "summary": "How to run your own Hostinger API MCP server Hostinger. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "Hostinger",
-          "when": "4 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNkNvUkRRLVlzRE9tdU9BNm4yMGFTNXVCRHh5cS1zRC1VUUc4eU9lTVRiaFZMbUxyZXJ0Qm4wMUpacVJ0V3pqRUREUVBEZXp2cy0tSWo5alFDMXpHcFhST2Y1dER2V0w3Vy1qLUU5YTFPd3ZHWkNETTZQSFBTT0d2Nw?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
-          "status": "YTD UPDATE — carried forward because no fresh update was verified"
+          "title": "DeepSeek V4.1-Flash document analysis API - Dynamic Business",
+          "summary": "DeepSeek V4.1-Flash document analysis API Dynamic Business. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "Dynamic Business",
+          "when": "8 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGV6S1ZNMkU0X2t6SW56MWhSRFhrNVNEcDg3TlRtWHRzY2F3dU9LYUxON2d5TTdFNERrbThsc2ZjUERneHRPYWxLWWUyaWg1Qm5hbHhwNjZNemV0bE5YRUNWbFZHWEc5WmNWTksyUmMzYTU4Z0dWZmhmYV92a1NYU3RhMzIxZnAyNEtv?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
         }
       ]
     },
@@ -269,49 +244,15 @@
           },
           {
             "source": "Google Help",
+            "when": "8 Dec 2026",
+            "point": "Automated bidding for video reach and video view campaigns Google Help",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbFFNRGFVTEtOMHE4eW1VQlY1SlNTd3BWMFQxaXpTLWZkQkRPb2paX1d3WmdhUWdwSlFMME9JWlk2c2RLTndDOUFINnVoS0JfZk9pNzVLbjJ5Yjh1cDZUUkVqR1lJcmU0SjBQdEVHdkFWejBVRC1aMlJ6U2F6MWJPMk05OTRGcmxS?oc=5&hl=en-US&gl=US&ceid=US:en"
+          },
+          {
+            "source": "Google Help",
             "when": "7 Dec 2026",
             "point": "[video] New Google Merchant Center Installement Attribute Update - Google Ads Community Google Help",
             "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYXZtOGx3NnNMdmJPQi1aTy1JX05tYXlYSnJYV0RjbFl6VW9TczBEYVZIMjdyX2hJVUtVSVl6Y3kyZ015ZXkwREVpZEhIdHBQb2paMnJ0QlA1THdqc2FMYjZydFByOVZ4SUhkMmNLdkhFSVJVZFRxWjZvYmJCZlhpR1Jla0o0SUl0X2tiaHhPdUNEVURrNGh1TWMzc2E2ZFYxT05vUXVwQ2JJelhEN0ZQTVVuaWZtMGc5eDBYaXpJelItdHI1bE5kNUZIcGFzSHM3?oc=5&hl=en-US&gl=US&ceid=US:en"
-          }
-        ],
-        "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
-      },
-      {
-        "topic": "Learn How to Make Your Posts Go Further on Threads - Facebook",
-        "status": "Cross-source coverage",
-        "common_context": "Learn How to Make Your Posts Go Further on Threads Facebook",
-        "unique_points": [
-          {
-            "source": "Facebook",
-            "when": "7 Dec 2026",
-            "point": "Learn How to Make Your Posts Go Further on Threads Facebook",
-            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORXZyODRUaUlVV0l5bjFJNUUxWlNuMzZqWDNOZTE5OTk5el82WWFlbnQyYnNiWHBrYWl2YU5oNHFtREJibmhzYkctd3FtczhzbVdmQk02NXFURXRMQzVsR0d1Rm5raTVXcndSR05YUTNJd3ZlZF9MTnhjSTBzclV2RDNYZkFkUdIBiwFBVV95cUxOT21NNTRNdDZQczd2aHFyMk5aSWlrZlRfY01EcGM3c1ZfYktvRU9zSHhpbXR0VEZjZFRtNzVXTlZLNUxTN0ZRMjU5QnlXbUZxd1RqSzRPb2J5dlBWWUhEMnBZUDF3Y2xxT1YzQ2FiLTJZNGZtbmdhZXJ5Mk0wVnhaQThzSlY1cF8tRU5N?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "Facebook",
-            "when": "7 Dec 2026",
-            "point": "Meet Muse: Your Personal AI Agent, Now in the EU Facebook",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa0VTLS1qbG9HcV92RXItZDVaRWdPaFlYa2FhNXljNDAyMUoxb2Q4U1ZXR2J1UURlTkhEV0VMRklLenVXcG8yYzhoS2tIZjBfWFMzV1VUVmVGTWVMd0d0dkE1TEszTHowalFqUy0wVnpLNWQwVHpoZU9YaEIxUzhCVTNMMGp2Tjhh0gGOAUFVX3lxTE1vYUh2eFNWczBzNVBHaEZzTGdtRjNYQ3JoTDZzVTBuTGcyVXJpLUo0VTl2QUZVc0RwaVU5NHoxeDFtckNCWUhpMFA0UVkyNDQzbnpIR0dSR01NNFpZTVNlbVpaNHBscWVQUEFnc3FpTndsSTIxQWk5bTFmMHFBXzF4NGVmYzNjUXlUXzA2QlE?oc=5&hl=en-US&gl=US&ceid=US:en"
-          }
-        ],
-        "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
-      },
-      {
-        "topic": "Salesforce lets marketers feed offline purchase data to ChatGPT ads - PPC Land",
-        "status": "Cross-source coverage",
-        "common_context": "Salesforce lets marketers feed offline purchase data to ChatGPT ads PPC Land",
-        "unique_points": [
-          {
-            "source": "PPC Land",
-            "when": "8 Dec 2026",
-            "point": "Salesforce lets marketers feed offline purchase data to ChatGPT ads PPC Land",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSGJMRWpIZWxXN2NuYUo0UmVCclhFcHRXSU9HaGJwejlfd1BwbXRJcVprbWRUVEk5YXZ3M1dXSDZTLTZHeEhGeXppNDgxQzFyYk9QWmRSS2gxdXp0NjBZdkw0MjJ3MkVidlZsbDdtME5JVTBhOWg1UFNVYkpiNTBWSDJBMWsxWHZMRmRMejdB?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "MarkHub24",
-            "when": "7 Dec 2026",
-            "point": "Salesforce and OpenAI deepen ChatGPT advertising ties MarkHub24",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQThXTFdBNkVWNUdpeTlKanVINlFBLVZ2aWlHYW5Pb3k1S1E4MGJqSk9Na0g5Slk5Z29uZzliSjAzQ1d3eTd2VHpJZk05NVA3UkhjUUN5eXEwTzc4d0dMNVNCVXZ6TG9hTEJrRVBQejEtU1J0eTJBeW9hUFRTcVZaRVNzVmozVjBCRjFIbw?oc=5&hl=en-US&gl=US&ceid=US:en"
           }
         ],
         "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."

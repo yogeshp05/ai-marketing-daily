@@ -1,28 +1,35 @@
 {
-  "date": "12 December 2026",
+  "date": "13 December 2026",
   "lead": {
-    "title": "Google Advertising and Measurement Developer Blog | Ads - Google Blog - Google",
-    "deck": "Google Advertising and Measurement Developer Blog | Ads - Google Blog Google. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sVXY5R3liQWhNVE9wYWt5VWh6V3hHcGlJOXlBeldzbUJvRzJPWXRPNXc0QlBfYWYwbXc1Z1czYUVqYXh6Yjl2MlZBbEs1dXBBc2EydmNtcDlEaTZrN2FUSk5JaldOazVBaDBrd0NqSG5KQTBL?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "source": "Google",
-    "when": "11 Dec 2026",
+    "title": "How to update registered address? - Google Ads Community - Google Help",
+    "deck": ". For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdVZKQXlYenkzSmdMWGFRczF0U0lDSUFUeHlfRWRrdkNtZmNPSjRWTTRsOTR1S2hTMzdnaE5ocnBYbGw0ck1rRUJCanBBWHJGcUw4QVhmUWZmOUkzRXpnekE1U1AyWmpsZW5pa09oWUVkYjBXUGllN0VYYm5pemh5bUd4RlNQckhNYzhiWC1mSkUyNE10TFFuYzFEUjY?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "source": "Google Help",
+    "when": "12 Dec 2026",
     "image": ""
   },
   "note": "Rolling news edition refreshed frequently. Official-source searches run first, followed by broader discovery. Search indexing and source availability can delay or omit very recent announcements; this is not a guarantee of instant or exhaustive coverage.",
   "ticker": [
+    "How to update registered address? - Google Ads Community - Google Help",
     "Introducing GPT‑6.3 Astra - OpenAI",
     "Google Advertising and Measurement Developer Blog | Ads - Google Blog - Google",
-    "How to update registered address? - Google Ads Community - Google Help",
-    "UCP checkout expands to YouTube Ads, Shopify, Stripe and more: what merchants need to know - OpenTools",
-    "Who's suing AI and who's signing latest: NYT sues Elon Musk's SpaceXSI for copyright infringement - Press Gazette",
+    "Microsoft names the campaigns that reach Pinterest and its Discover feed - PPC Land",
     "Google Ads Help - Google Help",
-    "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
-    "Idomoo And Samsung Aim To Make Pricey Video Ad Production A Thing Of The Past - AdExchanger"
+    "UCP checkout expands to YouTube Ads, Shopify, Stripe and more: what merchants need to know - OpenTools",
+    "Google's Demand Gen year in review: ten tools, no figures - PPC Land"
   ],
   "sections": [
     {
       "name": "Google Ads",
       "stories": [
+        {
+          "title": "How to update registered address? - Google Ads Community - Google Help",
+          "summary": ". For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+          "source": "Google Help",
+          "when": "12 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdVZKQXlYenkzSmdMWGFRczF0U0lDSUFUeHlfRWRrdkNtZmNPSjRWTTRsOTR1S2hTMzdnaE5ocnBYbGw0ck1rRUJCanBBWHJGcUw4QVhmUWZmOUkzRXpnekE1U1AyWmpsZW5pa09oWUVkYjBXUGllN0VYYm5pemh5bUd4RlNQckhNYzhiWC1mSkUyNE10TFFuYzFEUjY?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
         {
           "title": "Google Advertising and Measurement Developer Blog | Ads - Google Blog - Google",
           "summary": "Google Advertising and Measurement Developer Blog | Ads - Google Blog Google. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
@@ -32,19 +39,19 @@
           "image": ""
         },
         {
-          "title": "How to update registered address? - Google Ads Community - Google Help",
-          "summary": ". For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
-          "source": "Google Help",
-          "when": "11 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ3hGSHRRdmpFLWVacG5JRGpycWcwYWZ3c0R4UWZCT2ozenIyX2Z3QVVFX044YjJWTmVHV2R6WVVLUDlxU0JPOWJxMG0tb193b0NrT3hESVJPUFpLd19nUTRPOXdaVGN0MXkxSkhzMDRBeC1oMVlaX3oxQW1LRFY3VW9jeDMtLWV0X1hkU294S3loSzkwTm9uTEtKWlU?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
           "title": "Google Ads Help - Google Help",
           "summary": ". For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
           "source": "Google Help",
           "when": "11 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVnB5SG1xRFlFOEo5cjE2WUZGTkc0LUpwMmRPbHh4cmZ1NmdPRUM3VHRFOWhENE5ibEtqQk91YXNJNUFla2NsclRhTlBxbGFLWmIxd2tlcnhEYzZMR3ZSNjI1VExtV3c4NjFaZzFSV3EySUJQTnBTZHFERjQ5V2FxdEcxb3lzcDFoVGJlUkRhTmFpVzJTOW5GYmRyUHQwdV82SkVDbkJSOWI0ekRxWGwycUl5c1lWYlRYZVpPWXlKM1dQQTFaME1ob3N3NnU?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa19COGF6aUtnV281SURnQXpHQ2hnaVRCbTFzQy1pcmtjYlY2dmZneTNOVXdZZUVpOGxHZEl6NWlONS1GMDBGRGFjeExtRlQ3RlJsTnZPOEpPeTVCOEZ1X3Bsb2hNQUt6eXM4Um5yOXJkY0htUFJJWDRIeFIxemwwNTFxaVFoOHlfdVJpWi1kTEtjOFJBNEx4RnpPUmVHdE9TYXA0dkJhWEVHb0lMMDBmX0poV2ZfZjRRQXc?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
+        {
+          "title": "Google's Demand Gen year in review: ten tools, no figures - PPC Land",
+          "summary": "Google's Demand Gen year in review: ten tools, no figures PPC Land. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+          "source": "PPC Land",
+          "when": "12 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNWmYtMWdRUFl0dGRmNGppUHB2RjRIWks5TzczNTBtZkZWSjR4ODItUXAyajZKUV9yZGYtNDUxWE1PLTRUNy1NdVpGZGtTVnNubVVOdzNfdkRQUjl6aDM2U0xvclBKczJZZ1lRZFdTYWtfdVNEOXpaWVFpb1Y?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -53,11 +60,11 @@
       "name": "Microsoft Ads",
       "stories": [
         {
-          "title": "Who's suing AI and who's signing latest: NYT sues Elon Musk's SpaceXSI for copyright infringement - Press Gazette",
-          "summary": "Who's suing AI and who's signing latest: NYT sues Elon Musk's SpaceXSI for copyright infringement Press Gazette. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
-          "source": "Press Gazette",
-          "when": "11 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmlBOGF2YlY3cWZ0dXBrNWU2WV8yMGtJVjFCRUx2eUs3b0NNTzBsenpyOEloaVppUlpMOGxOMWtRX3BJYkcxbV9mZ1d5VzZLMmMzM1RNcXUycnRRTGpKV21FT3dJVkpuYTdQeEdJbzgwdUpJcV9kMEVwbkN3VDZKUVV1RlNEVVI5ZGN4eA?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "title": "Microsoft names the campaigns that reach Pinterest and its Discover feed - PPC Land",
+          "summary": "Microsoft names the campaigns that reach Pinterest and its Discover feed PPC Land. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+          "source": "PPC Land",
+          "when": "12 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMEVkNmp3UzBabno1WmlhTTN1bUpfeU5EZDZ2MTlJUVU3VXZlUlN2WGt2aEszWUFGZ1Y1VlFzRkNUOEl5Z2xaQ1VON1ppeWxXNkluZENaZlgxTGxFUG9ORjhkQUVRdnU2WWhORlRBVkhGdXg1ajRSUE9aaHlnTWhKX0x4UFhZa1ZsazNkSmt1ejV2ajVV?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -156,14 +163,6 @@
           "when": "11 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVl9Qc2RsTWZQX0ZJdTNxMTdVM2VMcUZJOEpxNXV3aEVkQWVaSnVTUlZCOHpIbEI5eWI2Ukg1T3c3SzZGSjkyZWFiSVFHQkdfclpoZThfZ2lHMFlIRDM5bTZJTFRyRzR1S2FPYzY4Rzk0VFdYVEllV29sRHMxQkc1Z0tpZnVqNlZFREpKVnU4S3E?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
-        },
-        {
-          "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
-          "summary": "Updating the alignment and AI R&D risk assessments from our August Risk Report Anthropic. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "Anthropic",
-          "when": "11 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
         }
       ]
     },
@@ -176,14 +175,6 @@
           "source": "OpenAI",
           "when": "12 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uV25STVpBRlIzQW9qQzg0MGhuVUxhZ3pGQjJJS05UMHFxYWVZMWdWcW5tZ19yejBMLTc1dXdtcUR6dy1FWElWTXJBVjJ5TTBSOG5PZ25hbVdOSW5hVk1kMQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
-          "title": "Idomoo And Samsung Aim To Make Pricey Video Ad Production A Thing Of The Past - AdExchanger",
-          "summary": "Idomoo And Samsung Aim To Make Pricey Video Ad Production A Thing Of The Past AdExchanger. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "AdExchanger",
-          "when": "11 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUjBZc1BJNHl0aFIxeTVqa0JTdWJrU05vQlphS1dldVkwRE1pNXBJbml4NEFPRVVzZHpXeTgtT3ZSN3Y2S2hHcjlka04yUnVybFFQb3dOaGZ1cklVZnhCZHBla0Vjb1ZOcmpKQl9qQjczWmZhUFJOY0o3cUZwbldIUDJXYXVTTzdtSWlnbzBlZzUtQzY4UXUzOER3UTZWdWJ2eDA4ZXdrZXNrOG8wdm1Z?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -222,27 +213,47 @@
     "intro": "Repeated facts are compressed so the edition highlights what each source adds beyond the common story.",
     "topics": [
       {
-        "topic": "Google Advertising and Measurement Developer Blog | Ads - Google Blog - Google",
+        "topic": "How to update registered address? - Google Ads Community - Google Help",
         "status": "Cross-source coverage",
-        "common_context": "Google Advertising and Measurement Developer Blog | Ads - Google Blog Google",
+        "common_context": "",
         "unique_points": [
           {
-            "source": "Google",
-            "when": "11 Dec 2026",
-            "point": "Google Advertising and Measurement Developer Blog | Ads - Google Blog Google",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sVXY5R3liQWhNVE9wYWt5VWh6V3hHcGlJOXlBeldzbUJvRzJPWXRPNXc0QlBfYWYwbXc1Z1czYUVqYXh6Yjl2MlZBbEs1dXBBc2EydmNtcDlEaTZrN2FUSk5JaldOazVBaDBrd0NqSG5KQTBL?oc=5&hl=en-US&gl=US&ceid=US:en"
+            "source": "Google Help",
+            "when": "12 Dec 2026",
+            "point": "How to update registered address? - Google Ads Community - Google Help",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdVZKQXlYenkzSmdMWGFRczF0U0lDSUFUeHlfRWRrdkNtZmNPSjRWTTRsOTR1S2hTMzdnaE5ocnBYbGw0ck1rRUJCanBBWHJGcUw4QVhmUWZmOUkzRXpnekE1U1AyWmpsZW5pa09oWUVkYjBXUGllN0VYYm5pemh5bUd4RlNQckhNYzhiWC1mSkUyNE10TFFuYzFEUjY?oc=5&hl=en-US&gl=US&ceid=US:en"
           },
           {
             "source": "Google Help",
             "when": "11 Dec 2026",
             "point": "Google Ads Help - Google Help",
-            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVnB5SG1xRFlFOEo5cjE2WUZGTkc0LUpwMmRPbHh4cmZ1NmdPRUM3VHRFOWhENE5ibEtqQk91YXNJNUFla2NsclRhTlBxbGFLWmIxd2tlcnhEYzZMR3ZSNjI1VExtV3c4NjFaZzFSV3EySUJQTnBTZHFERjQ5V2FxdEcxb3lzcDFoVGJlUkRhTmFpVzJTOW5GYmRyUHQwdV82SkVDbkJSOWI0ekRxWGwycUl5c1lWYlRYZVpPWXlKM1dQQTFaME1ob3N3NnU?oc=5&hl=en-US&gl=US&ceid=US:en"
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa19COGF6aUtnV281SURnQXpHQ2hnaVRCbTFzQy1pcmtjYlY2dmZneTNOVXdZZUVpOGxHZEl6NWlONS1GMDBGRGFjeExtRlQ3RlJsTnZPOEpPeTVCOEZ1X3Bsb2hNQUt6eXM4Um5yOXJkY0htUFJJWDRIeFIxemwwNTFxaVFoOHlfdVJpWi1kTEtjOFJBNEx4RnpPUmVHdE9TYXA0dkJhWEVHb0lMMDBmX0poV2ZfZjRRQXc?oc=5&hl=en-US&gl=US&ceid=US:en"
           },
           {
-            "source": "Google Help",
+            "source": "Google",
             "when": "11 Dec 2026",
-            "point": "How to update registered address? - Google Ads Community - Google Help",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ3hGSHRRdmpFLWVacG5JRGpycWcwYWZ3c0R4UWZCT2ozenIyX2Z3QVVFX044YjJWTmVHV2R6WVVLUDlxU0JPOWJxMG0tb193b0NrT3hESVJPUFpLd19nUTRPOXdaVGN0MXkxSkhzMDRBeC1oMVlaX3oxQW1LRFY3VW9jeDMtLWV0X1hkU294S3loSzkwTm9uTEtKWlU?oc=5&hl=en-US&gl=US&ceid=US:en"
+            "point": "Google Advertising and Measurement Developer Blog | Ads - Google Blog Google",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sVXY5R3liQWhNVE9wYWt5VWh6V3hHcGlJOXlBeldzbUJvRzJPWXRPNXc0QlBfYWYwbXc1Z1czYUVqYXh6Yjl2MlZBbEs1dXBBc2EydmNtcDlEaTZrN2FUSk5JaldOazVBaDBrd0NqSG5KQTBL?oc=5&hl=en-US&gl=US&ceid=US:en"
+          }
+        ],
+        "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
+      },
+      {
+        "topic": "Microsoft names the campaigns that reach Pinterest and its Discover feed - PPC Land",
+        "status": "Cross-source coverage",
+        "common_context": "Microsoft names the campaigns that reach Pinterest and its Discover feed PPC Land",
+        "unique_points": [
+          {
+            "source": "PPC Land",
+            "when": "12 Dec 2026",
+            "point": "Microsoft names the campaigns that reach Pinterest and its Discover feed PPC Land",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMEVkNmp3UzBabno1WmlhTTN1bUpfeU5EZDZ2MTlJUVU3VXZlUlN2WGt2aEszWUFGZ1Y1VlFzRkNUOEl5Z2xaQ1VON1ppeWxXNkluZENaZlgxTGxFUG9ORjhkQUVRdnU2WWhORlRBVkhGdXg1ajRSUE9aaHlnTWhKX0x4UFhZa1ZsazNkSmt1ejV2ajVV?oc=5&hl=en-US&gl=US&ceid=US:en"
+          },
+          {
+            "source": "PPC Land",
+            "when": "12 Dec 2026",
+            "point": "Google's Demand Gen year in review: ten tools, no figures PPC Land",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNWmYtMWdRUFl0dGRmNGppUHB2RjRIWks5TzczNTBtZkZWSjR4ODItUXAyajZKUV9yZGYtNDUxWE1PLTRUNy1NdVpGZGtTVnNubVVOdzNfdkRQUjl6aDM2U0xvclBKczJZZ1lRZFdTYWtfdVNEOXpaWVFpb1Y?oc=5&hl=en-US&gl=US&ceid=US:en"
           }
         ],
         "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."

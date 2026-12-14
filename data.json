@@ -1,5 +1,5 @@
 {
-  "date": "14 December 2026",
+  "date": "15 December 2026",
   "lead": {
     "title": "Amazon lets AI agents create and delete advertising audiences - PPC Land",
     "deck": "Amazon lets AI agents create and delete advertising audiences PPC Land. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
@@ -12,10 +12,12 @@
   "ticker": [
     "Amazon lets AI agents create and delete advertising audiences - PPC Land",
     "TikTok's four-course AI path teaches advertisers to hand ad work to agents - PPC Land",
-    "How to update registered address? - Google Ads Community - Google Help",
-    "About the Search insights report - Google Help",
-    "Frontier AI Governance, Modular Compute, and Machine-Speed Patching After the Miami G20 Summit + Video - Howl.Link",
-    "Google Ads Developer Blog - Google"
+    "Hue.AI Launches a Creative Studio Built Around Competing AI Models - NewsBreak: Local News & Alerts",
+    "Meet Skydive - OpenAI",
+    "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa” - OpenAI",
+    "AI transforms digital design and video creation - London Daily News",
+    "Top 10 Best Growth Marketing Agencies In India In 2027 - Inventiva",
+    "Top 10 Best Google Ads Agencies In India In 2027 - Inventiva"
   ],
   "sections": [
     {
@@ -27,7 +29,8 @@
           "source": "Google Help",
           "when": "13 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ0dqVl9sT3VURXNEWnkzMlo4cExkYlhEVWtVbXlZNlVSMTBYVlJlbUdJUk9OTV9BTnNTQzJiWHM1Vi0zZTVXOGN5dUZPelVyU1JlQi1iYjdtcG5MWm9iTGQ4QjJKMUZjMVVBR1Y2QlYyMG1ac3BKVVctVlZmZ3ZjVnlLYzhid3ZWR1BlcGFGSjdfUlVYcmFhSDlVMzE?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         },
         {
           "title": "About the Search insights report - Google Help",
@@ -35,7 +38,8 @@
           "source": "Google Help",
           "when": "14 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQc3BBRFFmTVdlanhtSEFQcm9Zd2ZHYl91TG1yU0ZJaW1NdF96WDZUWE5pbmF3aTJZWVpGdWdIdWd0OFpwaTRUQjVkSmJOVFZvcGppWGUtT0UzVlZueF9IS3Z1Q0lYcVBFR05N?oc=5",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         },
         {
           "title": "Google Ads Developer Blog - Google",
@@ -43,7 +47,8 @@
           "source": "Google",
           "when": "13 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zYjliS0Q1bngzelRONzVmQzdIS3FxZ1RlZnd2TGRacjIxMGhkZ0hKRFlCcTVrMExNNnBZZk9UMmhYc2N1VWtXRGw5OTFPQncxS0p0dlNoVVc3S08zSXB5WlMtSUo0Tl9DazlN?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         }
       ]
     },
@@ -135,13 +140,20 @@
       "name": "Analytics",
       "stories": [
         {
-          "title": "Affiliate Marketing Platform Market to Reach USD 45.53 Billion - openPR.com",
-          "summary": "Affiliate Marketing Platform Market to Reach USD 45.53 Billion openPR.com. For performance teams, the important question is how this changes attribution, conversion quality, reporting or optimization signals.",
-          "source": "openPR.com",
-          "when": "10 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb2tVQklWby1Bc3lXSzRFSE1rX1VmUkJOWVVoUGxTLXJ5WHdNcnBLOVZKbnZsQTl1ZEpZUmREOHNEdWhvaE1pZXVJOWt5TnRFVHliV3hCYlVOY3hCYl9QRVkyUFExa3dsVl9wTEdXNUpXdzB3SHBJdTJmaU8wNDlTdkhZbzJUUnk3R2ducWMyVGU1M1ZBbkMwX3Z4Wkh6dWs?oc=5",
-          "image": "",
-          "status": "YTD UPDATE — carried forward because no fresh update was verified"
+          "title": "Top 10 Best Growth Marketing Agencies In India In 2027 - Inventiva",
+          "summary": "Top 10 Best Growth Marketing Agencies In India In 2027 Inventiva. For performance teams, the important question is how this changes attribution, conversion quality, reporting or optimization signals.",
+          "source": "Inventiva",
+          "when": "14 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR3hDdkktZGVyT05LM0RVd2wxRlRqd29ZOEx4YmJQZWtMeGdYeFQtdmpaOTNYc0lING80am1rbHFlbFhScFhLTDdfVzV5N21RT3RuMDVkejY3WUxhemlSSUhTS0lUaWoyZ2VOS0NDTkoydTNlVXk3aEtNQ0dQeExGTDJpUmtuQ3J1bWVPLThVV0dJbU9R?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
+        {
+          "title": "Top 10 Best Google Ads Agencies In India In 2027 - Inventiva",
+          "summary": "Top 10 Best Google Ads Agencies In India In 2027 Inventiva. For performance teams, the important question is how this changes attribution, conversion quality, reporting or optimization signals.",
+          "source": "Inventiva",
+          "when": "14 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ0F3b28xVC1HLWhETjRxenNqOTAyMENSNmdscUpabGNkVXJSSi01T25Oby0xQ2dHNUhBdjB2UEpkNkdOWTA2UFE1b1hpelBVMGF1QWdUdEtsM01zTmg2U1YyZXpfb0tNR2NFTkpYWC1zNFpBLTJRdnVTcjl0QkNpZVNheGJsMk9BaXdaeA?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
         }
       ]
     },
@@ -170,13 +182,36 @@
       "name": "Creative AI & Design",
       "stories": [
         {
-          "title": "Introducing GPT‑6.3 Astra - OpenAI",
+          "title": "Hue.AI Launches a Creative Studio Built Around Competing AI Models - NewsBreak: Local News & Alerts",
+          "summary": "Hue.AI Launches a Creative Studio Built Around Competing AI Models NewsBreak: Local News & Alerts. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "NewsBreak: Local News & Alerts",
+          "when": "14 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMllmYVM3RXRyRUJHTVRUbERkV1FEbGVqRkZ4dk9FZ0pLN1AtNF8wN3BVQzI1ZWZvVWdiTTBCUE5YbGN1dEtmd1lidDVtWjg2cWdoOXZORHNrSWRlSlNiNEc3dWREb3BlNFdENE41ZUlwQnIwS21adHdOX1hkWWpYbHdiMEFUWDB0SHIxcE9BLUg5SWdtS194dnR0RjZ2cmxCYkR6dFZBbDZWazJfMko4N2JHMnQxNkdsdUFlbVhMRFpMc3M?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
+        {
+          "title": "Meet Skydive - OpenAI",
           "summary": ". For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
           "source": "OpenAI",
-          "when": "12 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uV25STVpBRlIzQW9qQzg0MGhuVUxhZ3pGQjJJS05UMHFxYWVZMWdWcW5tZ19yejBMLTc1dXdtcUR6dy1FWElWTXJBVjJ5TTBSOG5PZ25hbVdOSW5hVk1kMQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
-          "status": "YTD UPDATE — carried forward because no fresh update was verified"
+          "when": "15 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FUDhpTUxfekhMVVBXLVc4cUVRRUF3TEdMNVZHYmpaWUZIeWp2WGw1YWN1YWhsUi1TWi1uNmpyLXY1MENWOWp5WG5TZXg2SFU?oc=5",
+          "image": ""
+        },
+        {
+          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa” - OpenAI",
+          "summary": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa” OpenAI. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "OpenAI",
+          "when": "15 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83cWpIWml2bm8zU3BhVFJBU29BUHlldV9wZ1BWS3RjXzQ3NEhwQ2E1S0t2d3I0REdOellaeXZnQmZhNExHUVJXbWhJSGx5SnNJRm9PSU41bGFQckNLRlE?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
+        {
+          "title": "AI transforms digital design and video creation - London Daily News",
+          "summary": "AI transforms digital design and video creation London Daily News. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "London Daily News",
+          "when": "15 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa2ZlRGR5R2lpOWw2NWZTeGRtdTJGVG0xR3BLcFdWeklTT3VRY1h4TmI1TGdJbDJldW94MmNKNmdPTW5jSkpqWE1GYVBVdXFPYkRUR3V5Q2laaWI3ZXpGNU5zNEZwZGQzcU9lelZ6bXBWOXR4Ni01VUQ4SUVTWnc1ZGRvMA?oc=5",
+          "image": ""
         }
       ]
     },
@@ -233,27 +268,21 @@
         "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
       },
       {
-        "topic": "About the Search insights report - Google Help",
+        "topic": "Top 10 Best Growth Marketing Agencies In India In 2027 - Inventiva",
         "status": "Cross-source coverage",
-        "common_context": "About the Search insights report Google Help",
+        "common_context": "Top 10 Best Growth Marketing Agencies In India In 2027 Inventiva",
         "unique_points": [
           {
-            "source": "Google Help",
+            "source": "Inventiva",
             "when": "14 Dec 2026",
-            "point": "About the Search insights report Google Help",
-            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQc3BBRFFmTVdlanhtSEFQcm9Zd2ZHYl91TG1yU0ZJaW1NdF96WDZUWE5pbmF3aTJZWVpGdWdIdWd0OFpwaTRUQjVkSmJOVFZvcGppWGUtT0UzVlZueF9IS3Z1Q0lYcVBFR05N?oc=5"
+            "point": "Top 10 Best Growth Marketing Agencies In India In 2027 Inventiva",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR3hDdkktZGVyT05LM0RVd2wxRlRqd29ZOEx4YmJQZWtMeGdYeFQtdmpaOTNYc0lING80am1rbHFlbFhScFhLTDdfVzV5N21RT3RuMDVkejY3WUxhemlSSUhTS0lUaWoyZ2VOS0NDTkoydTNlVXk3aEtNQ0dQeExGTDJpUmtuQ3J1bWVPLThVV0dJbU9R?oc=5&hl=en-US&gl=US&ceid=US:en"
           },
           {
-            "source": "Google Help",
-            "when": "13 Dec 2026",
-            "point": "How to update registered address? - Google Ads Community - Google Help",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ0dqVl9sT3VURXNEWnkzMlo4cExkYlhEVWtVbXlZNlVSMTBYVlJlbUdJUk9OTV9BTnNTQzJiWHM1Vi0zZTVXOGN5dUZPelVyU1JlQi1iYjdtcG5MWm9iTGQ4QjJKMUZjMVVBR1Y2QlYyMG1ac3BKVVctVlZmZ3ZjVnlLYzhid3ZWR1BlcGFGSjdfUlVYcmFhSDlVMzE?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "Google",
-            "when": "13 Dec 2026",
-            "point": "Google Ads Developer Blog - Google",
-            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zYjliS0Q1bngzelRONzVmQzdIS3FxZ1RlZnd2TGRacjIxMGhkZ0hKRFlCcTVrMExNNnBZZk9UMmhYc2N1VWtXRGw5OTFPQncxS0p0dlNoVVc3S08zSXB5WlMtSUo0Tl9DazlN?oc=5&hl=en-US&gl=US&ceid=US:en"
+            "source": "Inventiva",
+            "when": "14 Dec 2026",
+            "point": "Top 10 Best Google Ads Agencies In India In 2027 Inventiva",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ0F3b28xVC1HLWhETjRxenNqOTAyMENSNmdscUpabGNkVXJSSi01T25Oby0xQ2dHNUhBdjB2UEpkNkdOWTA2UFE1b1hpelBVMGF1QWdUdEtsM01zTmg2U1YyZXpfb0tNR2NFTkpYWC1zNFpBLTJRdnVTcjl0QkNpZVNheGJsMk9BaXdaeA?oc=5&hl=en-US&gl=US&ceid=US:en"
           }
         ],
         "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."

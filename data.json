@@ -11,18 +11,26 @@
   "note": "Rolling news edition refreshed frequently. Official-source searches run first, followed by broader discovery. Search indexing and source availability can delay or omit very recent announcements; this is not a guarantee of instant or exhaustive coverage.",
   "ticker": [
     "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone - Facebook",
+    "[video] New Google Merchant Center Installement Attribute Update - Google Ads Community - Google Help",
     "Salesforce stitches AI tools into Marketing Cloud. Now what? - MarTech",
     "Daily Search Forum Recap: December 16, 2026 - Search Engine Roundtable",
     "Can Salesforce’s Buying Spree Fix Marketing's AI ROI Problem? - CX Today",
-    "Meta's AI Agent Muse Lands on Windows: Native App Supports x64 and ARM64 - BigGo Finance",
-    "Drive more ROI in 2027 with December’s Google Marketing Platform Drop - blog.google",
-    "AdFury Partners With Duncan & Stone Paper Co., Leading the Brand Into Agentic Ad Creative and Media Optimization Across Channels - Business Wire",
-    "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us - Facebook"
+    "Four US states sue OpenAI, Anthropic, Google and Meta over high-risk AI - Pasquale Pillitteri",
+    "Amazon and Microsoft join White House's AI security pact that OpenAI, Anthropic, Meta, Google signed on Day 1; US government called 'morally ...' - شبكة تواصل الإخبارية",
+    "Drive more ROI in 2027 with December’s Google Marketing Platform Drop - blog.google"
   ],
   "sections": [
     {
       "name": "Google Ads",
       "stories": [
+        {
+          "title": "[video] New Google Merchant Center Installement Attribute Update - Google Ads Community - Google Help",
+          "summary": "[video] New Google Merchant Center Installement Attribute Update - Google Ads Community Google Help. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+          "source": "Google Help",
+          "when": "16 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWndRdGVYVjlOVjYycF9aSldYb0Rxa2FBUWpNZHkzbGkzSV9LdnA1SHVlMU9vMjBEd3gtc2hBYnpTLU11SnFOcld4NUxtaTJWbEZWdGk4SUI2YkhxUFlhbGhmWF80MktZQlVka1J2OTlZWWpMZjV1RWZGT0NNZkNpS0RUQ2tnb3FvbUs0MDYzc19UZlQ1WXpfRHh1VmF3ZGJnV012WGFiZGtvMmJZZUFCVm4waFpaYWJXNEZaTXEyUzMxYlNuVnUwMw?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
         {
           "title": "Drive more ROI in 2027 with December’s Google Marketing Platform Drop - blog.google",
           "summary": "Drive more ROI in 2027 with December’s Google Marketing Platform Drop blog.google. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
@@ -37,14 +45,6 @@
           "source": "Exchange4Media",
           "when": "16 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcmc3QmRjX204TjBqYUFnY190ZmdJczJTVm5NRW52d1VYaVh2Z0pkN3VIS0w5OHZpQTJCazRYRTVpRnlPU1VKRTl4ZnlZd2xhbEV6cGtPTDBLYng3Ry1NbFg4UU15dlpXUDFZbjFmbUpyOHBaWjRzb3hNdU9ZdEVFaGhwdmlKUUxWZUdJaW1lNUpaNUMzdXdrVjhnVjRSMENHekFhMnlCR3V2OHd1WTJaazRwUHdyMDR4TkxwcWFDeFpuSXZYTXR2TFNSaFRBMllIOVRIWVV3MV9GV3VxUzVxd3dmRDhscjRjdFUyQjBoMA?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
-          "title": "Google Ads Help - Google Help",
-          "summary": ". For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
-          "source": "Google Help",
-          "when": "16 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVmtpN3ljS3dvTl9XcWxrV25mZ0lvNnc1eWlTc0l4Vm52WUV3WGw3MG95ZzY5SnhVYXpYT0dpTHBRLXZzZ2l0YWNYbC1pb1lGR2tJVTk1RU9xZnVIVVRWM1YwYU1KR3EtVDNHZUdDNjZ5TGlDZDVIay00VW5fTEJNNWx0VlZmcG5tRl9jeGlWRmpRTU9LRlBJa1owM1pyekdTeGlQMnVSNlRsZzU1OFlhRmtTcmhoNVg4VWlHWlZFMU9zX2ZZNVF2Xw?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -95,7 +95,7 @@
           "summary": "Tell Your Story With New Muse Image and Video Features Facebook. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
           "source": "Facebook",
           "when": "16 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdUMyazM5UzFyLVZfbzJQTUZQaU5JUXRhTWhydW9fLVFGVFdMV2I3b21XME12UXA1Y01MWjJfWElucTJCTzljd09jaDF4ZWhuc1h5RWRBN3BZeGYyTzBmNzJpQkUwNzZRVkxxX01YMHpVSW1wVzB6QzFJXzE3RUZqMjRuUlpLUXRjZnpDUm9uYWJ4UQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdUMyazM5UzFyLVZfbzJQTUZQaU5JUXRhTWhydW9fLVFGVFdMV2I3b21XME12UXA1Y01MWjJfWElucTJCTzljd09jaDF4ZWhuc1h5RWRBN3BZeGYyTzBmNzJpQkUwNzZRVkxxX01YMHpVSW1wVzB6QzFJXzE3RUZqMjRuUlpLUXRjZnpDUm9uYWJ4UdIBlwFBVV95cUxOakExWktXRUd1Wk5ORHhYMVUzSmgwNDRTUTVOeENleDZYdVlNMHNQbURnT0FRazE0TjNHcE5hMUZQTnh3NGFacnFid0FfMkhHazNJSGNIck1DZXd3ZVFaUkhaZlFEZU5IcV9SSnBydzUtUnpOU1JBb3RvcnR5RXktMW9hR1VFVVI0eE01RjFLbDkwUGVrRHZn?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -180,11 +180,19 @@
           "image": ""
         },
         {
-          "title": "Meta's AI Agent Muse Lands on Windows: Native App Supports x64 and ARM64 - BigGo Finance",
-          "summary": "Meta's AI Agent Muse Lands on Windows: Native App Supports x64 and ARM64 BigGo Finance. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "BigGo Finance",
-          "when": "16 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjTTdoWjZLbFlveDBFenI5X2tfY1ZpRkV3c0xtM0RBY185Wjk4TDZZUnQ4Z0RBVGZtbTk1VXMzSnV6QTN5SUN5UGQwdjJrdU03aDdqOVlmNHlnTlNWaEtNYjBvZlpDcldJSzF1bmRqTko1NmhLc1E?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "title": "Four US states sue OpenAI, Anthropic, Google and Meta over high-risk AI - Pasquale Pillitteri",
+          "summary": "Four US states sue OpenAI, Anthropic, Google and Meta over high-risk AI Pasquale Pillitteri. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "Pasquale Pillitteri",
+          "when": "17 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaG9ya1g5QTExaXJOTEM0Rk9LTC1uRlN5ZmZyMWlkaVNfQUM0eUNHNFNCbzZlTjFqRFhEMWcxelE0M21IaHo4YXlQcWhNRE9jaUN3WV94c1hNdTVqVzdOeFdLV3prRUMyMmFaX2lESVd5Z3dzWFpIMk9kQU9BY2l1cENpSzR2SHIxcHRhVGNPQXMtd2pnSW9VMS0tYw?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
+        {
+          "title": "Amazon and Microsoft join White House's AI security pact that OpenAI, Anthropic, Meta, Google signed on Day 1; US government called 'morally ...' - شبكة تواصل الإخبارية",
+          "summary": "Amazon and Microsoft join White House's AI security pact that OpenAI, Anthropic, Meta, Google signed on Day 1; US government called 'morally ...' شبكة تواصل الإخبارية. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "شبكة تواصل الإخبارية",
+          "when": "17 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nTnBZVklUdU5pVGE5cVdQR3h4OUdkOUE3aTRWektRbVlvYjl3RFFZWGRsTGlQb2JJd2VIR1M5T0dvdEU0c3NQbDJ1YjBxYlVRRFQ4?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         },
         {
@@ -193,14 +201,6 @@
           "source": "Anthropic",
           "when": "16 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OUVhEeENQSkExVFVNajBZVGFBSHNEbEZwMzFpZ2trSVRrOTkzTG5hbFFyVFBLcFY3UEVGWDZ4RGVoMXpBNXktQmlqelVPVzJnQ0pTbGo5SzJlWVpwTWI1eEdZektMam8wLTJKeDZCSk1OMXdaQ2k4?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
-          "title": "Advancing the Model Hardware Standard with Arm - Anthropic",
-          "summary": "Advancing the Model Hardware Standard with Arm Anthropic. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "Anthropic",
-          "when": "16 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oc3pzQ3E5OFBwaUl2bXZPUGVmY0szMVc0Zk41c3ZxOWFULWoxY0FuZTJPZ1JINGVxYnh4c0lrOWd1LVdib0JPdEdSaHMyelR1dGhia0psYy1aRmJBY0FvSksycS1zUlBUUUE?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -214,7 +214,8 @@
           "source": "OpenAI",
           "when": "15 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yb3drMjQxcmF1eTZBZG5pc04ySkNhWllJamtnZmJpaWlfcGp4TXNRcDFVNmk2cGY1N2ZUSjBQSmtGamdOWDRhLUxxdXc1OVZZOUVFbi0wa3FiUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         },
         {
           "title": "Dynamic Weird Machine Programming - OpenAI",
@@ -222,7 +223,8 @@
           "source": "OpenAI",
           "when": "15 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iRnNZV2pNclVIZWdoc2JOSUswZ29FVlY1ckNNNjA4UjU0V3Q2RnEtQTVna015UlppbmZ1Zm1PNEU1UTFWQXE4Y1JLQXNuTlFBaDRYTVRFZWR4MUE0VEVSOVJwd2FNX0JYUUhZ?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         }
       ]
     },
@@ -266,7 +268,7 @@
             "source": "Facebook",
             "when": "16 Dec 2026",
             "point": "Tell Your Story With New Muse Image and Video Features Facebook",
-            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdUMyazM5UzFyLVZfbzJQTUZQaU5JUXRhTWhydW9fLVFGVFdMV2I3b21XME12UXA1Y01MWjJfWElucTJCTzljd09jaDF4ZWhuc1h5RWRBN3BZeGYyTzBmNzJpQkUwNzZRVkxxX01YMHpVSW1wVzB6QzFJXzE3RUZqMjRuUlpLUXRjZnpDUm9uYWJ4UQ?oc=5&hl=en-US&gl=US&ceid=US:en"
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdUMyazM5UzFyLVZfbzJQTUZQaU5JUXRhTWhydW9fLVFGVFdMV2I3b21XME12UXA1Y01MWjJfWElucTJCTzljd09jaDF4ZWhuc1h5RWRBN3BZeGYyTzBmNzJpQkUwNzZRVkxxX01YMHpVSW1wVzB6QzFJXzE3RUZqMjRuUlpLUXRjZnpDUm9uYWJ4UdIBlwFBVV95cUxOakExWktXRUd1Wk5ORHhYMVUzSmgwNDRTUTVOeENleDZYdVlNMHNQbURnT0FRazE0TjNHcE5hMUZQTnh3NGFacnFid0FfMkhHazNJSGNIck1DZXd3ZVFaUkhaZlFEZU5IcV9SSnBydzUtUnpOU1JBb3RvcnR5RXktMW9hR1VFVVI0eE01RjFLbDkwUGVrRHZn?oc=5&hl=en-US&gl=US&ceid=US:en"
           },
           {
             "source": "Facebook",
@@ -279,12 +281,6 @@
             "when": "16 Dec 2026",
             "point": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone Facebook",
             "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObGdaV2ZLUURzdGs5UWlPSFBKR1BodXNtQ0htYnR6ZVhwTlFtcF93YmFISlpWLXpPR0pVMExDX2thOGNwbG9idVoydWR1d0xGQW5JVnBUdmxwcjVaWHZvMjBtUXdCNXlUNW9ZMEwxOFJMbDBKNUNVNEV1YTRVX2lMN2h3RVZpSHc1RGp1My1iUkRKOGJPUmJMV0JIQlNwSmdkQnQ3WWptWWRYQ3RTanZabWR0ejNEaTEwLTNj0gHAAUFVX3lxTFBaeTF4UHdMY0hMSzc2UnVPcEQ5TEpIUVBuSzA4MTdiVENFbUpCR1BqLVdaWk9hQ1hlcWY4M2Y5b3dXWFFmQ05GQWNZQTNBZEtaZVZuSHBwWVFYaHhyMnc3R3RmM1dqOXA0QTRBYzVlTUtSelFVNndQeGc2bkZYTkhMSThCYmRFMjM5OUxRVWFVWkJpM1BmaGRsMC1PcE9LV3ZOYTlkTmVOX3k0LW0wR240NG5UWDRNekpqZFNJRnFPeg?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "BigGo Finance",
-            "when": "16 Dec 2026",
-            "point": "Meta's AI Agent Muse Lands on Windows: Native App Supports x64 and ARM64 BigGo Finance",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjTTdoWjZLbFlveDBFenI5X2tfY1ZpRkV3c0xtM0RBY185Wjk4TDZZUnQ4Z0RBVGZtbTk1VXMzSnV6QTN5SUN5UGQwdjJrdU03aDdqOVlmNHlnTlNWaEtNYjBvZlpDcldJSzF1bmRqTko1NmhLc1E?oc=5&hl=en-US&gl=US&ceid=US:en"
           }
         ],
         "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
@@ -317,6 +313,32 @@
             "when": "16 Dec 2026",
             "point": "Can Salesforce’s Buying Spree Fix Marketing's AI ROI Problem?",
             "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWxBT2FsU0lxWDBOVlViajlFOFh2TENxR0hxaDVDV2tMYVBZR2ZuSk5SckE0dFpBN000NXZHY2VyeE1Pc2tucS1BRDB5TEZuX0E3OHVwemRSdUJ2X3I0a2xlbVBQakFMbzZuTWl3ZWZLenJBQV9aV3RHMmRRNEtORGRJc08?oc=5&hl=en-US&gl=US&ceid=US:en"
+          }
+        ],
+        "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
+      },
+      {
+        "topic": "Four US states sue OpenAI, Anthropic, Google and Meta over high-risk AI - Pasquale Pillitteri",
+        "status": "Cross-source coverage",
+        "common_context": "Four US states sue OpenAI, Anthropic, Google and Meta over high-risk AI Pasquale Pillitteri",
+        "unique_points": [
+          {
+            "source": "Pasquale Pillitteri",
+            "when": "17 Dec 2026",
+            "point": "Four US states sue OpenAI, Anthropic, Google and Meta over high-risk AI Pasquale Pillitteri",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaG9ya1g5QTExaXJOTEM0Rk9LTC1uRlN5ZmZyMWlkaVNfQUM0eUNHNFNCbzZlTjFqRFhEMWcxelE0M21IaHo4YXlQcWhNRE9jaUN3WV94c1hNdTVqVzdOeFdLV3prRUMyMmFaX2lESVd5Z3dzWFpIMk9kQU9BY2l1cENpSzR2SHIxcHRhVGNPQXMtd2pnSW9VMS0tYw?oc=5&hl=en-US&gl=US&ceid=US:en"
+          },
+          {
+            "source": "شبكة تواصل الإخبارية",
+            "when": "17 Dec 2026",
+            "point": "Amazon and Microsoft join White House's AI security pact that OpenAI, Anthropic, Meta, Google signed on Day 1; US government called 'morally ...' شبكة تواصل الإخبارية",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nTnBZVklUdU5pVGE5cVdQR3h4OUdkOUE3aTRWektRbVlvYjl3RFFZWGRsTGlQb2JJd2VIR1M5T0dvdEU0c3NQbDJ1YjBxYlVRRFQ4?oc=5&hl=en-US&gl=US&ceid=US:en"
+          },
+          {
+            "source": "The New York Times",
+            "when": "16 Dec 2026",
+            "point": "Companies Over ‘Ultrahazardous Activity’ The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcUtvcEswNWthWFdZWFVwVGloT2VLMHVsc3QtVGZOOThDd2loMDlQb2R1Tl9Jd2JnODZVVE9fMTN1TFVZX21UZ1dKTG4wSTV4STFpeDAySDFuanl5RHF5a1pkenJkWFE3THZMZVR4Wi14MUpNNDhmOU1vVWNSVWxxVWYzNkh5Zw?oc=5&hl=en-US&gl=US&ceid=US:en"
           }
         ],
         "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."

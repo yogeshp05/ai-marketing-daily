@@ -1,23 +1,23 @@
 {
   "date": "18 December 2026",
   "lead": {
-    "title": "Mailazy Releases MCP Connector So Teams Can Set Up Onboarding Emails and Send Newsletters From Claude or ChatGPT - EIN News",
-    "deck": "Mailazy Releases MCP Connector So Teams Can Set Up Onboarding Emails and Send Newsletters From Claude or ChatGPT EIN News. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPXzFWR01Ta1F0c0NJNW0tNzVhVUVCZFVkOHB1TjZEQzNCbW9GUllQSnVSNU9VdzVxalRUdzVpdlVXYVJQLUl1LU9aY0tuVTR5aU5nX014dkxjYklCMDNNS0diU2UwOGt5b3hST1pzMDFWOEZPLVFrRnZJU2t2UGNiVFlxUUlhMXlGMk5CbEZvR3dGcjBqSUlhMDFSYlJDN1o1OVpMb1NpcTJiemYtVjVwVlRmeFZ6cElMazF1d0ZPYi1sUU9NZ2ktWktqTXZValUyNEZ6OHY1S1VBMlRxcXZzRkJxTk9OLURaX1pv?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "source": "EIN News",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video - OpenAI",
+    "deck": "Introducing GPT-Live-1.2 with full-duplex video OpenAI. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "source": "OpenAI",
     "when": "18 Dec 2026",
     "image": ""
   },
   "note": "Rolling news edition refreshed frequently. Official-source searches run first, followed by broader discovery. Search indexing and source availability can delay or omit very recent announcements; this is not a guarantee of instant or exhaustive coverage.",
   "ticker": [
-    "Mailazy Releases MCP Connector So Teams Can Set Up Onboarding Emails and Send Newsletters From Claude or ChatGPT - EIN News",
+    "Introducing GPT-Live-1.2 with full-duplex video - OpenAI",
+    "Google, Bing & ChatGPT Count AI Visibility 3 Different Ways – None Show The Prompt - Search Engine Journal",
+    "Meta launches Muse Video 2 and Muse Image 2 AI models - Pkrevenue.com",
     "Amazon gives AI coding tools a map from its old ad APIs to v1 - PPC Land",
     "Meta launches new AI image and video generation tools via Muse - entARABI",
     "CogitX Brings On Brian Monahan as Strategic Advisor to Scale Agentic Commerce for Retailers - The Des Moines Register",
-    "The latest AI-powered martech news and releases - MarTech",
-    "hiCreator creator marketing platform - Dynamic Business",
-    "DesignsTouch Expands AI-Powered SEO Services Across the Midwest and Beyond - The Des Moines Register",
-    "Run 60-second audio ads in Amazon DVA+ self-service - Amazon Ads"
+    "The Official Swift SDK for MCP Reaches Tier 1 - Model Context Protocol Blog",
+    "DesignsTouch Expands AI-Powered SEO Services Across the Midwest and Beyond - The Des Moines Register"
   ],
   "sections": [
     {
@@ -95,7 +95,7 @@
           "title": "The latest AI-powered martech news and releases - MarTech",
           "summary": "The latest AI-powered martech news and releases MarTech. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
           "source": "MarTech",
-          "when": "18 Dec 2026",
+          "when": "17 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBra2tjM1Z6R0tQZmxSUHdPTFNsNlczNWdlUjRLVFFMUEtBMHlTSnJxTnJ5dUNPMFNFeXFzdkxDV25pX0l1eWp3bXJSOTZyRzlORm9CaU05S25iMVUzdVMxTHZzeGc5eFNOTDVHRHpxZVkwY09hWEtn?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         },
@@ -112,6 +112,14 @@
     {
       "name": "Search & SEO",
       "stories": [
+        {
+          "title": "Google, Bing & ChatGPT Count AI Visibility 3 Different Ways – None Show The Prompt - Search Engine Journal",
+          "summary": "Google, Bing & ChatGPT Count AI Visibility 3 Different Ways – None Show The Prompt Search Engine Journal. For search teams, the key implication is how this changes visibility, query behavior, content strategy, or measurement in AI-driven search.",
+          "source": "Search Engine Journal",
+          "when": "18 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWDh1aGJwbU5NaXhvUzRPVGUyQ1lZUXZDVjdjN1k3Qkd3MmtHYm9pWDBpMlhKNGRiR1F1Y1k5dWhkNHV5RFBfOW1sbXNKYmNoN0xnMGpweVBJX3pHcVFZa1RhUDlXekpUNWx2RW5BV3Q3cm9NVWtCLXd0elBCU3U2T0N0cjdUUXJpTTJhVmVLenBDQzlCbkhYa1pJSlllVE9CZ1RSNUI3M2NHUFotQnpVRUt1c0hVMlE4MjVGZURn?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
         {
           "title": "DesignsTouch Expands AI-Powered SEO Services Across the Midwest and Beyond - The Des Moines Register",
           "summary": "DesignsTouch Expands AI-Powered SEO Services Across the Midwest and Beyond The Des Moines Register. For search teams, the key implication is how this changes visibility, query behavior, content strategy, or measurement in AI-driven search.",
@@ -148,27 +156,19 @@
           "image": ""
         },
         {
+          "title": "The Official Swift SDK for MCP Reaches Tier 1 - Model Context Protocol Blog",
+          "summary": "The Official Swift SDK for MCP Reaches Tier 1 Model Context Protocol Blog. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "Model Context Protocol Blog",
+          "when": "18 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hQmljeHhPOUhSWGhOU3NYa1dvdi1oMHJlMlYzdGZ1Qk9OY3JZQmlrM3RXQWRWWjZmbkR0aWJGZjdSY0pGdFVTQ0M0aHU2X3pCeUJIQVk3empEWU1Xa2R5YUdjNF90MEV2cTRLeA?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
+        {
           "title": "Four US states sue OpenAI, Anthropic, Google and Meta over high-risk AI - Pasquale Pillitteri",
           "summary": "Four US states sue OpenAI, Anthropic, Google and Meta over high-risk AI Pasquale Pillitteri. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
           "source": "Pasquale Pillitteri",
           "when": "17 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaG9ya1g5QTExaXJOTEM0Rk9LTC1uRlN5ZmZyMWlkaVNfQUM0eUNHNFNCbzZlTjFqRFhEMWcxelE0M21IaHo4YXlQcWhNRE9jaUN3WV94c1hNdTVqVzdOeFdLV3prRUMyMmFaX2lESVd5Z3dzWFpIMk9kQU9BY2l1cENpSzR2SHIxcHRhVGNPQXMtd2pnSW9VMS0tYw?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
-          "title": "Amazon and Microsoft join White House's AI security pact that OpenAI, Anthropic, Meta, Google signed on D - The Times of India",
-          "summary": "Amazon and Microsoft join White House's AI security pact that OpenAI, Anthropic, Meta, Google signed on D The Times of India. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "The Times of India",
-          "when": "17 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNTThPZE1nZk91MlJtU1RER0drRDBwcG55Rk9neEI1ZHkxbVJ1MHZSakFUV3FjT204cHlCeGFKa2J1TFROVVk2aWxELTdBVXpwdVVJYUdYdHRyeGM4RnhWYnJob2V3bFp2SEFNZ2dUWHNVQ1VqWE12RDViVUdwNWVCdFhudzlKcXY4RFNkcmppWnZoN2xfY0ZFaDJabFNNemN3em1kVHFwNVhOZDktbTg1blVGOWw3NXhOdzEzWXNaR0ItZFdUNVVNVkFiWklBbl9DMElOZFVwdzRGeWtzeEQ0QlkyLUhBQzdwRE5KQXNjTWtxQ0h0bGx0LWtOMHprYWJaaVRkbjdydW50Zm9HQUtWVmVqRFlvcUdvcEtaQUVYQlM1djlURzhZdnZMUWZ1YTM5SVZ6SGlNRUhwWVBubU1z0gHEAkFVX3lxTFB0bzRsX29SMjJnQzB2bnk4SkhNbXhUM3dpa0xidjhuSjcwMkI1TnFqVk5wWnBFOE0xb1QyVnNCaE9ISHVkSDZfQWVQMVRxb29XUlY2UVA4RTJGQVJaZEcya3pDTW5EOGgyZnFCendPNUZwYURWU2pZY0lZempmMHpHTkhoT3ZiTm9hSFl5N2JmYzNEcW43bzhkWUc1akkxa2ViNjdyaUhkbzAySHRNUHBfTTcxY0FIRDFoOTNUV2pldEZEcFprbkVER19veUpvSHhMbnJoUDJseGNVMGVqbERoTEhJdll6YnFRNC1FcFNGYnk5VFhwWl9vTlR4X2ZBOHJkMFl2ck1oc2ptbzZMclVKZzJ1SlZ3dlUtQi1hRlVvWHB3R1NPZ2Z1b2dUY1o5X2dyQ3M2cE9RT3g1azdDQi11MmdUMg?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
-          "title": "Four US states sue OpenAI, Anthropic, Google and Meta over AI risks - Meteora Web",
-          "summary": "Four US states sue OpenAI, Anthropic, Google and Meta over AI risks Meteora Web. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "Meteora Web",
-          "when": "17 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMWF2S0VtVnFUUDZoUjJLQUNtRUItaU4xdzhsaVdWZmxSY0hrMEpNa180ekp6SjRxVFY4cm5mRmNTZlVDY3FLazJ3QXBYeGFadHp4bk5MSmJVWS13TnVBNUVESlJSM2pvcEhlY3JxN0FkMXVMSXhFOHNhcVVqOE1wNHBSUUxmTlpsNThmcklBRmU?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -176,6 +176,22 @@
     {
       "name": "Creative AI & Design",
       "stories": [
+        {
+          "title": "Introducing GPT-Live-1.2 with full-duplex video - OpenAI",
+          "summary": "Introducing GPT-Live-1.2 with full-duplex video OpenAI. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "OpenAI",
+          "when": "18 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
+        {
+          "title": "Meta launches Muse Video 2 and Muse Image 2 AI models - Pkrevenue.com",
+          "summary": "Meta launches Muse Video 2 and Muse Image 2 AI models Pkrevenue.com. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "Pkrevenue.com",
+          "when": "18 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLVdxM0pCMHZVeXR3Sm90alk0eExzRldZd21QX1Q3YkxkN0RscUxDYlJIeHFwSnFrM1JZUUprSHR2Zm4zYkhnRV9NLVBEQUNUaUx1bW92VWN4Y1BrUVo5SWpaMTlrODdhbnNkLUppVV93MzJKZ3JJOEc5XzU4Y3ZNYTB3?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
         {
           "title": "Meta launches new AI image and video generation tools via Muse - entARABI",
           "summary": "Meta launches new AI image and video generation tools via Muse entARABI. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
@@ -190,27 +206,11 @@
       "name": "MarTech & Automation",
       "stories": [
         {
-          "title": "Mailazy Releases MCP Connector So Teams Can Set Up Onboarding Emails and Send Newsletters From Claude or ChatGPT - EIN News",
-          "summary": "Mailazy Releases MCP Connector So Teams Can Set Up Onboarding Emails and Send Newsletters From Claude or ChatGPT EIN News. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "EIN News",
-          "when": "18 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPXzFWR01Ta1F0c0NJNW0tNzVhVUVCZFVkOHB1TjZEQzNCbW9GUllQSnVSNU9VdzVxalRUdzVpdlVXYVJQLUl1LU9aY0tuVTR5aU5nX014dkxjYklCMDNNS0diU2UwOGt5b3hST1pzMDFWOEZPLVFrRnZJU2t2UGNiVFlxUUlhMXlGMk5CbEZvR3dGcjBqSUlhMDFSYlJDN1o1OVpMb1NpcTJiemYtVjVwVlRmeFZ6cElMazF1d0ZPYi1sUU9NZ2ktWktqTXZValUyNEZ6OHY1S1VBMlRxcXZzRkJxTk9OLURaX1pv?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
           "title": "The latest AI-powered martech news and releases - MarTech",
           "summary": "The latest AI-powered martech news and releases MarTech. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
           "source": "MarTech",
-          "when": "18 Dec 2026",
+          "when": "17 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBra2tjM1Z6R0tQZmxSUHdPTFNsNlczNWdlUjRLVFFMUEtBMHlTSnJxTnJ5dUNPMFNFeXFzdkxDV25pX0l1eWp3bXJSOTZyRzlORm9CaU05S25iMVUzdVMxTHZzeGc5eFNOTDVHRHpxZVkwY09hWEtn?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
-          "title": "hiCreator creator marketing platform - Dynamic Business",
-          "summary": "hiCreator creator marketing platform Dynamic Business. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "Dynamic Business",
-          "when": "18 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWFRLRzh0eUdGZVN6b1RKX08yYV9NUEpZZzZsUTY4SlFUenl0WXduWFRBaXUzUExoN3o5MXlxUmdGbVVoSDFMSGVUajg1VzNNZlVZNlZROUJEUFNJM3o0cklBTjR6aUlUb25xc3JYNW9YZFZ3SDdZVTQwUkZ3UC1uRFZMeHA?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -230,7 +230,7 @@
           "title": "The latest AI-powered martech news and releases - MarTech",
           "summary": "The latest AI-powered martech news and releases MarTech. For ecommerce teams, this can affect discovery, product feeds, agentic shopping, conversion paths or advertising efficiency.",
           "source": "MarTech",
-          "when": "18 Dec 2026",
+          "when": "17 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBra2tjM1Z6R0tQZmxSUHdPTFNsNlczNWdlUjRLVFFMUEtBMHlTSnJxTnJ5dUNPMFNFeXFzdkxDV25pX0l1eWp3bXJSOTZyRzlORm9CaU05S25iMVUzdVMxTHZzeGc5eFNOTDVHRHpxZVkwY09hWEtn?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
@@ -242,21 +242,21 @@
     "intro": "Repeated facts are compressed so the edition highlights what each source adds beyond the common story.",
     "topics": [
       {
-        "topic": "The latest AI-powered martech news and releases - MarTech",
+        "topic": "Meta launches Muse Video 2 and Muse Image 2 AI models - Pkrevenue.com",
         "status": "Cross-source coverage",
-        "common_context": "The latest AI-powered martech news and releases MarTech",
+        "common_context": "Meta launches Muse Video 2 and Muse Image 2 AI models Pkrevenue.com",
         "unique_points": [
           {
-            "source": "MarTech",
+            "source": "Pkrevenue.com",
             "when": "18 Dec 2026",
-            "point": "The latest AI-powered martech news and releases MarTech",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBra2tjM1Z6R0tQZmxSUHdPTFNsNlczNWdlUjRLVFFMUEtBMHlTSnJxTnJ5dUNPMFNFeXFzdkxDV25pX0l1eWp3bXJSOTZyRzlORm9CaU05S25iMVUzdVMxTHZzeGc5eFNOTDVHRHpxZVkwY09hWEtn?oc=5&hl=en-US&gl=US&ceid=US:en"
+            "point": "Meta launches Muse Video 2 and Muse Image 2 AI models Pkrevenue.com",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLVdxM0pCMHZVeXR3Sm90alk0eExzRldZd21QX1Q3YkxkN0RscUxDYlJIeHFwSnFrM1JZUUprSHR2Zm4zYkhnRV9NLVBEQUNUaUx1bW92VWN4Y1BrUVo5SWpaMTlrODdhbnNkLUppVV93MzJKZ3JJOEc5XzU4Y3ZNYTB3?oc=5&hl=en-US&gl=US&ceid=US:en"
           },
           {
-            "source": "EIN News",
-            "when": "18 Dec 2026",
-            "point": "Mailazy Releases MCP Connector So Teams Can Set Up Onboarding Emails and Send Newsletters From Claude or ChatGPT EIN News",
-            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPXzFWR01Ta1F0c0NJNW0tNzVhVUVCZFVkOHB1TjZEQzNCbW9GUllQSnVSNU9VdzVxalRUdzVpdlVXYVJQLUl1LU9aY0tuVTR5aU5nX014dkxjYklCMDNNS0diU2UwOGt5b3hST1pzMDFWOEZPLVFrRnZJU2t2UGNiVFlxUUlhMXlGMk5CbEZvR3dGcjBqSUlhMDFSYlJDN1o1OVpMb1NpcTJiemYtVjVwVlRmeFZ6cElMazF1d0ZPYi1sUU9NZ2ktWktqTXZValUyNEZ6OHY1S1VBMlRxcXZzRkJxTk9OLURaX1pv?oc=5&hl=en-US&gl=US&ceid=US:en"
+            "source": "entARABI",
+            "when": "17 Dec 2026",
+            "point": "Meta launches new AI image and video generation tools via Muse entARABI",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUUQ3NC11dmtuMzNiU1R0NW1EZGZYamlkOUZZT2xxdjV5Y0VnRHd5blJKdUVFVWFMZVIwNlhWdlRVMHNYSHZZNXN1OWdiQmpJWGJDZ2Jra0pkYmxpcjRWM3NYTXNYc1lVSWxkdHFURTYtWk82bFVCY0lod0hZNER1RUdqV0psRTl3d2NRdERUMldZV1ZMRGhueHVkaw?oc=5&hl=en-US&gl=US&ceid=US:en"
           }
         ],
         "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
@@ -297,32 +297,6 @@
             "when": "17 Dec 2026",
             "point": "CogitX Brings On Brian Monahan as Strategic Advisor to Scale Agentic Commerce for Retailers The Des Moines Register",
             "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMENaWjRKUnI4RmNZMGxOUXRXVXFTYWFSYzRKUjJJOGlqcXBabEx3OUtnc2dnQlhrN2x2aE5fZHZ0NVViZmdNVWNfZ2cxcERPdmxNUE4yVTdyTllreUlyRkFDMFp1WE92RW5YVS1tbk9LbEVCQ2tRdm0ySFNXb3JQZURRU3RhRDRUb0QzQ2R0Wk5ZRWxUWWNnMHoyNlpuUWhfemlDQkpZNU9jcDRBSjFId04ybXJoMGd6UVhtU2NiMVM0NHRPLTZacG5Md1pRTUhPZzdUTU1KbnlKaTFlZDRad0xNZk5uRkVI?oc=5&hl=en-US&gl=US&ceid=US:en"
-          }
-        ],
-        "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
-      },
-      {
-        "topic": "Four US states sue OpenAI, Anthropic, Google and Meta over high-risk AI - Pasquale Pillitteri",
-        "status": "Cross-source coverage",
-        "common_context": "Four US states sue OpenAI, Anthropic, Google and Meta over high-risk AI Pasquale Pillitteri",
-        "unique_points": [
-          {
-            "source": "Pasquale Pillitteri",
-            "when": "17 Dec 2026",
-            "point": "Four US states sue OpenAI, Anthropic, Google and Meta over high-risk AI Pasquale Pillitteri",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaG9ya1g5QTExaXJOTEM0Rk9LTC1uRlN5ZmZyMWlkaVNfQUM0eUNHNFNCbzZlTjFqRFhEMWcxelE0M21IaHo4YXlQcWhNRE9jaUN3WV94c1hNdTVqVzdOeFdLV3prRUMyMmFaX2lESVd5Z3dzWFpIMk9kQU9BY2l1cENpSzR2SHIxcHRhVGNPQXMtd2pnSW9VMS0tYw?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "The Times of India",
-            "when": "17 Dec 2026",
-            "point": "Amazon and Microsoft join White House's AI security pact that OpenAI, Anthropic, Meta, Google signed on D The Times of India",
-            "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNTThPZE1nZk91MlJtU1RER0drRDBwcG55Rk9neEI1ZHkxbVJ1MHZSakFUV3FjT204cHlCeGFKa2J1TFROVVk2aWxELTdBVXpwdVVJYUdYdHRyeGM4RnhWYnJob2V3bFp2SEFNZ2dUWHNVQ1VqWE12RDViVUdwNWVCdFhudzlKcXY4RFNkcmppWnZoN2xfY0ZFaDJabFNNemN3em1kVHFwNVhOZDktbTg1blVGOWw3NXhOdzEzWXNaR0ItZFdUNVVNVkFiWklBbl9DMElOZFVwdzRGeWtzeEQ0QlkyLUhBQzdwRE5KQXNjTWtxQ0h0bGx0LWtOMHprYWJaaVRkbjdydW50Zm9HQUtWVmVqRFlvcUdvcEtaQUVYQlM1djlURzhZdnZMUWZ1YTM5SVZ6SGlNRUhwWVBubU1z0gHEAkFVX3lxTFB0bzRsX29SMjJnQzB2bnk4SkhNbXhUM3dpa0xidjhuSjcwMkI1TnFqVk5wWnBFOE0xb1QyVnNCaE9ISHVkSDZfQWVQMVRxb29XUlY2UVA4RTJGQVJaZEcya3pDTW5EOGgyZnFCendPNUZwYURWU2pZY0lZempmMHpHTkhoT3ZiTm9hSFl5N2JmYzNEcW43bzhkWUc1akkxa2ViNjdyaUhkbzAySHRNUHBfTTcxY0FIRDFoOTNUV2pldEZEcFprbkVER19veUpvSHhMbnJoUDJseGNVMGVqbERoTEhJdll6YnFRNC1FcFNGYnk5VFhwWl9vTlR4X2ZBOHJkMFl2ck1oc2ptbzZMclVKZzJ1SlZ3dlUtQi1hRlVvWHB3R1NPZ2Z1b2dUY1o5X2dyQ3M2cE9RT3g1azdDQi11MmdUMg?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "Meteora Web",
-            "when": "17 Dec 2026",
-            "point": "Four US states sue OpenAI, Anthropic, Google and Meta over AI risks Meteora Web",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMWF2S0VtVnFUUDZoUjJLQUNtRUItaU4xdzhsaVdWZmxSY0hrMEpNa180ekp6SjRxVFY4cm5mRmNTZlVDY3FLazJ3QXBYeGFadHp4bk5MSmJVWS13TnVBNUVESlJSM2pvcEhlY3JxN0FkMXVMSXhFOHNhcVVqOE1wNHBSUUxmTlpsNThmcklBRmU?oc=5&hl=en-US&gl=US&ceid=US:en"
           }
         ],
         "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."

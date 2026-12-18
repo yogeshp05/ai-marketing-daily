@@ -1,11 +1,11 @@
 {
-  "date": "18 December 2026",
+  "date": "19 December 2026",
   "lead": {
     "title": "Introducing GPT-Live-1.2 with full-duplex video - OpenAI",
     "deck": "Introducing GPT-Live-1.2 with full-duplex video OpenAI. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5&hl=en-US&gl=US&ceid=US:en",
     "source": "OpenAI",
-    "when": "18 Dec 2026",
+    "when": "19 Dec 2026",
     "image": ""
   },
   "note": "Rolling news edition refreshed frequently. Official-source searches run first, followed by broader discovery. Search indexing and source availability can delay or omit very recent announcements; this is not a guarantee of instant or exhaustive coverage.",
@@ -16,8 +16,8 @@
     "Amazon gives AI coding tools a map from its old ad APIs to v1 - PPC Land",
     "Meta launches new AI image and video generation tools via Muse - entARABI",
     "CogitX Brings On Brian Monahan as Strategic Advisor to Scale Agentic Commerce for Retailers - The Des Moines Register",
-    "The Official Swift SDK for MCP Reaches Tier 1 - Model Context Protocol Blog",
-    "DesignsTouch Expands AI-Powered SEO Services Across the Midwest and Beyond - The Des Moines Register"
+    "Displayce lets any ad platform sell ads on 2 million public screens - PPC Land",
+    "Market beyond your means - OpenAI"
   ],
   "sections": [
     {
@@ -29,7 +29,8 @@
           "source": "PPC Land",
           "when": "17 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc19tWUxyR2lxVXJoZ3lrZVdXYzBqeXM1SDJiRk1Yd0wwOHJvY3dMZGRUMWtjZzZTYWRyWmdRcG9wNXI0U2NkZnZ2RVlsbURLMmphRHd6cmNrakF1cF9oYW02eThvOG9QOEcyejR1WEFBWUVTVEh4LU81SWpMcGdoTldReEhZaFJ1UVhv?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         }
       ]
     },
@@ -92,14 +93,6 @@
       "name": "LinkedIn Ads",
       "stories": [
         {
-          "title": "The latest AI-powered martech news and releases - MarTech",
-          "summary": "The latest AI-powered martech news and releases MarTech. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "MarTech",
-          "when": "17 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBra2tjM1Z6R0tQZmxSUHdPTFNsNlczNWdlUjRLVFFMUEtBMHlTSnJxTnJ5dUNPMFNFeXFzdkxDV25pX0l1eWp3bXJSOTZyRzlORm9CaU05S25iMVUzdVMxTHZzeGc5eFNOTDVHRHpxZVkwY09hWEtn?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
           "title": "Rappler. . Counting mentions isn’t enough anymore. Decoder, Rappler’s narrative intelligence unit, combines technology and human expertise to map the stories, communities, and trends that shape stories. Discover more of what we can do: decoder.rappler.com. - Facebook",
           "summary": "Counting mentions isn’t enough anymore. Decoder, Rappler’s narrative intelligence unit, combines technology and human expertise to map the stories, communities, and trends that shape stories. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
           "source": "Facebook",
@@ -156,6 +149,14 @@
           "image": ""
         },
         {
+          "title": "Displayce lets any ad platform sell ads on 2 million public screens - PPC Land",
+          "summary": "Displayce lets any ad platform sell ads on 2 million public screens PPC Land. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "PPC Land",
+          "when": "19 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUS1fdWFTMTIxTWlOTlJwNWFMNm4tdlB0Wm4zWVR6MlFZVEl0amtiRTFZQ0RZSjhielFjem9kd3hieUpyUHNzY3k2WFJGTlNjejRQNERaX1JpSDRoQjBpUjdOUmFyZWo4UkwyMjBhdFZaV0E2Zml0ckdlOE1LSDRfbkoyT3lQWWprN29kQmlR?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
+        {
           "title": "The Official Swift SDK for MCP Reaches Tier 1 - Model Context Protocol Blog",
           "summary": "The Official Swift SDK for MCP Reaches Tier 1 Model Context Protocol Blog. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
           "source": "Model Context Protocol Blog",
@@ -180,7 +181,7 @@
           "title": "Introducing GPT-Live-1.2 with full-duplex video - OpenAI",
           "summary": "Introducing GPT-Live-1.2 with full-duplex video OpenAI. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
           "source": "OpenAI",
-          "when": "18 Dec 2026",
+          "when": "19 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         },
@@ -199,6 +200,14 @@
           "when": "17 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUUQ3NC11dmtuMzNiU1R0NW1EZGZYamlkOUZZT2xxdjV5Y0VnRHd5blJKdUVFVWFMZVIwNlhWdlRVMHNYSHZZNXN1OWdiQmpJWGJDZ2Jra0pkYmxpcjRWM3NYTXNYc1lVSWxkdHFURTYtWk82bFVCY0lod0hZNER1RUdqV0psRTl3d2NRdERUMldZV1ZMRGhueHVkaw?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
+        },
+        {
+          "title": "Market beyond your means - OpenAI",
+          "summary": ". For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "OpenAI",
+          "when": "18 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zMWtqbGdpa2tNbmxTdUMyYlhRVHlHYzJDTDNoZ1RtU1BKOF9wS1lNSHdESFRyM0tjN1U4WjROOGJzMGdZUWJFTWdsMnNfSno1ZHFhSXZ1eUZUT3lrTDVJ?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
         }
       ]
     },
@@ -211,7 +220,8 @@
           "source": "MarTech",
           "when": "17 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBra2tjM1Z6R0tQZmxSUHdPTFNsNlczNWdlUjRLVFFMUEtBMHlTSnJxTnJ5dUNPMFNFeXFzdkxDV25pX0l1eWp3bXJSOTZyRzlORm9CaU05S25iMVUzdVMxTHZzeGc5eFNOTDVHRHpxZVkwY09hWEtn?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         }
       ]
     },
@@ -224,14 +234,6 @@
           "source": "The Des Moines Register",
           "when": "17 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMENaWjRKUnI4RmNZMGxOUXRXVXFTYWFSYzRKUjJJOGlqcXBabEx3OUtnc2dnQlhrN2x2aE5fZHZ0NVViZmdNVWNfZ2cxcERPdmxNUE4yVTdyTllreUlyRkFDMFp1WE92RW5YVS1tbk9LbEVCQ2tRdm0ySFNXb3JQZURRU3RhRDRUb0QzQ2R0Wk5ZRWxUWWNnMHoyNlpuUWhfemlDQkpZNU9jcDRBSjFId04ybXJoMGd6UVhtU2NiMVM0NHRPLTZacG5Md1pRTUhPZzdUTU1KbnlKaTFlZDRad0xNZk5uRkVI?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
-          "title": "The latest AI-powered martech news and releases - MarTech",
-          "summary": "The latest AI-powered martech news and releases MarTech. For ecommerce teams, this can affect discovery, product feeds, agentic shopping, conversion paths or advertising efficiency.",
-          "source": "MarTech",
-          "when": "17 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBra2tjM1Z6R0tQZmxSUHdPTFNsNlczNWdlUjRLVFFMUEtBMHlTSnJxTnJ5dUNPMFNFeXFzdkxDV25pX0l1eWp3bXJSOTZyRzlORm9CaU05S25iMVUzdVMxTHZzeGc5eFNOTDVHRHpxZVkwY09hWEtn?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -262,10 +264,16 @@
         "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
       },
       {
-        "topic": "Amazon gives AI coding tools a map from its old ad APIs to v1 - PPC Land",
+        "topic": "Displayce lets any ad platform sell ads on 2 million public screens - PPC Land",
         "status": "Cross-source coverage",
-        "common_context": "Amazon gives AI coding tools a map from its old ad APIs to v1 PPC Land",
+        "common_context": "Displayce lets any ad platform sell ads on 2 million public screens PPC Land",
         "unique_points": [
+          {
+            "source": "PPC Land",
+            "when": "19 Dec 2026",
+            "point": "Displayce lets any ad platform sell ads on 2 million public screens PPC Land",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUS1fdWFTMTIxTWlOTlJwNWFMNm4tdlB0Wm4zWVR6MlFZVEl0amtiRTFZQ0RZSjhielFjem9kd3hieUpyUHNzY3k2WFJGTlNjejRQNERaX1JpSDRoQjBpUjdOUmFyZWo4UkwyMjBhdFZaV0E2Zml0ckdlOE1LSDRfbkoyT3lQWWprN29kQmlR?oc=5&hl=en-US&gl=US&ceid=US:en"
+          },
           {
             "source": "PPC Land",
             "when": "18 Dec 2026",
@@ -273,10 +281,10 @@
             "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR3FpMmY3ZHl3SG1Nd21abEl2MG5HSEFaanNoLTlON0prbGVRZHBWVU8xdmxMbW9idzdkWERIbXJ3SXVPVWxlUWt4X3VvMUQzSnZXUHJhNEJSTlh1Q1l3VTdqNEduc3hsczUtR1FqdDNHZXhyOVRfRnhYTTVRM2RsSWQ5MlRmdw?oc=5&hl=en-US&gl=US&ceid=US:en"
           },
           {
-            "source": "PPC Land",
+            "source": "Amazon Ads",
             "when": "17 Dec 2026",
-            "point": "Keen Plan scores one media budget twice: for reach and for revenue PPC Land",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc19tWUxyR2lxVXJoZ3lrZVdXYzBqeXM1SDJiRk1Yd0wwOHJvY3dMZGRUMWtjZzZTYWRyWmdRcG9wNXI0U2NkZnZ2RVlsbURLMmphRHd6cmNrakF1cF9oYW02eThvOG9QOEcyejR1WEFBWUVTVEh4LU81SWpMcGdoTldReEhZaFJ1UVhv?oc=5&hl=en-US&gl=US&ceid=US:en"
+            "point": "Run 60-second audio ads in Amazon DVA+ self-service Amazon Ads",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSjJ2TmFOak1NNl92X3ItNVJaVTRFNE1jd3ZXZjVPWGM5TUh5MjNtNHZhb0NkVzNtektVeU1uZHI0MkppUk85SmllMWs1WVphSGVkSWJrZE1QbU9qWkNCemtONzdmRFl0VHFvNkc0SDZYZkEwdDdsX0RPd2otRklyZEJfMlRybmhzc2RpM21wRHpZTTViNlVmYTdzVWx2Sm5tWHYzVA?oc=5&hl=en-US&gl=US&ceid=US:en"
           }
         ],
         "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."

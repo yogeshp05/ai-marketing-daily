@@ -1,23 +1,23 @@
 {
   "date": "19 December 2026",
   "lead": {
-    "title": "Introducing GPT-Live-1.2 with full-duplex video - OpenAI",
-    "deck": "Introducing GPT-Live-1.2 with full-duplex video OpenAI. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "source": "OpenAI",
+    "title": "Expanding our safeguards on AI research - Anthropic",
+    "deck": "Expanding our safeguards on AI research Anthropic. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "source": "Anthropic",
     "when": "19 Dec 2026",
     "image": ""
   },
   "note": "Rolling news edition refreshed frequently. Official-source searches run first, followed by broader discovery. Search indexing and source availability can delay or omit very recent announcements; this is not a guarantee of instant or exhaustive coverage.",
   "ticker": [
+    "Expanding our safeguards on AI research - Anthropic",
     "Introducing GPT-Live-1.2 with full-duplex video - OpenAI",
     "Google, Bing & ChatGPT Count AI Visibility 3 Different Ways – None Show The Prompt - Search Engine Journal",
     "Meta launches Muse Video 2 and Muse Image 2 AI models - Pkrevenue.com",
-    "Amazon launches Ads Coach on WhatsApp for sellers in India - Storyboard18",
-    "Meta launches new AI image and video generation tools via Muse - entARABI",
-    "CogitX Brings On Brian Monahan as Strategic Advisor to Scale Agentic Commerce for Retailers - The Des Moines Register",
     "Displayce lets any ad platform sell ads on 2 million public screens - PPC Land",
-    "Market beyond your means - OpenAI"
+    "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future - Facebook",
+    "Market beyond your means - OpenAI",
+    "The Official Swift SDK for MCP Reaches Tier 1 - Model Context Protocol Blog"
   ],
   "sections": [
     {
@@ -52,13 +52,12 @@
       "name": "Meta Ads",
       "stories": [
         {
-          "title": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us - Facebook",
-          "summary": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us Facebook. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+          "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future - Facebook",
+          "summary": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future Facebook. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
           "source": "Facebook",
-          "when": "16 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMG9mXzFuNzJjY1Y2S0VvM0V5M3FsQ01wWGJnUklEY3p4RTI1NGppZnZacWxMM1ZYODFidWNMYmYwcjVCQTBtYlpyb1A4ZWhSeEx3SFRnMU1lWVNhR0NHank1eFpoUXJhdVhLT0s5MkNpNlhpV3gwWXkzZE1xT3BBSzVRdXpLbXp1bFVLR0ZtWW9VQzdNZDJmQlhB0gGfAUFVX3lxTFBHYUlfd3FZdmswcUFSSnI4aWJTWm94Slp2WUhUOVdmaFdLcUN6WjhYdTdzcHlGaEQ2Y2J3TGlLbVVSVEltdUh2Y24yRzI1a0Y1LVpiSFZlTUFZZVFwWkZ4cVpYLTlLd2U4Zml5Z2J1VWtrRjc0TGtxd2NWVUpPRk9ZOGI4dnZTQ0ZRa25TMjlXS1pYMUtJdE1HTGFkSURDZw?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
-          "status": "YTD UPDATE — carried forward because no fresh update was verified"
+          "when": "19 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV1c5MzNCMEJibk03QXFpenBwUGQ2aGZ4WDM2S0V6cnZCNHRlRXdjWXlQdVotU0RMVW41WE1Ldjh5VDlvbHlkd3VMdUxVRWM2eW5zbzd2MTBFV3B0NjdLb0tBNV9CRVJqY0hZNjZhMnQzZVEyLTFIYUF5dm9LcllhaXZNeTNwRnFxUU42ZGN0ZXgxaHRUMFJIQ1Zya0ZGSmlJN1BZ?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
         }
       ]
     },
@@ -71,7 +70,8 @@
           "source": "Amazon Ads",
           "when": "17 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSjJ2TmFOak1NNl92X3ItNVJaVTRFNE1jd3ZXZjVPWGM5TUh5MjNtNHZhb0NkVzNtektVeU1uZHI0MkppUk85SmllMWs1WVphSGVkSWJrZE1QbU9qWkNCemtONzdmRFl0VHFvNkc0SDZYZkEwdDdsX0RPd2otRklyZEJfMlRybmhzc2RpM21wRHpZTTViNlVmYTdzVWx2Sm5tWHYzVA?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         }
       ]
     },
@@ -98,7 +98,8 @@
           "source": "Facebook",
           "when": "18 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbU0zNDFNVDR6TWxWa1N2akowb1U4R0UzbVgtVFJ1RnNLckxENUtaMGhkZVRQT2oxaE1aamFrYmY3clh5U0tlaXQwSldwNXk4dWkzZEdYMkIwRTBDRkxWbjFZc0o2bFdJZExKU0pobDFER1NTVEVwQ0xKUHNrdmdQMk40dVJMZUp4a0UyVW02RnRrcXh3dl81ODh1aC12TU82YU1OS3A5R1R3TUY3d3ZBYWRFQWdmWHFBLUc1Z053cEJZcXNTa2ZzSEpWSFpMdTZ2S0t1NFhBOGxBTi1s?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         }
       ]
     },
@@ -111,14 +112,6 @@
           "source": "Search Engine Journal",
           "when": "18 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWDh1aGJwbU5NaXhvUzRPVGUyQ1lZUXZDVjdjN1k3Qkd3MmtHYm9pWDBpMlhKNGRiR1F1Y1k5dWhkNHV5RFBfOW1sbXNKYmNoN0xnMGpweVBJX3pHcVFZa1RhUDlXekpUNWx2RW5BV3Q3cm9NVWtCLXd0elBCU3U2T0N0cjdUUXJpTTJhVmVLenBDQzlCbkhYa1pJSlllVE9CZ1RSNUI3M2NHUFotQnpVRUt1c0hVMlE4MjVGZURn?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
-          "title": "DesignsTouch Expands AI-Powered SEO Services Across the Midwest and Beyond - The Des Moines Register",
-          "summary": "DesignsTouch Expands AI-Powered SEO Services Across the Midwest and Beyond The Des Moines Register. For search teams, the key implication is how this changes visibility, query behavior, content strategy, or measurement in AI-driven search.",
-          "source": "The Des Moines Register",
-          "when": "17 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM1B6WXZMU0ZCblJVdFpTT2t5RGI0T2tHNHBXbVdmT0YxMkVuV1dnSXR6MzdxczVoYWdTdmJMbHlBZXBER2RNV0hYNElSeXh5WHVhTUtfOGdPV0s2SjJlWTl5SXdwTmRtQlNUTnlDLVhfX21iVW9lbmlveFoxSFduNGRTcFFINUZfSlJZYUhJYmJBak1jNldQT1llbWRxZnFkXzEwYUx4bnNRNVhxZVNvdFJPZTNGV2lEOC1Dajg5TXlqc1lPZnZ5MlNKVFdzTEdrc2c?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -140,6 +133,14 @@
     {
       "name": "AI & Agents",
       "stories": [
+        {
+          "title": "Expanding our safeguards on AI research - Anthropic",
+          "summary": "Expanding our safeguards on AI research Anthropic. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "Anthropic",
+          "when": "19 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
         {
           "title": "Displayce lets any ad platform sell ads on 2 million public screens - PPC Land",
           "summary": "Displayce lets any ad platform sell ads on 2 million public screens PPC Land. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
@@ -186,19 +187,11 @@
           "image": ""
         },
         {
-          "title": "Amazon launches Ads Coach on WhatsApp for sellers in India - Storyboard18",
-          "summary": "Amazon launches Ads Coach on WhatsApp for sellers in India Storyboard18. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "Storyboard18",
+          "title": "Market beyond your means - OpenAI",
+          "summary": ". For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "OpenAI",
           "when": "18 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMmFBWG4zVUkySDVySXVFUGVqM1prM2RGd0xGYVZ4dEFyMVBONW1YeXp5QzBLbXViVUdnd0N3TW9tNGg5S01vcVJWSWNLaGJpRW9ZZ1NKcWkxWW9lNXBGaEFaZDdxaERqNnVyWGxpT0JmVWtuYU5XYjJFUXljUXFMVm5zTlA4X21RSExSUjF0OHY5bHB4bTZoSFlzN1lPTWpCdjNobk43SnhSazlNMFpoNmQxYWo5UnRSRGfSAb8BQVVfeXFMTm9RLWpYR0c4bUktbFdsSEI5Rm1jSGFxSWo2dmJRV0JiX09VV1RINVhRSjZVcEo1Rjg3M1JmNmpZbDI0MGd5M2ZCZ2twNkV1ZjNRSW05QTZ5ZDYxTjhmQVQ2Q1ZIWGRSbldNQ2tQUjJXYUl4QmlRT2xldW8zWXc1VGNXMUZQbHpnTE1KbmRjaTBvc2JTQ29LZDg3RHhyMHM5UXltcTJFREhvaG91cGhBSWZLWXByNzBVYkNOdmExSzg?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
-          "title": "Meta launches new AI image and video generation tools via Muse - entARABI",
-          "summary": "Meta launches new AI image and video generation tools via Muse entARABI. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "entARABI",
-          "when": "17 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUUQ3NC11dmtuMzNiU1R0NW1EZGZYamlkOUZZT2xxdjV5Y0VnRHd5blJKdUVFVWFMZVIwNlhWdlRVMHNYSHZZNXN1OWdiQmpJWGJDZ2Jra0pkYmxpcjRWM3NYTXNYc1lVSWxkdHFURTYtWk82bFVCY0lod0hZNER1RUdqV0psRTl3d2NRdERUMldZV1ZMRGhueHVkaw?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zMWtqbGdpa2tNbmxTdUMyYlhRVHlHYzJDTDNoZ1RtU1BKOF9wS1lNSHdESFRyM0tjN1U4WjROOGJzMGdZUWJFTWdsMnNfSno1ZHFhSXZ1eUZUT3lrTDVJ?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -226,7 +219,8 @@
           "source": "The Des Moines Register",
           "when": "17 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMENaWjRKUnI4RmNZMGxOUXRXVXFTYWFSYzRKUjJJOGlqcXBabEx3OUtnc2dnQlhrN2x2aE5fZHZ0NVViZmdNVWNfZ2cxcERPdmxNUE4yVTdyTllreUlyRkFDMFp1WE92RW5YVS1tbk9LbEVCQ2tRdm0ySFNXb3JQZURRU3RhRDRUb0QzQ2R0Wk5ZRWxUWWNnMHoyNlpuUWhfemlDQkpZNU9jcDRBSjFId04ybXJoMGd6UVhtU2NiMVM0NHRPLTZacG5Md1pRTUhPZzdUTU1KbnlKaTFlZDRad0xNZk5uRkVI?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         }
       ]
     }
@@ -236,61 +230,21 @@
     "intro": "Repeated facts are compressed so the edition highlights what each source adds beyond the common story.",
     "topics": [
       {
-        "topic": "Meta launches Muse Video 2 and Muse Image 2 AI models - Pkrevenue.com",
+        "topic": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future - Facebook",
         "status": "Cross-source coverage",
-        "common_context": "Meta launches Muse Video 2 and Muse Image 2 AI models Pkrevenue.com",
+        "common_context": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future Facebook",
         "unique_points": [
+          {
+            "source": "Facebook",
+            "when": "19 Dec 2026",
+            "point": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future Facebook",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV1c5MzNCMEJibk03QXFpenBwUGQ2aGZ4WDM2S0V6cnZCNHRlRXdjWXlQdVotU0RMVW41WE1Ldjh5VDlvbHlkd3VMdUxVRWM2eW5zbzd2MTBFV3B0NjdLb0tBNV9CRVJqY0hZNjZhMnQzZVEyLTFIYUF5dm9LcllhaXZNeTNwRnFxUU42ZGN0ZXgxaHRUMFJIQ1Zya0ZGSmlJN1BZ?oc=5&hl=en-US&gl=US&ceid=US:en"
+          },
           {
             "source": "Pkrevenue.com",
             "when": "18 Dec 2026",
             "point": "Meta launches Muse Video 2 and Muse Image 2 AI models Pkrevenue.com",
             "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLVdxM0pCMHZVeXR3Sm90alk0eExzRldZd21QX1Q3YkxkN0RscUxDYlJIeHFwSnFrM1JZUUprSHR2Zm4zYkhnRV9NLVBEQUNUaUx1bW92VWN4Y1BrUVo5SWpaMTlrODdhbnNkLUppVV93MzJKZ3JJOEc5XzU4Y3ZNYTB3?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "entARABI",
-            "when": "17 Dec 2026",
-            "point": "Meta launches new AI image and video generation tools via Muse entARABI",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUUQ3NC11dmtuMzNiU1R0NW1EZGZYamlkOUZZT2xxdjV5Y0VnRHd5blJKdUVFVWFMZVIwNlhWdlRVMHNYSHZZNXN1OWdiQmpJWGJDZ2Jra0pkYmxpcjRWM3NYTXNYc1lVSWxkdHFURTYtWk82bFVCY0lod0hZNER1RUdqV0psRTl3d2NRdERUMldZV1ZMRGhueHVkaw?oc=5&hl=en-US&gl=US&ceid=US:en"
-          }
-        ],
-        "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
-      },
-      {
-        "topic": "Amazon launches Ads Coach on WhatsApp for sellers in India - Storyboard18",
-        "status": "Cross-source coverage",
-        "common_context": "Amazon launches Ads Coach on WhatsApp for sellers in India Storyboard18",
-        "unique_points": [
-          {
-            "source": "Storyboard18",
-            "when": "18 Dec 2026",
-            "point": "Amazon launches Ads Coach on WhatsApp for sellers in India Storyboard18",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMmFBWG4zVUkySDVySXVFUGVqM1prM2RGd0xGYVZ4dEFyMVBONW1YeXp5QzBLbXViVUdnd0N3TW9tNGg5S01vcVJWSWNLaGJpRW9ZZ1NKcWkxWW9lNXBGaEFaZDdxaERqNnVyWGxpT0JmVWtuYU5XYjJFUXljUXFMVm5zTlA4X21RSExSUjF0OHY5bHB4bTZoSFlzN1lPTWpCdjNobk43SnhSazlNMFpoNmQxYWo5UnRSRGfSAb8BQVVfeXFMTm9RLWpYR0c4bUktbFdsSEI5Rm1jSGFxSWo2dmJRV0JiX09VV1RINVhRSjZVcEo1Rjg3M1JmNmpZbDI0MGd5M2ZCZ2twNkV1ZjNRSW05QTZ5ZDYxTjhmQVQ2Q1ZIWGRSbldNQ2tQUjJXYUl4QmlRT2xldW8zWXc1VGNXMUZQbHpnTE1KbmRjaTBvc2JTQ29LZDg3RHhyMHM5UXltcTJFREhvaG91cGhBSWZLWXByNzBVYkNOdmExSzg?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "Amazon Ads",
-            "when": "17 Dec 2026",
-            "point": "Run 60-second audio ads in Amazon DVA+ self-service Amazon Ads",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSjJ2TmFOak1NNl92X3ItNVJaVTRFNE1jd3ZXZjVPWGM5TUh5MjNtNHZhb0NkVzNtektVeU1uZHI0MkppUk85SmllMWs1WVphSGVkSWJrZE1QbU9qWkNCemtONzdmRFl0VHFvNkc0SDZYZkEwdDdsX0RPd2otRklyZEJfMlRybmhzc2RpM21wRHpZTTViNlVmYTdzVWx2Sm5tWHYzVA?oc=5&hl=en-US&gl=US&ceid=US:en"
-          }
-        ],
-        "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
-      },
-      {
-        "topic": "DesignsTouch Expands AI-Powered SEO Services Across the Midwest and Beyond - The Des Moines Register",
-        "status": "Cross-source coverage",
-        "common_context": "DesignsTouch Expands AI-Powered SEO Services Across the Midwest and Beyond The Des Moines Register",
-        "unique_points": [
-          {
-            "source": "The Des Moines Register",
-            "when": "17 Dec 2026",
-            "point": "DesignsTouch Expands AI-Powered SEO Services Across the Midwest and Beyond The Des Moines Register",
-            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM1B6WXZMU0ZCblJVdFpTT2t5RGI0T2tHNHBXbVdmT0YxMkVuV1dnSXR6MzdxczVoYWdTdmJMbHlBZXBER2RNV0hYNElSeXh5WHVhTUtfOGdPV0s2SjJlWTl5SXdwTmRtQlNUTnlDLVhfX21iVW9lbmlveFoxSFduNGRTcFFINUZfSlJZYUhJYmJBak1jNldQT1llbWRxZnFkXzEwYUx4bnNRNVhxZVNvdFJPZTNGV2lEOC1Dajg5TXlqc1lPZnZ5MlNKVFdzTEdrc2c?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "The Des Moines Register",
-            "when": "17 Dec 2026",
-            "point": "CogitX Brings On Brian Monahan as Strategic Advisor to Scale Agentic Commerce for Retailers The Des Moines Register",
-            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMENaWjRKUnI4RmNZMGxOUXRXVXFTYWFSYzRKUjJJOGlqcXBabEx3OUtnc2dnQlhrN2x2aE5fZHZ0NVViZmdNVWNfZ2cxcERPdmxNUE4yVTdyTllreUlyRkFDMFp1WE92RW5YVS1tbk9LbEVCQ2tRdm0ySFNXb3JQZURRU3RhRDRUb0QzQ2R0Wk5ZRWxUWWNnMHoyNlpuUWhfemlDQkpZNU9jcDRBSjFId04ybXJoMGd6UVhtU2NiMVM0NHRPLTZacG5Md1pRTUhPZzdUTU1KbnlKaTFlZDRad0xNZk5uRkVI?oc=5&hl=en-US&gl=US&ceid=US:en"
           }
         ],
         "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."

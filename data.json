@@ -1,5 +1,5 @@
 {
-  "date": "20 December 2026",
+  "date": "21 December 2026",
   "lead": {
     "title": "Introducing Facebook Graph API v14.0 and Marketing API v14.0 - Meta for Developers",
     "deck": "Introducing Facebook Graph API v14.0 and Marketing API v14.0 Meta for Developers. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
@@ -11,8 +11,6 @@
   "note": "Rolling news edition refreshed frequently. Official-source searches run first, followed by broader discovery. Search indexing and source availability can delay or omit very recent announcements; this is not a guarantee of instant or exhaustive coverage.",
   "ticker": [
     "Introducing Facebook Graph API v14.0 and Marketing API v14.0 - Meta for Developers",
-    "Request to update account type to Individual for Advertiser Verification - Google Help",
-    "Introducing GPT-Live-1.2 with full-duplex video - OpenAI",
     "LinkedIn Recasts CTV Ads as a First Step Toward B2B Pipeline - https://www.thekeyword.co/"
   ],
   "sections": [
@@ -25,7 +23,8 @@
           "source": "Google Help",
           "when": "19 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQk02S2VwUlNLSV9vbVJxTW9GUHBrbmktUFl1bERYVktZM29qd2ZoSEo3cjJBUUVsTzhOcXB6cXJkbjdQSmxJRkRubkZsMDl0eXNHU3NqbXlwa1paQmNTb3ZUWUNtZFZvTzhZc0MtTlFfT0ZNdFR3bjRGWWNrbVpzUVdibGtldzA4dzcwbC15R0puWVAxMWFNVVZ0dEJPZGFWR1I2OGlCUUx1X1NWRmZhc21QcXRjWHlvX1Q0OHRoNW1wQ1VKUXZqVDRwcVNuazlaam9Z?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         }
       ]
     },
@@ -148,7 +147,8 @@
           "source": "OpenAI",
           "when": "19 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         }
       ]
     },

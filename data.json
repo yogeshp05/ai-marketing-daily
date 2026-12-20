@@ -1,36 +1,33 @@
 {
   "date": "20 December 2026",
   "lead": {
-    "title": "Introducing GPT-Live-1.2 with full-duplex video - OpenAI",
-    "deck": "Introducing GPT-Live-1.2 with full-duplex video OpenAI. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "source": "OpenAI",
-    "when": "19 Dec 2026",
+    "title": "Introducing Facebook Graph API v14.0 and Marketing API v14.0 - Meta for Developers",
+    "deck": "Introducing Facebook Graph API v14.0 and Marketing API v14.0 Meta for Developers. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY0JJSlpoU3pJcXZHQW1OOTBBUGdYUE9Pa0U4bXVVTUp2OVFNNTFmR19wNllDclJra2oteU5ISHc2bGJTMGU0ZVllckx2RGRJV01CdkV6ZWRKeklpSkNfMUZKaWRVQUk5MUZ2UHI3YjZYN0pXOTl4R2RkUmhlM045bkJHaWx1RVMwRHlDSnlDNU1fcVpKYm9jbVYwUEV2ZHhmcWw5ZWkxVUR4Yl9rRndiTFA0RGxkUk02QUE?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "source": "Meta for Developers",
+    "when": "20 Dec 2026",
     "image": ""
   },
   "note": "Rolling news edition refreshed frequently. Official-source searches run first, followed by broader discovery. Search indexing and source availability can delay or omit very recent announcements; this is not a guarantee of instant or exhaustive coverage.",
   "ticker": [
+    "Introducing Facebook Graph API v14.0 and Marketing API v14.0 - Meta for Developers",
+    "Request to update account type to Individual for Advertiser Verification - Google Help",
     "Introducing GPT-Live-1.2 with full-duplex video - OpenAI",
     "Expanding our safeguards on AI research - Anthropic",
-    "3 AI Visibility Reports Measure 3 Different Things – None Show What Users Asked - Search Engine Journal",
-    "Meta launches Muse Video 2 and Muse Image 2 AI models - Pkrevenue.com",
     "LinkedIn Recasts CTV Ads as a First Step Toward B2B Pipeline - https://www.thekeyword.co/",
-    "Displayce lets any ad platform sell ads on 2 million public screens - PPC Land",
-    "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future - Facebook",
-    "Market beyond your means - OpenAI"
+    "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future - Facebook"
   ],
   "sections": [
     {
       "name": "Google Ads",
       "stories": [
         {
-          "title": "Keen Plan scores one media budget twice: for reach and for revenue - PPC Land",
-          "summary": "Keen Plan scores one media budget twice: for reach and for revenue PPC Land. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
-          "source": "PPC Land",
-          "when": "17 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc19tWUxyR2lxVXJoZ3lrZVdXYzBqeXM1SDJiRk1Yd0wwOHJvY3dMZGRUMWtjZzZTYWRyWmdRcG9wNXI0U2NkZnZ2RVlsbURLMmphRHd6cmNrakF1cF9oYW02eThvOG9QOEcyejR1WEFBWUVTVEh4LU81SWpMcGdoTldReEhZaFJ1UVhv?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
-          "status": "YTD UPDATE — carried forward because no fresh update was verified"
+          "title": "Request to update account type to Individual for Advertiser Verification - Google Help",
+          "summary": "Request to update account type to Individual for Advertiser Verification Google Help. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+          "source": "Google Help",
+          "when": "19 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMlhHamtNSjZ3YUVVcy00REk0ZUdZamZ4NXcyRDR4WnVLNlF5T2V5clNEbGNQeUdWRng5UWFGenNqcks2dHE3SDV4eE5MUUhid3AySUVOaHh3ekJlZm94cWxHMFFhVGtKRjJEaGI1NnZEYW9HSjM2N0lXV3hGdG1rVmFiNUdXZEZ4bUloWTNrRjd4X2NKSGtfWEp1OVo0eldOaWkxOFlqMmVQREtZNkNWLTAxa1hLa0NhNzBnUENJSzRndmRwaVE?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
         }
       ]
     },
@@ -51,6 +48,14 @@
     {
       "name": "Meta Ads",
       "stories": [
+        {
+          "title": "Introducing Facebook Graph API v14.0 and Marketing API v14.0 - Meta for Developers",
+          "summary": "Introducing Facebook Graph API v14.0 and Marketing API v14.0 Meta for Developers. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+          "source": "Meta for Developers",
+          "when": "20 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY0JJSlpoU3pJcXZHQW1OOTBBUGdYUE9Pa0U4bXVVTUp2OVFNNTFmR19wNllDclJra2oteU5ISHc2bGJTMGU0ZVllckx2RGRJV01CdkV6ZWRKeklpSkNfMUZKaWRVQUk5MUZ2UHI3YjZYN0pXOTl4R2RkUmhlM045bkJHaWx1RVMwRHlDSnlDNU1fcVpKYm9jbVYwUEV2ZHhmcWw5ZWkxVUR4Yl9rRndiTFA0RGxkUk02QUE?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
         {
           "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future - Facebook",
           "summary": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future Facebook. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
@@ -111,7 +116,8 @@
           "source": "Search Engine Journal",
           "when": "18 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWDh1aGJwbU5NaXhvUzRPVGUyQ1lZUXZDVjdjN1k3Qkd3MmtHYm9pWDBpMlhKNGRiR1F1Y1k5dWhkNHV5RFBfOW1sbXNKYmNoN0xnMGpweVBJX3pHcVFZa1RhUDlXekpUNWx2RW5BV3Q3cm9NVWtCLXd0elBCU3U2T0N0cjdUUXJpTTJhVmVLenBDQzlCbkhYa1pJSlllVE9CZ1RSNUI3M2NHUFotQnpVRUt1c0hVMlE4MjVGZURn?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         }
       ]
     },
@@ -139,14 +145,6 @@
           "when": "19 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
-        },
-        {
-          "title": "Displayce lets any ad platform sell ads on 2 million public screens - PPC Land",
-          "summary": "Displayce lets any ad platform sell ads on 2 million public screens PPC Land. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "PPC Land",
-          "when": "19 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUS1fdWFTMTIxTWlOTlJwNWFMNm4tdlB0Wm4zWVR6MlFZVEl0amtiRTFZQ0RZSjhielFjem9kd3hieUpyUHNzY3k2WFJGTlNjejRQNERaX1JpSDRoQjBpUjdOUmFyZWo4UkwyMjBhdFZaV0E2Zml0ckdlOE1LSDRfbkoyT3lQWWprN29kQmlR?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
         }
       ]
     },
@@ -159,22 +157,6 @@
           "source": "OpenAI",
           "when": "19 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
-          "title": "Meta launches Muse Video 2 and Muse Image 2 AI models - Pkrevenue.com",
-          "summary": "Meta launches Muse Video 2 and Muse Image 2 AI models Pkrevenue.com. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "Pkrevenue.com",
-          "when": "18 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLVdxM0pCMHZVeXR3Sm90alk0eExzRldZd21QX1Q3YkxkN0RscUxDYlJIeHFwSnFrM1JZUUprSHR2Zm4zYkhnRV9NLVBEQUNUaUx1bW92VWN4Y1BrUVo5SWpaMTlrODdhbnNkLUppVV93MzJKZ3JJOEc5XzU4Y3ZNYTB3?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
-          "title": "Market beyond your means - OpenAI",
-          "summary": ". For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "OpenAI",
-          "when": "18 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zMWtqbGdpa2tNbmxTdUMyYlhRVHlHYzJDTDNoZ1RtU1BKOF9wS1lNSHdESFRyM0tjN1U4WjROOGJzMGdZUWJFTWdsMnNfSno1ZHFhSXZ1eUZUT3lrTDVJ?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -213,21 +195,21 @@
     "intro": "Repeated facts are compressed so the edition highlights what each source adds beyond the common story.",
     "topics": [
       {
-        "topic": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future - Facebook",
+        "topic": "Introducing Facebook Graph API v14.0 and Marketing API v14.0 - Meta for Developers",
         "status": "Cross-source coverage",
-        "common_context": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future Facebook",
+        "common_context": "Introducing Facebook Graph API v14.0 and Marketing API v14.0 Meta for Developers",
         "unique_points": [
+          {
+            "source": "Meta for Developers",
+            "when": "20 Dec 2026",
+            "point": "Introducing Facebook Graph API v14.0 and Marketing API v14.0 Meta for Developers",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY0JJSlpoU3pJcXZHQW1OOTBBUGdYUE9Pa0U4bXVVTUp2OVFNNTFmR19wNllDclJra2oteU5ISHc2bGJTMGU0ZVllckx2RGRJV01CdkV6ZWRKeklpSkNfMUZKaWRVQUk5MUZ2UHI3YjZYN0pXOTl4R2RkUmhlM045bkJHaWx1RVMwRHlDSnlDNU1fcVpKYm9jbVYwUEV2ZHhmcWw5ZWkxVUR4Yl9rRndiTFA0RGxkUk02QUE?oc=5&hl=en-US&gl=US&ceid=US:en"
+          },
           {
             "source": "Facebook",
             "when": "19 Dec 2026",
             "point": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future Facebook",
             "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV1c5MzNCMEJibk03QXFpenBwUGQ2aGZ4WDM2S0V6cnZCNHRlRXdjWXlQdVotU0RMVW41WE1Ldjh5VDlvbHlkd3VMdUxVRWM2eW5zbzd2MTBFV3B0NjdLb0tBNV9CRVJqY0hZNjZhMnQzZVEyLTFIYUF5dm9LcllhaXZNeTNwRnFxUU42ZGN0ZXgxaHRUMFJIQ1Zya0ZGSmlJN1BZ?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "Pkrevenue.com",
-            "when": "18 Dec 2026",
-            "point": "Meta launches Muse Video 2 and Muse Image 2 AI models Pkrevenue.com",
-            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLVdxM0pCMHZVeXR3Sm90alk0eExzRldZd21QX1Q3YkxkN0RscUxDYlJIeHFwSnFrM1JZUUprSHR2Zm4zYkhnRV9NLVBEQUNUaUx1bW92VWN4Y1BrUVo5SWpaMTlrODdhbnNkLUppVV93MzJKZ3JJOEc5XzU4Y3ZNYTB3?oc=5&hl=en-US&gl=US&ceid=US:en"
           }
         ],
         "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."

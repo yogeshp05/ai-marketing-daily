@@ -1,16 +1,18 @@
 {
   "date": "21 December 2026",
   "lead": {
-    "title": "Introducing Facebook Graph API v14.0 and Marketing API v14.0 - Meta for Developers",
-    "deck": "Introducing Facebook Graph API v14.0 and Marketing API v14.0 Meta for Developers. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYU5oSUhoelFWWl9VMjhsX1BoYVVEQWlmemFjYUM2Nk5URmM1ajJyT2V5bEZhWFJ2aGxEcEJtUmdiWHpJSHpJNkRicTlZQXozelo3dTN0LXpqRi12alZlenpUVi0zN3YyNGZkd2RVLXJTODJqcndQdzYyRTV1U19DUjhzZmpqdWRIZ1o4QjJFVjhSOXFoUDhldlRQaHRDcWdOMDBiQngwenVqbW1yeE9LYy1FbktrTFhMcFE?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "source": "Meta for Developers",
-    "when": "20 Dec 2026",
+    "title": "The next generation of game development - OpenAI",
+    "deck": "The next generation of game development OpenAI. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NZmhydDhuMmJicFJJaDVsc3lyUmp0bjlxWnRIVHdQQm5lYWxoUGV6N3NTSDl5OGJjNjUzc1NvT3dXazdTRlhEX21TamN0djVsZmtQQTh6XzM5M3N3bVA5YXJnWjZYZ3NnY1E?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "source": "OpenAI",
+    "when": "21 Dec 2026",
     "image": ""
   },
   "note": "Rolling news edition refreshed frequently. Official-source searches run first, followed by broader discovery. Search indexing and source availability can delay or omit very recent announcements; this is not a guarantee of instant or exhaustive coverage.",
   "ticker": [
-    "Introducing Facebook Graph API v14.0 and Marketing API v14.0 - Meta for Developers"
+    "The next generation of game development - OpenAI",
+    "Voyager - OpenAI",
+    "Meta Unveils Muse Video 2 and Image 2 for AI Content Creation - Daily Beirut"
   ],
   "sections": [
     {
@@ -50,7 +52,8 @@
           "source": "Meta for Developers",
           "when": "20 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYU5oSUhoelFWWl9VMjhsX1BoYVVEQWlmemFjYUM2Nk5URmM1ajJyT2V5bEZhWFJ2aGxEcEJtUmdiWHpJSHpJNkRicTlZQXozelo3dTN0LXpqRi12alZlenpUVi0zN3YyNGZkd2RVLXJTODJqcndQdzYyRTV1U19DUjhzZmpqdWRIZ1o4QjJFVjhSOXFoUDhldlRQaHRDcWdOMDBiQngwenVqbW1yeE9LYy1FbktrTFhMcFE?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         }
       ]
     },
@@ -142,13 +145,28 @@
       "name": "Creative AI & Design",
       "stories": [
         {
-          "title": "Introducing GPT-Live-1.2 with full-duplex video - OpenAI",
-          "summary": "Introducing GPT-Live-1.2 with full-duplex video OpenAI. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "title": "The next generation of game development - OpenAI",
+          "summary": "The next generation of game development OpenAI. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
           "source": "OpenAI",
-          "when": "19 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
-          "status": "YTD UPDATE — carried forward because no fresh update was verified"
+          "when": "21 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NZmhydDhuMmJicFJJaDVsc3lyUmp0bjlxWnRIVHdQQm5lYWxoUGV6N3NTSDl5OGJjNjUzc1NvT3dXazdTRlhEX21TamN0djVsZmtQQTh6XzM5M3N3bVA5YXJnWjZYZ3NnY1E?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
+        {
+          "title": "Voyager - OpenAI",
+          "summary": ". For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "OpenAI",
+          "when": "21 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE81T2pxOUxteFhfcmQ4M2dubjBweU5oVVhtRE5aN3VvbzFMcndGT2x2WVlEb0VDLXBoNGxxeU5BOUdFTUxXLXRUUg?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
+        {
+          "title": "Meta Unveils Muse Video 2 and Image 2 for AI Content Creation - Daily Beirut",
+          "summary": "Meta Unveils Muse Video 2 and Image 2 for AI Content Creation Daily Beirut. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "Daily Beirut",
+          "when": "21 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV29OeGJrT2MxZjhSdmhJM3VzMURYZXQ0N1VaX2xwWU1rbkRqUW84WHU2TlFDNC0xUXlHWXMyb015U2d2SGhlYllEMGpmSUV2Q1JPNGY4enlkTXI1VVpURHZBTFZIVEVNemxUQTN3RkFnZjBlSnYzZi1pYWV6NEtzN0pGMExXOFp0UDhNVW03ZWxERTFGNExhcEdWRGppYlJfdGVFVWxpRG82N3NpM3dSNUo2UQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
         }
       ]
     },

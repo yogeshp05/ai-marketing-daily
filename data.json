@@ -10,8 +10,7 @@
   },
   "note": "Rolling news edition refreshed frequently. Official-source searches run first, followed by broader discovery. Search indexing and source availability can delay or omit very recent announcements; this is not a guarantee of instant or exhaustive coverage.",
   "ticker": [
-    "Introducing Facebook Graph API v14.0 and Marketing API v14.0 - Meta for Developers",
-    "LinkedIn Recasts CTV Ads as a First Step Toward B2B Pipeline - https://www.thekeyword.co/"
+    "Introducing Facebook Graph API v14.0 and Marketing API v14.0 - Meta for Developers"
   ],
   "sections": [
     {
@@ -92,7 +91,8 @@
           "source": "https://www.thekeyword.co/",
           "when": "19 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PellmTU1wVVVIeDhfTkYtcmhvUDRweFFteTFhMllOM2ZHVXQ0RFhJTTU3cDR5TnJIMkVic21JY1N5cjk4SmZQN1BRSFZEOU1rYllwa05RS2QzTWVRMDQ4TENRMkl4YnN3UVlGRA?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         }
       ]
     },

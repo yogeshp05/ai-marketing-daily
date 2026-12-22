@@ -11,12 +11,13 @@
   "note": "Rolling news edition refreshed frequently. Official-source searches run first, followed by broader discovery. Search indexing and source availability can delay or omit very recent announcements; this is not a guarantee of instant or exhaustive coverage.",
   "ticker": [
     "Stagwell Establishes AI-Agent Advertising as a Core Media Channel With New Mobian Integration - ACCESS Newswire",
+    "AI tool updates, December 21 PM: Claude Code 2.1.353, Intelligence Index v5.1 and 4 more - OpenTools",
     "Introducing OpenAI Voyager - OpenAI",
     "SEO in 2026: 8 Updates That Changed How Brands Get Found - DesignRush",
     "The next generation of game development - OpenAI",
-    "What Will Martech Buyers Need in 2027? Coherence, Not Features - CMSWire",
-    "Muse Network: Connect Your Muses and Get More Done Together - Facebook",
-    "Updating Claude’s constitution - Anthropic"
+    "Alignable CEO: Which AI company will ultimately win over Main Street? - Fortune",
+    "Adjust - Mobile Marketing Measurement - yespress.io",
+    "What Will Martech Buyers Need in 2027? Coherence, Not Features - CMSWire"
   ],
   "sections": [
     {
@@ -55,7 +56,7 @@
           "summary": "Muse Network: Connect Your Muses and Get More Done Together Facebook. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
           "source": "Facebook",
           "when": "22 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM2JVSkhqcEk4R2ZxV0RZMUtORjd4Y0tEOEtLV3RtaTVxblJLS0tzejNsdjBuYVdhcHo0MFdDdFRkZlNEbUtWN3JrM05tUmxXaHVYc19FbGpWc0ZtWlA0US1yeVFxSTFxdC1pOTNEZmhXZjJ4Zks0QjVmajRCTkctbWlLa08xc1lxbEs0elIyQ0Z5Mm4wLUNtUdIBngFBVV95cUxQT3VCLU50cmw5SC1YM0RDU1YtcXlnRHVjZVNDLTlUV2g2S1pQdlVWLVhtQk9nbnV4ZGRpVEw4NmRpUXk4bUpPY2Rrc0FqcGRuUnd3bXpUT0lmUVBnQ1RqMjUtd0pkV3VZMHFWWms5VVI3eGJ4VEEzSUF5ckxjT01yTjA4ckZRNnJwbjBlbjIxOFdGSWplcDBPdFJjOEphQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM2JVSkhqcEk4R2ZxV0RZMUtORjd4Y0tEOEtLV3RtaTVxblJLS0tzejNsdjBuYVdhcHo0MFdDdFRkZlNEbUtWN3JrM05tUmxXaHVYc19FbGpWc0ZtWlA0US1yeVFxSTFxdC1pOTNEZmhXZjJ4Zks0QjVmajRCTkctbWlLa08xc1lxbEs0elIyQ0Z5Mm4wLUNtUdIBngFBVV95cUxQT3VCLU50cmw5SC1YM0RDU1YtcXlnRHVjZVNDLTlUV2g2S1pQdlVWLVhtQk9nbnV4ZGRpVEw4NmRpUXk4bUpPY2Rrc0FqcGRuUnd3bXpUT0lmUVBnQ1RqMjUtd0pkV3VZMHFWWms5VVI3eGJ4VEEzSUF5ckxjT01yTjA4ckZRNnJwbjBlbjIxOFdGSWplcDBPdFJjOEphQQ?oc=5",
           "image": ""
         }
       ]
@@ -110,7 +111,7 @@
           "summary": "SEO in 2026: 8 Updates That Changed How Brands Get Found DesignRush. For search teams, the key implication is how this changes visibility, query behavior, content strategy, or measurement in AI-driven search.",
           "source": "DesignRush",
           "when": "21 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOXg4U2pablVEa2k2MTFtLUkzMWFDSTFiS19WaFBpTmt6cVBjLUFJUGFxLU9nd0M3WmRmdGtsUVQ2UXJLQmNOM0xzbG9IRlNFVURvTlFkcTduSDZtanA1eVptTjdXdEdvX0ZkWEhmVFJnNWVPSHEtMGtRalUtLWZ3XzRsSzlfLTVmVUxN?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOXg4U2pablVEa2k2MTFtLUkzMWFDSTFiS19WaFBpTmt6cVBjLUFJUGFxLU9nd0M3WmRmdGtsUVQ2UXJLQmNOM0xzbG9IRlNFVURvTlFkcTduSDZtanA1eVptTjdXdEdvX0ZkWEhmVFJnNWVPSHEtMGtRalUtLWZ3XzRsSzlfLTVmVUxN?oc=5",
           "image": ""
         }
       ]
@@ -119,13 +120,12 @@
       "name": "Analytics",
       "stories": [
         {
-          "title": "Top 10 Best Google Ads Agencies In India In 2027 - Inventiva",
-          "summary": "Top 10 Best Google Ads Agencies In India In 2027 Inventiva. For performance teams, the important question is how this changes attribution, conversion quality, reporting or optimization signals.",
-          "source": "Inventiva",
-          "when": "14 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ0F3b28xVC1HLWhETjRxenNqOTAyMENSNmdscUpabGNkVXJSSi01T25Oby0xQ2dHNUhBdjB2UEpkNkdOWTA2UFE1b1hpelBVMGF1QWdUdEtsM01zTmg2U1YyZXpfb0tNR2NFTkpYWC1zNFpBLTJRdnVTcjl0QkNpZVNheGJsMk9BaXdaeA?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
-          "status": "YTD UPDATE — carried forward because no fresh update was verified"
+          "title": "Adjust - Mobile Marketing Measurement - yespress.io",
+          "summary": "Adjust - Mobile Marketing Measurement yespress.io. For performance teams, the important question is how this changes attribution, conversion quality, reporting or optimization signals.",
+          "source": "yespress.io",
+          "when": "21 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE00TkxhTHhQc1RDeDdBMlAyUkhrdVpJTGpYY3ZmTS1WQUlQUlZzcW1oeEFScjFOUUVMSUJrLU5DZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
         }
       ]
     },
@@ -141,19 +141,19 @@
           "image": ""
         },
         {
+          "title": "Alignable CEO: Which AI company will ultimately win over Main Street? - Fortune",
+          "summary": "Alignable CEO: Which AI company will ultimately win over Main Street? For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "Fortune",
+          "when": "21 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeHlQVE1DeWVhanNwUWNPMEx2YWZhaVEyWVdGaXgtZW1fS0htUUZrQWk2bW9iYkJUM2NTZXFTY2I1Zk5FajdydG4xYVlQSmlwaGhqLU44UnlxWTUtUnJKd3VEVU1DSldkRHo5U1NDM1AtaHJIVDdIOHpHQ0pSQUtjWEd6RjExRFZVSzFFZ1o1M1g5RElaaWpNZm5MU1RUR3NBdW5CY0lhWTQ?oc=5",
+          "image": ""
+        },
+        {
           "title": "What Will Martech Buyers Need in 2027? Coherence, Not Features - CMSWire",
           "summary": "What Will Martech Buyers Need in 2027? For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
           "source": "CMSWire",
           "when": "22 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMzFmaG1nQnpfd1pfd3RIX0EtLXBTZUYwX01pUnBUWWNaNW4xXzBTNUtvOW9XTzQzY09PMV8xQnVBZE1YcDh5ZktkR1JpN0dOVTZTejlVTVNtY1Bab3oxM1hlUzBRZUFQa19GUkRaOVpPNTd4emRfU2dNT2RzR01BTUphTTl2WC05T3gtOF9kTGNnNlQzd0U5a1ZEVE1nQVZDUmZCc09R?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
-          "title": "Updating Claude’s constitution - Anthropic",
-          "summary": "Updating Claude’s constitution Anthropic. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "Anthropic",
-          "when": "21 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -182,6 +182,14 @@
     {
       "name": "MarTech & Automation",
       "stories": [
+        {
+          "title": "AI tool updates, December 21 PM: Claude Code 2.1.353, Intelligence Index v5.1 and 4 more - OpenTools",
+          "summary": "AI tool updates, December 21 PM: Claude Code 2.1.353, Intelligence Index v5.1 and 4 more OpenTools. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "OpenTools",
+          "when": "22 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU1IyM0c1OFZScm1NNmhiQVp6VXZoallIdElfci1EX2l3U25qeklfbEUydzlMTXVqTW9la2hNVzk5SzlNYUM1NHpFTzBYRnUtYzRlYnN1X1BwUzFwNEZwNERJejlHemZ1TDA5Q0VUT3hXTGdkeWRUQ2N6eEJXWmhHNF9pOHpVOGt6bkhwZi1fX29wX1dOUy1JeVBWSURvVWVxQ0E?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
         {
           "title": "What Will Martech Buyers Need in 2027? Coherence, Not Features - CMSWire",
           "summary": "What Will Martech Buyers Need in 2027? For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",

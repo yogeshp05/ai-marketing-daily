@@ -11,13 +11,13 @@
   "note": "Rolling news edition refreshed frequently. Official-source searches run first, followed by broader discovery. Search indexing and source availability can delay or omit very recent announcements; this is not a guarantee of instant or exhaustive coverage.",
   "ticker": [
     "AI Agent Business Data Enrichment API for 2027: Sprouts Data Details MCP-Native Enrichment With Structured Records, Free Not-Found Lookups and Free Signup Credits - Business Insider",
-    "AI Agent Business Data Provider Criteria for 2027: Sprouts Data Sets Out Seven Tests for Comparing Web Search APIs With Structured Business Data - Yahoo Finance",
-    "Stagwell Establishes AI-Agent Advertising as a Core Media Channel With New Mobian Integration - St. Cloud Times",
+    "Daily Search Forum Recap: December 23, 2026 - Search Engine Roundtable",
     "LinkedIn eyes the television screen as its next B2B ad frontier, India launch awaited - Storyboard18",
+    "5 Best Hedra AI Alternatives in 2026 (Free & Paid) - Emergent",
     "AI firms seek to shape US rules before Democrats take control of Congress - The Economic Times",
-    "Four ways creators can use Adobe Firefly’s image and video AI tools in 2027 - SmartCompany",
-    "Piloting a speed limit on AI self-improvement - Anthropic",
-    "B2B software companies are paying LinkedIn to reach people who will never buy - Techli"
+    "The 6 Retail Media Trends That Shaped 2026 - ADWEEK",
+    "B2B software companies are paying LinkedIn to reach people who will never buy - Techli",
+    "Amazon Instinct deal separates discovery from checkout - ContentGrip"
   ],
   "sections": [
     {
@@ -71,8 +71,7 @@
           "source": "ADWEEK",
           "when": "22 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSmc2UWJGamdEWVpldTI3M0Vxci1WbFZ4SFZrdnRLVHQ4emhvRk9vSkVSRzRoMTFxOXdaa2ZwYmU2QVJYUnZ0NGpKT3cyTkRqRW1oTkF5azRjUXZGUUFVRWhKSWxxbTRPZV8wbkNWYjgtZm5veW9CUk50ekkxRkRKdg?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
-          "status": "YTD UPDATE — carried forward because no fresh update was verified"
+          "image": ""
         },
         {
           "title": "Amazon Instinct deal separates discovery from checkout - ContentGrip",
@@ -80,8 +79,7 @@
           "source": "ContentGrip",
           "when": "22 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZY21RRDktYWdqQlhNM2hOazlBRVg0bk9nN0lKekgtQlR5YU9fQmNlRVVOaXdFZ1J2WXVaUTY5di11am1tTDZaWWFrakN4RjJrQ25aTkIzckFWTkwxa2VLV1NZWFRmdjA?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
-          "status": "YTD UPDATE — carried forward because no fresh update was verified"
+          "image": ""
         }
       ]
     },
@@ -124,13 +122,12 @@
       "name": "Search & SEO",
       "stories": [
         {
-          "title": "SEO in 2026: 8 Updates That Changed How Brands Get Found - DesignRush",
-          "summary": "SEO in 2026: 8 Updates That Changed How Brands Get Found DesignRush. For search teams, the key implication is how this changes visibility, query behavior, content strategy, or measurement in AI-driven search.",
-          "source": "DesignRush",
-          "when": "21 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOXg4U2pablVEa2k2MTFtLUkzMWFDSTFiS19WaFBpTmt6cVBjLUFJUGFxLU9nd0M3WmRmdGtsUVQ2UXJLQmNOM0xzbG9IRlNFVURvTlFkcTduSDZtanA1eVptTjdXdEdvX0ZkWEhmVFJnNWVPSHEtMGtRalUtLWZ3XzRsSzlfLTVmVUxN?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
-          "status": "YTD UPDATE — carried forward because no fresh update was verified"
+          "title": "Daily Search Forum Recap: December 23, 2026 - Search Engine Roundtable",
+          "summary": "Daily Search Forum Recap: December 23, 2026 Search Engine Roundtable. For search teams, the key implication is how this changes visibility, query behavior, content strategy, or measurement in AI-driven search.",
+          "source": "Search Engine Roundtable",
+          "when": "23 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94amhscVBwUEhfWmlWXzFCNVNQV1JmN1JhZ19pY09raFhKd3FyZFBaWmNwUDNvMUdrYk5TSGpvUkowUDFqSXhXVlVOeEFBRkhPR2Rjckh6V0Zzc2pHcGM5TGdlWWlhQWc?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
         }
       ]
     },
@@ -160,27 +157,11 @@
           "image": ""
         },
         {
-          "title": "AI Agent Business Data Provider Criteria for 2027: Sprouts Data Sets Out Seven Tests for Comparing Web Search APIs With Structured Business Data - Yahoo Finance",
-          "summary": "AI Agent Business Data Provider Criteria for 2027: Sprouts Data Sets Out Seven Tests for Comparing Web Search APIs With Structured Business Data Yahoo Finance. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "Yahoo Finance",
-          "when": "22 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSEczbVFCOEdQdHJheEg4ZG9sZDUtN1NZNUd6ekFjNXk3YXd3WTlZanVVVUMydlFtMzVRUEJUMjJqTjZHVnhPektrdXVFeGctQkFfWHdqY2FSd0xFU2xFcHZiUG9OR1V4dlUwVzREQVZIdjNMX3ZDS0hXQWZpY3VFNE1GRnhmSmlMMlF5ZmJjZzYwUmo5WlcyWTVGUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
-          "title": "Stagwell Establishes AI-Agent Advertising as a Core Media Channel With New Mobian Integration - St. Cloud Times",
-          "summary": "Stagwell Establishes AI-Agent Advertising as a Core Media Channel With New Mobian Integration St. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "St. Cloud Times",
-          "when": "22 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVFZweXhpT0xzNU1CbThpQkJyb1U5M05WVnJwTHpXY2MyUGx1bE9aTXAzbjNocEtMSElsRlctNUdscGpZbEhQOUpMQUVoXzlCdjBjQmp0Si1JdWJiN0hKTUpCSC1jYm1Jd1daQ3VYNTkzellTM3JVQUk2YjlwT1c1VDBxSkt0RHNnNlFRNzNVYTd3dW44S2tWdXc0WjJ6QWZmVzVxcEF2MkRVaTNtUVEyNmdqeFlnNnhmNjh0N3pYVkFGWW5IYkluMncwVjV2WVg1Yk1zeTVMU3VvR2VzelE?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
           "title": "AI firms seek to shape US rules before Democrats take control of Congress - The Economic Times",
           "summary": "AI firms seek to shape US rules before Democrats take control of Congress The Economic Times. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
           "source": "The Economic Times",
           "when": "23 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNmNteEt0OFhJTjFySWRSSVVsYVMwWF8welktQ1d6Nk1UcURwbmdIV3cySENZOUdkX0lzQkFYck9MMHllbGtvcl9wLWt0UndxbzFrR3pIcm4tekYwd2xYdmNvVHAyVGxieG5QNWhfTlVWMlBUMnIzSGRlLTZIYzBqMnF0WHdaR2ZueVRFMFB4Q0ZtSFRBcmI1SVBmdC1BdEFUeFZiNjd6SUJVOHdOSzlTc0s1eUphb0RpU0FTRl9qc01Ncl9CcUFwYVJTNDhCQ0tiN1VtamtjZUM3SGhSUjRYYlpCcnVzOXBKendKeFVB0gHzAUFVX3lxTE8waU5zWGF0R1kyNDZXNWFMX0JZYjktRXl5RjRjZXRfVzVaX2dDSDZ2dllsYW9MT0FUM2FCbVdQUkFUWkFCX2U1Nmp6a3dwX051azRiTHRjbFgtd3VFSUExdm55ZGs2WDVmaWhOc2hvU1ljVFNzVnFzQTNVeDJiM19CcXNFVzVvSlBPcUhqdW5vaERrcFNqOVJSTV9QZWd6MjV5YlM0RFlKaWdhQzNuNmdjN19Kc2JBZzJ5U2NWaW91YzZtUENqeldKZnZpaDN0VjdfMWhVZjQ5QXMwcE5CZFJRbG9JQVRsMEpTSFEwa3FwTXB2WQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNmNteEt0OFhJTjFySWRSSVVsYVMwWF8welktQ1d6Nk1UcURwbmdIV3cySENZOUdkX0lzQkFYck9MMHllbGtvcl9wLWt0UndxbzFrR3pIcm4tekYwd2xYdmNvVHAyVGxieG5QNWhfTlVWMlBUMnIzSGRlLTZIYzBqMnF0WHdaR2ZueVRFMFB4Q0ZtSFRBcmI1SVBmdC1BdEFUeFZiNjd6SUJVOHdOSzlTc0s1eUphb0RpU0FTRl9qc01Ncl9CcUFwYVJTNDhCQ0tiN1VtamtjZUM3SGhSUjRYYlpCcnVzOXBKendKeFVB0gHzAUFVX3lxTE8waU5zWGF0R1kyNDZXNWFMX0JZYjktRXl5RjRjZXRfVzVaX2dDSDZ2dllsYW9MT0FUM2FCbVdQUkFUWkFCX2U1Nmp6a3dwX051azRiTHRjbFgtd3VFSUExdm55ZGs2WDVmaWhOc2hvU1ljVFNzVnFzQTNVeDJiM19CcXNFVzVvSlBPcUhqdW5vaERrcFNqOVJSTV9QZWd6MjV5YlM0RFlKaWdhQzNuNmdjN19Kc2JBZzJ5U2NWaW91YzZtUENqeldKZnZpaDN0VjdfMWhVZjQ5QXMwcE5CZFJRbG9JQVRsMEpTSFEwa3FwTXB2WQ?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -189,11 +170,11 @@
       "name": "Creative AI & Design",
       "stories": [
         {
-          "title": "Four ways creators can use Adobe Firefly’s image and video AI tools in 2027 - SmartCompany",
-          "summary": "Four ways creators can use Adobe Firefly’s image and video AI tools in 2027 SmartCompany. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "SmartCompany",
-          "when": "22 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWkRoYnlvbFdiZW9obDdKeUlDeEpFSkFIc09rdHFfamhsSHlpS3NORXRCYWIySlJ6YnNMRlhtbjRIem13TlY1eWo0R3g4RkpFU1QzQ2NOLUQ4SnJPQS0tcnlQb0duT1N0bG1OYTF3aU1ZTnVrMlAzLTVoT2lLWkRLOWhJMllMdzA4cjRrYkhySlI1bWYtSmU4UFQxbE9adGFjMXF5Wjk4UmE4RGF4UE8wTnYzekt1N0VERmRkR0RvdXM?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "title": "5 Best Hedra AI Alternatives in 2026 (Free & Paid) - Emergent",
+          "summary": "5 Best Hedra AI Alternatives in 2026 (Free & Paid) Emergent. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "Emergent",
+          "when": "23 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yZWU3OTdVZ2NaSVZOVk1UNU5OaEtMZV9VWVR2enZFcnV2dC1lRnUwTFg3OVZtZTVScjBZbGRMUGZVc1hWRElhM01ZdjJmdFpaZGpOVEpYUnRIZWM?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -207,7 +188,8 @@
           "source": "CMSWire",
           "when": "22 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMzFmaG1nQnpfd1pfd3RIX0EtLXBTZUYwX01pUnBUWWNaNW4xXzBTNUtvOW9XTzQzY09PMV8xQnVBZE1YcDh5ZktkR1JpN0dOVTZTejlVTVNtY1Bab3oxM1hlUzBRZUFQa19GUkRaOVpPNTd4emRfU2dNT2RzR01BTUphTTl2WC05T3gtOF9kTGNnNlQzd0U5a1ZEVE1nQVZDUmZCc09R?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         }
       ]
     },
@@ -230,32 +212,6 @@
     "title": "Summary — What’s Actually New",
     "intro": "Repeated facts are compressed so the edition highlights what each source adds beyond the common story.",
     "topics": [
-      {
-        "topic": "AI Agent Business Data Enrichment API for 2027: Sprouts Data Details MCP-Native Enrichment With Structured Records, Free Not-Found Lookups and Free Signup Credits - Business Insider",
-        "status": "Cross-source coverage",
-        "common_context": "AI Agent Business Data Enrichment API for 2027: Sprouts Data Details MCP-Native Enrichment With Structured Records, Free Not-Found Lookups and Free Signup Credits Business Insider",
-        "unique_points": [
-          {
-            "source": "Business Insider",
-            "when": "22 Dec 2026",
-            "point": "AI Agent Business Data Enrichment API for 2027: Sprouts Data Details MCP-Native Enrichment With Structured Records, Free Not-Found Lookups and Free Signup Credits Business Insider",
-            "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPNm5ETHh1OU02aFFSVVRSN3dLNjJKTUFUbjNYYTZvb2FJRzJ1TTJKWVg2aGpCZHc0V2VFRWJjSXVXTHVlLXVlb0JNSEhvUHd4bHEyZ0hVTmlIWTY1VUhoNzZnQnZUNGV0QmtTRzRCSmNycTdvSkxYY1otVERPNzhrR1FYWWNFdkxEeTE3Q0d2amdvRENDcm1QbUNtQmR4eGZpeU9FTGlkaWRvU216X081S0IxVWdrTFZxclBVOVFSQjZNVEhTaGpWTE9oRHFRNVd6T1hTUWtXMFViWDFKNzk5ei1KSnpiU2k4SHhSdXlHNGF5QzU5X21hRl92OXpQQ0otb2gtc2xoX1paa2hwMWhsVExvM1FUZnoyM1F3dThYa3NoWW5XOWZ5X2t4ZTFnV3VnY2JQSThvLVZJWnJlcFBVZkNxTE5UVUhxVEFCNjJGT2tqQkdaWUJXYkdJUGs?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "Yahoo Finance",
-            "when": "22 Dec 2026",
-            "point": "AI Agent Business Data Provider Criteria for 2027: Sprouts Data Sets Out Seven Tests for Comparing Web Search APIs With Structured Business Data Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSEczbVFCOEdQdHJheEg4ZG9sZDUtN1NZNUd6ekFjNXk3YXd3WTlZanVVVUMydlFtMzVRUEJUMjJqTjZHVnhPektrdXVFeGctQkFfWHdqY2FSd0xFU2xFcHZiUG9OR1V4dlUwVzREQVZIdjNMX3ZDS0hXQWZpY3VFNE1GRnhmSmlMMlF5ZmJjZzYwUmo5WlcyWTVGUQ?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "CMSWire",
-            "when": "22 Dec 2026",
-            "point": "What Will Martech Buyers Need in 2027?",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMzFmaG1nQnpfd1pfd3RIX0EtLXBTZUYwX01pUnBUWWNaNW4xXzBTNUtvOW9XTzQzY09PMV8xQnVBZE1YcDh5ZktkR1JpN0dOVTZTejlVTVNtY1Bab3oxM1hlUzBRZUFQa19GUkRaOVpPNTd4emRfU2dNT2RzR01BTUphTTl2WC05T3gtOF9kTGNnNlQzd0U5a1ZEVE1nQVZDUmZCc09R?oc=5&hl=en-US&gl=US&ceid=US:en"
-          }
-        ],
-        "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
-      },
       {
         "topic": "B2B software companies are paying LinkedIn to reach people who will never buy - Techli",
         "status": "Cross-source coverage",

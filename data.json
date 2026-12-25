@@ -11,13 +11,13 @@
   "note": "Rolling news edition refreshed frequently. Official-source searches run first, followed by broader discovery. Search indexing and source availability can delay or omit very recent announcements; this is not a guarantee of instant or exhaustive coverage.",
   "ticker": [
     "Amazon Ended Its AI Agent Ban for Instinct, but Kept the Checkout and the Ads. - AIM Media House",
+    "Artificial Intelligence - AI Update, December 24, 2026: AI News and Views From the Past Week - MarketingProfs",
     "Meta Muse Comment Prompt, AI Quality Review Agents, and Industry News - Social Media Examiner",
     "Google Will Bar Unapproved AI Agents From DV360 in January - https://www.thekeyword.co/",
     "About the AI campaign translation tool for Search campaigns (beta) - Google Help",
     "ResourceUpdatedNotificationParams class - Model Context Protocol",
     "News about advertising on Facebook: Page 5 - Facebook",
-    "Top 10 PPC news stories 2026 on Search Engine Land - Search Engine Land",
-    "5 Best Hedra AI Alternatives in 2026 (Free & Paid) - Emergent"
+    "Top 10 PPC news stories 2026 on Search Engine Land - Search Engine Land"
   ],
   "sections": [
     {
@@ -166,19 +166,19 @@
           "image": ""
         },
         {
-          "title": "The 10 Biggest AI Compute Deals of 2026 - Analytics India Magazine",
-          "summary": "The 10 Biggest AI Compute Deals of 2026 Analytics India Magazine. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "Analytics India Magazine",
-          "when": "23 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMjVDUXo2UmZrRlU0ODhKTVBVVmNmOUJpR2dCX0xzQWxTUERsdEZXVHMwNTlBMXl3SlM5a0ptRkRudG80UzI3Vl9xX29SMFJkeWdJcF9CZ0gwck5NNTVkZjQ3TFFHU284R1VlVnZ2Mm5mQzFpQTVTSEw2S29VejdnWE1qRXNVM1dx?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "title": "DiscoverResult class - Model Context Protocol",
+          "summary": "DiscoverResult class Model Context Protocol. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "Model Context Protocol",
+          "when": "24 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MSU9MdFRZRmh1RUNEOHBZY3hCMEJjemYtTVY5T2J6UUc3ZHFWU2xybkxQOW5TbXZBZnRKcURQNjNIb2dzTjNUbEEzVWxONmFMeko4bXJXWFI3QlRqZHI1a2ktNFFidEllZ3BiNFZORjdCejZuTzZJ?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         },
         {
-          "title": "CompletionsCapability class - Model Context Protocol",
-          "summary": "CompletionsCapability class Model Context Protocol. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "title": "ServerSettings class - Model Context Protocol",
+          "summary": "ServerSettings class Model Context Protocol. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
           "source": "Model Context Protocol",
           "when": "24 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMFI1Rm4zWE1CY01palR5ZWphcElhdEpMLWtFakUzSGhyUUpRalZaMS1NWVk1dXBJMUlrV1VEY2xKaV9pekdia3BuVndsTVJmMHBxanVNOE5XdlRXWnlRUGRsOUtuanZDZ3RnTnB3MVJ6Um9kRmJzMDdzSnVaNVdZQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSnV0LUpGNGh2Zm1nNlFxTVh1bVdwckdQZjc1RkRVQlVIb2dIczhid3BTeUFyeDZHY2RaM0xXYVJRTUhIZ2V1YmZnV2pFNTd3R0ozOVI5S3JBYjRiWGdaeF83eFk3TFNFYWNyNWlDVWE2Z2ZETFM1TjNWZTRYbEI1bw?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -192,13 +192,22 @@
           "source": "Emergent",
           "when": "23 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yZWU3OTdVZ2NaSVZOVk1UNU5OaEtMZV9VWVR2enZFcnV2dC1lRnUwTFg3OVZtZTVScjBZbGRMUGZVc1hWRElhM01ZdjJmdFpaZGpOVEpYUnRIZWM?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         }
       ]
     },
     {
       "name": "MarTech & Automation",
       "stories": [
+        {
+          "title": "Artificial Intelligence - AI Update, December 24, 2026: AI News and Views From the Past Week - MarketingProfs",
+          "summary": "Artificial Intelligence - AI Update, December 24, 2026: AI News and Views From the Past Week MarketingProfs. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "MarketingProfs",
+          "when": "24 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRVI3LTd1cFQydEVyUUIzMVpLZGxHNjB6dEZxbHBCanl3RGJrajhfdWZEaXRpcVV3TFlmQzB1TnBhRHdfUFpLYXVzYUZSdkZLelJRTWdEZVhGS2xyOEt2VFdlNFN5U0stVldVeUp1VTA5MzhXWDBRbHItcEpSX29HZm9SUXBQcWFVckN0aWFadTk1T3VoMFVieVhLd04tajNueXgxUFpvMEtqd2IyZW9mSzJRVjI?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
         {
           "title": "Meta Muse Comment Prompt, AI Quality Review Agents, and Industry News - Social Media Examiner",
           "summary": "Meta Muse Comment Prompt, AI Quality Review Agents, and Industry News Social Media Examiner. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
@@ -237,6 +246,26 @@
     "intro": "Repeated facts are compressed so the edition highlights what each source adds beyond the common story.",
     "topics": [
       {
+        "topic": "Artificial Intelligence - AI Update, December 24, 2026: AI News and Views From the Past Week - MarketingProfs",
+        "status": "Cross-source coverage",
+        "common_context": "Artificial Intelligence - AI Update, December 24, 2026: AI News and Views From the Past Week MarketingProfs",
+        "unique_points": [
+          {
+            "source": "MarketingProfs",
+            "when": "24 Dec 2026",
+            "point": "Artificial Intelligence - AI Update, December 24, 2026: AI News and Views From the Past Week MarketingProfs",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRVI3LTd1cFQydEVyUUIzMVpLZGxHNjB6dEZxbHBCanl3RGJrajhfdWZEaXRpcVV3TFlmQzB1TnBhRHdfUFpLYXVzYUZSdkZLelJRTWdEZVhGS2xyOEt2VFdlNFN5U0stVldVeUp1VTA5MzhXWDBRbHItcEpSX29HZm9SUXBQcWFVckN0aWFadTk1T3VoMFVieVhLd04tajNueXgxUFpvMEtqd2IyZW9mSzJRVjI?oc=5&hl=en-US&gl=US&ceid=US:en"
+          },
+          {
+            "source": "Search Engine Land",
+            "when": "23 Dec 2026",
+            "point": "Top 10 PPC news stories 2026 on Search Engine Land Search Engine Land",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQXZQQmg5SnljYnFoZkI2Q1pYSFdTeS1wa2Rxa0VOUTJZWTdVaEV6aDNQbFowSF9LNWVMUmFBVVlnMlY5dkJtNmFYTTB0NVd6dFppRy0yWDhsa3BXZm1UYmFCWWR2cHBRbDBkdXFEM0JRZGhld1VrUzRYemNGa3p3cEQ1aG9QLVQ5d0pXMkhYVQ?oc=5&hl=en-US&gl=US&ceid=US:en"
+          }
+        ],
+        "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
+      },
+      {
         "topic": "ResourceUpdatedNotificationParams class - Model Context Protocol",
         "status": "Cross-source coverage",
         "common_context": "ResourceUpdatedNotificationParams class Model Context Protocol",
@@ -250,14 +279,14 @@
           {
             "source": "Model Context Protocol",
             "when": "24 Dec 2026",
-            "point": "CompletionsCapability class Model Context Protocol",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMFI1Rm4zWE1CY01palR5ZWphcElhdEpMLWtFakUzSGhyUUpRalZaMS1NWVk1dXBJMUlrV1VEY2xKaV9pekdia3BuVndsTVJmMHBxanVNOE5XdlRXWnlRUGRsOUtuanZDZ3RnTnB3MVJ6Um9kRmJzMDdzSnVaNVdZQQ?oc=5&hl=en-US&gl=US&ceid=US:en"
+            "point": "DiscoverResult class Model Context Protocol",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MSU9MdFRZRmh1RUNEOHBZY3hCMEJjemYtTVY5T2J6UUc3ZHFWU2xybkxQOW5TbXZBZnRKcURQNjNIb2dzTjNUbEEzVWxONmFMeko4bXJXWFI3QlRqZHI1a2ktNFFidEllZ3BiNFZORjdCejZuTzZJ?oc=5&hl=en-US&gl=US&ceid=US:en"
           },
           {
             "source": "Model Context Protocol",
             "when": "24 Dec 2026",
-            "point": "DiscoverResult class Model Context Protocol",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MSU9MdFRZRmh1RUNEOHBZY3hCMEJjemYtTVY5T2J6UUc3ZHFWU2xybkxQOW5TbXZBZnRKcURQNjNIb2dzTjNUbEEzVWxONmFMeko4bXJXWFI3QlRqZHI1a2ktNFFidEllZ3BiNFZORjdCejZuTzZJ?oc=5&hl=en-US&gl=US&ceid=US:en"
+            "point": "ServerSettings class Model Context Protocol",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSnV0LUpGNGh2Zm1nNlFxTVh1bVdwckdQZjc1RkRVQlVIb2dIczhid3BTeUFyeDZHY2RaM0xXYVJRTUhIZ2V1YmZnV2pFNTd3R0ozOVI5S3JBYjRiWGdaeF83eFk3TFNFYWNyNWlDVWE2Z2ZETFM1TjNWZTRYbEI1bw?oc=5&hl=en-US&gl=US&ceid=US:en"
           },
           {
             "source": "Model Context Protocol",

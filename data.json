@@ -12,12 +12,12 @@
   "ticker": [
     "Amazon Ended Its AI Agent Ban for Instinct, but Kept the Checkout and the Ads. - AIM Media House",
     "Artificial Intelligence - AI Update, December 24, 2026: AI News and Views From the Past Week - MarketingProfs",
+    "Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats & Christmas Spirit Search Features - Search Engine Roundtable",
+    "About the AI campaign translation tool for Search campaigns (beta) - Google Help",
     "Daily Search Forum Recap: December 24, 2026 - Search Engine Roundtable",
     "Meta Muse Comment Prompt, AI Quality Review Agents, and Industry News - Social Media Examiner",
     "Google Will Bar Unapproved AI Agents From DV360 in January - https://www.thekeyword.co/",
-    "About the AI campaign translation tool for Search campaigns (beta) - Google Help",
-    "ResourceUpdatedNotificationParams class - Model Context Protocol",
-    "News about advertising on Facebook: Page 5 - Facebook"
+    "CreateMessageResultWithTools class - Model Context Protocol"
   ],
   "sections": [
     {
@@ -27,8 +27,8 @@
           "title": "About the AI campaign translation tool for Search campaigns (beta) - Google Help",
           "summary": "About the AI campaign translation tool for Search campaigns (beta) Google Help. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
           "source": "Google Help",
-          "when": "24 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XX0Z6cG8wSjdWRktuNXFlUUdPanRPYkZ6R2RNS1JGdFEzcmJDWHhzd2JoeVhrYldWVG1OYXkyeWNja0tfZFd6MWQ3NGdFNWI3Y29aaUw0WkVOQlpWc3RrRjlNTUUxaTByRWJMY25jNFlZLWs0RlhzZHFIbHF2Q1E?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "when": "25 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYTQ3MFp1WFBfWW85MGxQTVlkUlplUGtmQUI1dmtmcnZNX1lRUmd5Z1JDRmNMTE5xWFp3RFNIVHE4cUhROTd3ZTdLclBRYUI1ZXVCTEotLXBIb3hBMDFHX0k1ZlpQNTZqNy1vV3llZ0Y1NktzdG11S0lLRUtUR1NaZDZXN3RBUWZERzdPMW5B?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -56,7 +56,8 @@
           "source": "Facebook",
           "when": "24 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHNDMzVWM1ZzEzcFE5bnNkaHhZeVdHMUxSZTA3VE9YUzVpZndjc2VoMWpOX0g3Nmd4T3dfSzRQeC16WFFmdVFEa3hlTnpYR2F1Z2tBdkNjOVltNkxGSm1Ublp4ZDFCalZmRlBGZmxHU0c?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         }
       ]
     },
@@ -105,6 +106,14 @@
       "name": "Search & SEO",
       "stories": [
         {
+          "title": "Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats & Christmas Spirit Search Features - Search Engine Roundtable",
+          "summary": "Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats & Christmas Spirit Search Features Search Engine Roundtable. For search teams, the key implication is how this changes visibility, query behavior, content strategy, or measurement in AI-driven search.",
+          "source": "Search Engine Roundtable",
+          "when": "25 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iRGFvUll0ZkwybFVTWmRBR2tCb3BoSzhHb0tsa0FVRl9tU0JoeEdjYjRacGNrZk55dFZvTGhLNGduQUoxNUI2aDBuOTdBMWhxbjRnWUM4cUZDNkJWNWF3MUxfQzZPaHc?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
+        {
           "title": "Daily Search Forum Recap: December 24, 2026 - Search Engine Roundtable",
           "summary": "Daily Search Forum Recap: December 24, 2026 Search Engine Roundtable. For search teams, the key implication is how this changes visibility, query behavior, content strategy, or measurement in AI-driven search.",
           "source": "Search Engine Roundtable",
@@ -140,14 +149,6 @@
           "image": ""
         },
         {
-          "title": "ResourceUpdatedNotificationParams class - Model Context Protocol",
-          "summary": "ResourceUpdatedNotificationParams class Model Context Protocol. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "Model Context Protocol",
-          "when": "24 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONFFheVE4MHY3b1h5QVpkWXFDSm9TYU9CaXFnUmppYzV1Umw4V2xFeWh2NkdGVFJKandGNjVLMVVYeVJ3X2V5VUc2T3NFcC05Rm5HaHkzV3Z3QW1VZDQyQVBjVVZGZ1Q0VnZpcUFUWk5yVlIyZ29mcmEwTTRPeDZMQ2tyWDdsbElpY1BRU0VINDQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
           "title": "CreateMessageResultWithTools class - Model Context Protocol",
           "summary": "CreateMessageResultWithTools class Model Context Protocol. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
           "source": "Model Context Protocol",
@@ -156,11 +157,19 @@
           "image": ""
         },
         {
-          "title": "DiscoverResult class - Model Context Protocol",
-          "summary": "DiscoverResult class Model Context Protocol. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "title": "Extension points (SEP-3371) - Model Context Protocol",
+          "summary": "Extension points (SEP-3371) Model Context Protocol. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
           "source": "Model Context Protocol",
           "when": "24 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MSU9MdFRZRmh1RUNEOHBZY3hCMEJjemYtTVY5T2J6UUc3ZHFWU2xybkxQOW5TbXZBZnRKcURQNjNIb2dzTjNUbEEzVWxONmFMeko4bXJXWFI3QlRqZHI1a2ktNFFidEllZ3BiNFZORjdCejZuTzZJ?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40V0pWT0E0N2lNR0tnNkhqaVVaR0h1R3RfcmNPVnpPaGV6ZnlMSTVHNk5nUllQVjEzZHJGdUM4RlUwdGp2dnk0NGxONWJhVXZtaGdzZXRQbC1nY0NKVjlrNXFSejVFNFdVYUpTMVR0SHdqcFE?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
+        {
+          "title": "RootsListChangedNotification class - Model Context Protocol",
+          "summary": "RootsListChangedNotification class Model Context Protocol. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "Model Context Protocol",
+          "when": "24 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdndicXNfWjZGX09JcmNGd3VWYU1jXzk4cmxfRTI5dFp4UjM3clVseXU5aVQ5NVJaNzJRODBucXoxYW8tTkQwekNwcDhVX3FDS3EzSkVrX05wVU5pQlhESnVSZF9CQ05JS3NOVzJUNTQ4Y2hCNzZKdy04MWRBYXFfREJtdkhHYXRLblE?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -187,7 +196,7 @@
           "summary": "Artificial Intelligence - AI Update, December 24, 2026: AI News and Views From the Past Week MarketingProfs. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
           "source": "MarketingProfs",
           "when": "24 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRVI3LTd1cFQydEVyUUIzMVpLZGxHNjB6dEZxbHBCanl3RGJrajhfdWZEaXRpcVV3TFlmQzB1TnBhRHdfUFpLYXVzYUZSdkZLelJRTWdEZVhGS2xyOEt2VFdlNFN5U0stVldVeUp1VTA5MzhXWDBRbHItcEpSX29HZm9SUXBQcWFVckN0aWFadTk1T3VoMFVieVhLd04tajNueXgxUFpvMEtqd2IyZW9mSzJRVjI?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRVI3LTd1cFQydEVyUUIzMVpLZGxHNjB6dEZxbHBCanl3RGJrajhfdWZEaXRpcVV3TFlmQzB1TnBhRHdfUFpLYXVzYUZSdkZLelJRTWdEZVhGS2xyOEt2VFdlNFN5U0stVldVeUp1VTA5MzhXWDBRbHItcEpSX29HZm9SUXBQcWFVckN0aWFadTk1T3VoMFVieVhLd04tajNueXgxUFpvMEtqd2IyZW9mSzJRVjI?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         },
         {
@@ -228,15 +237,21 @@
     "intro": "Repeated facts are compressed so the edition highlights what each source adds beyond the common story.",
     "topics": [
       {
-        "topic": "Artificial Intelligence - AI Update, December 24, 2026: AI News and Views From the Past Week - MarketingProfs",
+        "topic": "Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats & Christmas Spirit Search Features - Search Engine Roundtable",
         "status": "Cross-source coverage",
-        "common_context": "Artificial Intelligence - AI Update, December 24, 2026: AI News and Views From the Past Week MarketingProfs",
+        "common_context": "Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats & Christmas Spirit Search Features Search Engine Roundtable",
         "unique_points": [
           {
-            "source": "MarketingProfs",
-            "when": "24 Dec 2026",
-            "point": "Artificial Intelligence - AI Update, December 24, 2026: AI News and Views From the Past Week MarketingProfs",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRVI3LTd1cFQydEVyUUIzMVpLZGxHNjB6dEZxbHBCanl3RGJrajhfdWZEaXRpcVV3TFlmQzB1TnBhRHdfUFpLYXVzYUZSdkZLelJRTWdEZVhGS2xyOEt2VFdlNFN5U0stVldVeUp1VTA5MzhXWDBRbHItcEpSX29HZm9SUXBQcWFVckN0aWFadTk1T3VoMFVieVhLd04tajNueXgxUFpvMEtqd2IyZW9mSzJRVjI?oc=5"
+            "source": "Search Engine Roundtable",
+            "when": "25 Dec 2026",
+            "point": "Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats & Christmas Spirit Search Features Search Engine Roundtable",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iRGFvUll0ZkwybFVTWmRBR2tCb3BoSzhHb0tsa0FVRl9tU0JoeEdjYjRacGNrZk55dFZvTGhLNGduQUoxNUI2aDBuOTdBMWhxbjRnWUM4cUZDNkJWNWF3MUxfQzZPaHc?oc=5&hl=en-US&gl=US&ceid=US:en"
+          },
+          {
+            "source": "Google Help",
+            "when": "25 Dec 2026",
+            "point": "About the AI campaign translation tool for Search campaigns (beta) Google Help",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYTQ3MFp1WFBfWW85MGxQTVlkUlplUGtmQUI1dmtmcnZNX1lRUmd5Z1JDRmNMTE5xWFp3RFNIVHE4cUhROTd3ZTdLclBRYUI1ZXVCTEotLXBIb3hBMDFHX0k1ZlpQNTZqNy1vV3llZ0Y1NktzdG11S0lLRUtUR1NaZDZXN3RBUWZERzdPMW5B?oc=5&hl=en-US&gl=US&ceid=US:en"
           },
           {
             "source": "Search Engine Roundtable",
@@ -261,20 +276,20 @@
           {
             "source": "Model Context Protocol",
             "when": "24 Dec 2026",
-            "point": "ResourceUpdatedNotificationParams class Model Context Protocol",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONFFheVE4MHY3b1h5QVpkWXFDSm9TYU9CaXFnUmppYzV1Umw4V2xFeWh2NkdGVFJKandGNjVLMVVYeVJ3X2V5VUc2T3NFcC05Rm5HaHkzV3Z3QW1VZDQyQVBjVVZGZ1Q0VnZpcUFUWk5yVlIyZ29mcmEwTTRPeDZMQ2tyWDdsbElpY1BRU0VINDQ?oc=5&hl=en-US&gl=US&ceid=US:en"
+            "point": "Extension points (SEP-3371) Model Context Protocol",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40V0pWT0E0N2lNR0tnNkhqaVVaR0h1R3RfcmNPVnpPaGV6ZnlMSTVHNk5nUllQVjEzZHJGdUM4RlUwdGp2dnk0NGxONWJhVXZtaGdzZXRQbC1nY0NKVjlrNXFSejVFNFdVYUpTMVR0SHdqcFE?oc=5&hl=en-US&gl=US&ceid=US:en"
           },
           {
             "source": "Model Context Protocol",
             "when": "24 Dec 2026",
-            "point": "DiscoverResult class Model Context Protocol",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MSU9MdFRZRmh1RUNEOHBZY3hCMEJjemYtTVY5T2J6UUc3ZHFWU2xybkxQOW5TbXZBZnRKcURQNjNIb2dzTjNUbEEzVWxONmFMeko4bXJXWFI3QlRqZHI1a2ktNFFidEllZ3BiNFZORjdCejZuTzZJ?oc=5&hl=en-US&gl=US&ceid=US:en"
+            "point": "RootsListChangedNotification class Model Context Protocol",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdndicXNfWjZGX09JcmNGd3VWYU1jXzk4cmxfRTI5dFp4UjM3clVseXU5aVQ5NVJaNzJRODBucXoxYW8tTkQwekNwcDhVX3FDS3EzSkVrX05wVU5pQlhESnVSZF9CQ05JS3NOVzJUNTQ4Y2hCNzZKdy04MWRBYXFfREJtdkhHYXRLblE?oc=5&hl=en-US&gl=US&ceid=US:en"
           },
           {
             "source": "Model Context Protocol",
             "when": "24 Dec 2026",
-            "point": "EmbeddedResource Model Context Protocol",
-            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0SXptSHExSHQ0Z3R0cEx6Y09VUDRzems0eThaa3J5ZFBsaEJMWHlLamVGZ2Q1cVRlNXA1UDRZb3drdlNqQW9TM3ZiNXlueW8xNHotZGJTajJySTItLTJiZGxZVUpFZENRWUlpOEdYcU9ZZUJxeEN5VVNR?oc=5&hl=en-US&gl=US&ceid=US:en"
+            "point": "OAuth for many users Model Context Protocol",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yWGhMdjA5cV9yNTcyODEwNHRGTWc1NzhVS0J5WFVOeGM2MXl6NXB3Y0hmSHk3RzZJLU96bV9rRHlob0ZiZHdYeWxUQ0tGVUoxQ25RM3pCc05rUmFyeXd0Vk1PRlBXNFpwSl9KSVBrQ0Y?oc=5&hl=en-US&gl=US&ceid=US:en"
           }
         ],
         "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."

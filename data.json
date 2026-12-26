@@ -14,7 +14,7 @@
     "TryCrush AI Review: The Best AI Media Buyer for Facebook Ads? - Buttondown",
     "About the AI campaign translation tool for Search campaigns (beta) - Google Help",
     "Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats & Christmas Spirit Search Features - Search Engine Roundtable",
-    "Update your app SDK version for Google Ads conversion measurement - Google Help"
+    "Google Ads Help - Google Help"
   ],
   "sections": [
     {
@@ -29,11 +29,11 @@
           "image": ""
         },
         {
-          "title": "Update your app SDK version for Google Ads conversion measurement - Google Help",
-          "summary": "Update your app SDK version for Google Ads conversion measurement Google Help. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+          "title": "Google Ads Help - Google Help",
+          "summary": ". For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
           "source": "Google Help",
-          "when": "25 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVjFXWGMzbzIxWTR4amd2cEtRamdkZUZGNzR5Vy14ejZWUk5aZ2dvM1hnT0JNYnl4elR0LVptNDJPUFh0anNWNDVnenJZV3dmWVhVRXFJYVp1SkNxX1FTWEpWSjdWbkgtcVhkY0dNd0liaGR6bThUZDZ1alQyZGpNLXkwOS0xSWJo?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "when": "26 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUktHSkhlYzhGOWQxMFNzZGhzUzdWR3dtdHdyMDJaYjBMU2ZTcE0yMTFqSzBUTkVZRG5rVV91UkgyZllwaTR5Yll0MXRtWVFRZmlyQVU5Zl9zV0R1R29ubFA3MGVqOW1ha29QZlo0TldFQzZhcHdSelJxTVQ0RDdqMzFHMkRtZ1laTE0tNGs4YnFMZldTbXFDZkx2RF9fM2U3Z1FLeGZNTzY0VEhNRk9BbTdEODNCenk5aHc?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -204,21 +204,21 @@
     "intro": "Repeated facts are compressed so the edition highlights what each source adds beyond the common story.",
     "topics": [
       {
-        "topic": "Google’s AI-Agent Policy Is Not a Blanket Ban on Google Ads - WeRSM",
+        "topic": "Google Ads Help - Google Help",
         "status": "Cross-source coverage",
-        "common_context": "Google’s AI-Agent Policy Is Not a Blanket Ban on Google Ads WeRSM",
+        "common_context": "",
         "unique_points": [
+          {
+            "source": "Google Help",
+            "when": "26 Dec 2026",
+            "point": "Google Ads Help - Google Help",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUktHSkhlYzhGOWQxMFNzZGhzUzdWR3dtdHdyMDJaYjBMU2ZTcE0yMTFqSzBUTkVZRG5rVV91UkgyZllwaTR5Yll0MXRtWVFRZmlyQVU5Zl9zV0R1R29ubFA3MGVqOW1ha29QZlo0TldFQzZhcHdSelJxTVQ0RDdqMzFHMkRtZ1laTE0tNGs4YnFMZldTbXFDZkx2RF9fM2U3Z1FLeGZNTzY0VEhNRk9BbTdEODNCenk5aHc?oc=5&hl=en-US&gl=US&ceid=US:en"
+          },
           {
             "source": "WeRSM",
             "when": "26 Dec 2026",
             "point": "Google’s AI-Agent Policy Is Not a Blanket Ban on Google Ads WeRSM",
             "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MSUQwZl9fbnpWMTVXX3lONHYtZ1IxSzVGMUpUZEp0RU1WSEVqblRtLTFsNnhUTElNYlRHOTlGQVFITG51Nkt1NVJhWXZnQlNpc1R3Vl9nb2w0UXNYQ0RLLThRQmRScXl2bVJJeTBIR0kwd1hyeEtr?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "Google Help",
-            "when": "25 Dec 2026",
-            "point": "Update your app SDK version for Google Ads conversion measurement Google Help",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVjFXWGMzbzIxWTR4amd2cEtRamdkZUZGNzR5Vy14ejZWUk5aZ2dvM1hnT0JNYnl4elR0LVptNDJPUFh0anNWNDVnenJZV3dmWVhVRXFJYVp1SkNxX1FTWEpWSjdWbkgtcVhkY0dNd0liaGR6bThUZDZ1alQyZGpNLXkwOS0xSWJo?oc=5&hl=en-US&gl=US&ceid=US:en"
           }
         ],
         "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."

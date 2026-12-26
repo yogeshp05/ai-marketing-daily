@@ -16,8 +16,8 @@
     "Update your app SDK version for Google Ads conversion measurement - Google Help",
     "About the AI campaign translation tool for Search campaigns (beta) - Google Help",
     "Daily Search Forum Recap: December 24, 2026 - Search Engine Roundtable",
-    "Meta Muse Comment Prompt, AI Quality Review Agents, and Industry News - Social Media Examiner",
-    "Google Will Bar Unapproved AI Agents From DV360 in January - https://www.thekeyword.co/"
+    "Image class - Model Context Protocol",
+    "CreateMessageResultWithTools class - Model Context Protocol"
   ],
   "sections": [
     {
@@ -149,14 +149,6 @@
       "name": "AI & Agents",
       "stories": [
         {
-          "title": "Meta Muse Comment Prompt, AI Quality Review Agents, and Industry News - Social Media Examiner",
-          "summary": "Meta Muse Comment Prompt, AI Quality Review Agents, and Industry News Social Media Examiner. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "Social Media Examiner",
-          "when": "24 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU3F0ZjJVSDVQZV9SSS1SckUwdjNNT2NoTnZoWHN4MGEtZ2IxLVVWWG1BakNwRDV1TXFCbnd5TG90OTZ0cHpuelJmaFZXZ3dhME1WMERHS2xGZHZQTHp0U25FNHRuZzNvaUF1Qy16YWJCeHk5ZmxxemNjeVk4azc0NVNISHVWYXFYM0twS2lyNUoyU1pvYW9FcUQycHlyWF84UHo0eDNvdw?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
           "title": "Image class - Model Context Protocol",
           "summary": ". For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
           "source": "Model Context Protocol",
@@ -170,14 +162,6 @@
           "source": "Model Context Protocol",
           "when": "24 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUGFHT3FPQ1R4MEt3Q2U1TFhYaWdpeC16Q1dNQlk2Q0ZuOFFKcURTN2Z0akpScmNiWk1qVFZhY28zd3c5Y3ZJSW05U3F5aDdZMEQ1ZFROMXZKQ1I2V2tjMEFRTXRnbjQ0X2xMZ2hRbEhRRjh0ajVOV2pQeTBBSGVJR0E5V3E0N2swM3c?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
-          "title": "Extension points (SEP-3371) - Model Context Protocol",
-          "summary": "Extension points (SEP-3371) Model Context Protocol. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "Model Context Protocol",
-          "when": "24 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40V0pWT0E0N2lNR0tnNkhqaVVaR0h1R3RfcmNPVnpPaGV6ZnlMSTVHNk5nUllQVjEzZHJGdUM4RlUwdGp2dnk0NGxONWJhVXZtaGdzZXRQbC1nY0NKVjlrNXFSejVFNFdVYUpTMVR0SHdqcFE?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -205,22 +189,6 @@
           "source": "WeRSM",
           "when": "26 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MSUQwZl9fbnpWMTVXX3lONHYtZ1IxSzVGMUpUZEp0RU1WSEVqblRtLTFsNnhUTElNYlRHOTlGQVFITG51Nkt1NVJhWXZnQlNpc1R3Vl9nb2w0UXNYQ0RLLThRQmRScXl2bVJJeTBIR0kwd1hyeEtr?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
-          "title": "Meta Muse Comment Prompt, AI Quality Review Agents, and Industry News - Social Media Examiner",
-          "summary": "Meta Muse Comment Prompt, AI Quality Review Agents, and Industry News Social Media Examiner. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "Social Media Examiner",
-          "when": "24 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU3F0ZjJVSDVQZV9SSS1SckUwdjNNT2NoTnZoWHN4MGEtZ2IxLVVWWG1BakNwRDV1TXFCbnd5TG90OTZ0cHpuelJmaFZXZ3dhME1WMERHS2xGZHZQTHp0U25FNHRuZzNvaUF1Qy16YWJCeHk5ZmxxemNjeVk4azc0NVNISHVWYXFYM0twS2lyNUoyU1pvYW9FcUQycHlyWF84UHo0eDNvdw?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
-          "title": "Google Will Bar Unapproved AI Agents From DV360 in January - https://www.thekeyword.co/",
-          "summary": "Google Will Bar Unapproved AI Agents From DV360 in January https://www.thekeyword.co/. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "https://www.thekeyword.co/",
-          "when": "24 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ib0FCQ1Z1UU5wZF9vNUd5UllDVF82Nk16RWc5SnZFN1QxRm1RTEI5U2lHd0s5ZHp1WGZMbEQ2NjVUcG9zMWR3X1dmLTVxTjlfOEk4dDRjSnhkbmVTbWZPb1FvZ2phWlZx?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -312,18 +280,6 @@
             "when": "24 Dec 2026",
             "point": "CreateMessageResultWithTools class Model Context Protocol",
             "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUGFHT3FPQ1R4MEt3Q2U1TFhYaWdpeC16Q1dNQlk2Q0ZuOFFKcURTN2Z0akpScmNiWk1qVFZhY28zd3c5Y3ZJSW05U3F5aDdZMEQ1ZFROMXZKQ1I2V2tjMEFRTXRnbjQ0X2xMZ2hRbEhRRjh0ajVOV2pQeTBBSGVJR0E5V3E0N2swM3c?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "Model Context Protocol",
-            "when": "24 Dec 2026",
-            "point": "Extension points (SEP-3371) Model Context Protocol",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40V0pWT0E0N2lNR0tnNkhqaVVaR0h1R3RfcmNPVnpPaGV6ZnlMSTVHNk5nUllQVjEzZHJGdUM4RlUwdGp2dnk0NGxONWJhVXZtaGdzZXRQbC1nY0NKVjlrNXFSejVFNFdVYUpTMVR0SHdqcFE?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "Model Context Protocol",
-            "when": "24 Dec 2026",
-            "point": "RootsListChangedNotification class Model Context Protocol",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdndicXNfWjZGX09JcmNGd3VWYU1jXzk4cmxfRTI5dFp4UjM3clVseXU5aVQ5NVJaNzJRODBucXoxYW8tTkQwekNwcDhVX3FDS3EzSkVrX05wVU5pQlhESnVSZF9CQ05JS3NOVzJUNTQ4Y2hCNzZKdy04MWRBYXFfREJtdkhHYXRLblE?oc=5&hl=en-US&gl=US&ceid=US:en"
           }
         ],
         "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."

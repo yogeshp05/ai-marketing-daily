@@ -11,29 +11,29 @@
   "note": "Rolling news edition refreshed frequently. Official-source searches run first, followed by broader discovery. Search indexing and source availability can delay or omit very recent announcements; this is not a guarantee of instant or exhaustive coverage.",
   "ticker": [
     "Google’s AI-Agent Policy Is Not a Blanket Ban on Google Ads - WeRSM",
-    "Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats & Christmas Spirit Search Features - Search Engine Roundtable",
-    "Update your app SDK version for Google Ads conversion measurement - Google Help",
+    "TryCrush AI Review: The Best AI Media Buyer for Facebook Ads? - Buttondown",
     "About the AI campaign translation tool for Search campaigns (beta) - Google Help",
-    "Amazon opens door to AI shopping assistants despite ad revenue threat - Financial Times"
+    "Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats & Christmas Spirit Search Features - Search Engine Roundtable",
+    "Update your app SDK version for Google Ads conversion measurement - Google Help"
   ],
   "sections": [
     {
       "name": "Google Ads",
       "stories": [
         {
+          "title": "About the AI campaign translation tool for Search campaigns (beta) - Google Help",
+          "summary": "About the AI campaign translation tool for Search campaigns (beta) Google Help. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+          "source": "Google Help",
+          "when": "26 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUXZGajEzaWRRN2c5SHJJVjZPQTRtcXE5VG9TOUR3ekZDcVdjQ2pTRDVUd1BRVy1ackhQOGg1TmplcGhqUW9ZNGhUUG15SmlwaV9jZGQ1eUhpdmxzaHN4YldEUU4yTE5qV1dOTVI2MnFBNGI3eEEzSXJuWFZrOExKbG42cVVLZG9N?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
+        },
+        {
           "title": "Update your app SDK version for Google Ads conversion measurement - Google Help",
           "summary": "Update your app SDK version for Google Ads conversion measurement Google Help. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
           "source": "Google Help",
           "when": "25 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVjFXWGMzbzIxWTR4amd2cEtRamdkZUZGNzR5Vy14ejZWUk5aZ2dvM1hnT0JNYnl4elR0LVptNDJPUFh0anNWNDVnenJZV3dmWVhVRXFJYVp1SkNxX1FTWEpWSjdWbkgtcVhkY0dNd0liaGR6bThUZDZ1alQyZGpNLXkwOS0xSWJo?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
-          "title": "About the AI campaign translation tool for Search campaigns (beta) - Google Help",
-          "summary": "About the AI campaign translation tool for Search campaigns (beta) Google Help. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
-          "source": "Google Help",
-          "when": "25 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYTQ3MFp1WFBfWW85MGxQTVlkUlplUGtmQUI1dmtmcnZNX1lRUmd5Z1JDRmNMTE5xWFp3RFNIVHE4cUhROTd3ZTdLclBRYUI1ZXVCTEotLXBIb3hBMDFHX0k1ZlpQNTZqNy1vV3llZ0Y1NktzdG11S0lLRUtUR1NaZDZXN3RBUWZERzdPMW5B?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -162,13 +162,12 @@
       "name": "Creative AI & Design",
       "stories": [
         {
-          "title": "5 Best Hedra AI Alternatives in 2026 (Free & Paid) - Emergent",
-          "summary": "5 Best Hedra AI Alternatives in 2026 (Free & Paid) Emergent. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "Emergent",
-          "when": "23 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yZWU3OTdVZ2NaSVZOVk1UNU5OaEtMZV9VWVR2enZFcnV2dC1lRnUwTFg3OVZtZTVScjBZbGRMUGZVc1hWRElhM01ZdjJmdFpaZGpOVEpYUnRIZWM?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
-          "status": "YTD UPDATE — carried forward because no fresh update was verified"
+          "title": "TryCrush AI Review: The Best AI Media Buyer for Facebook Ads? - Buttondown",
+          "summary": "TryCrush AI Review: The Best AI Media Buyer for Facebook Ads? For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "Buttondown",
+          "when": "26 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbkc5R2dCRHZvX2tNeHFlYTcyeUsxd0hKcEdZZXQ0WEQwNEVreXpPc3JEMzRBam1xd2JZT0hfMjA5RWhsM2RIYm1CVWlIZEtpbVEwNzZZSDM1V0d0SXNvaUg3eWtCc2hWR1RZVmRIX1d6eGZJYTFXWS1VajdmZWJhUXRZOFJ6N2czQ0dOb25IVQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
         }
       ]
     },
@@ -194,7 +193,8 @@
           "source": "Financial Times",
           "when": "25 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY2V3dFVxalBoRlRNM3Faa1MtZ0NlRUNZMW1QaS10MGd2SDAxR3dHYTM5VGlPcFpyVEc0RkdVZFpGLVJ5dUN1dTR3MG9STkJmX25ndW56TkxYTDdzaWtFYUJILWRQcml2bDJKZldpaTh1T1dnQTB4VjNSM3RjWFc2enZ2MXc?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         }
       ]
     }
@@ -219,12 +219,26 @@
             "when": "25 Dec 2026",
             "point": "Update your app SDK version for Google Ads conversion measurement Google Help",
             "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVjFXWGMzbzIxWTR4amd2cEtRamdkZUZGNzR5Vy14ejZWUk5aZ2dvM1hnT0JNYnl4elR0LVptNDJPUFh0anNWNDVnenJZV3dmWVhVRXFJYVp1SkNxX1FTWEpWSjdWbkgtcVhkY0dNd0liaGR6bThUZDZ1alQyZGpNLXkwOS0xSWJo?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
+          }
+        ],
+        "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
+      },
+      {
+        "topic": "About the AI campaign translation tool for Search campaigns (beta) - Google Help",
+        "status": "Cross-source coverage",
+        "common_context": "About the AI campaign translation tool for Search campaigns (beta) Google Help",
+        "unique_points": [
           {
             "source": "Google Help",
-            "when": "25 Dec 2026",
+            "when": "26 Dec 2026",
             "point": "About the AI campaign translation tool for Search campaigns (beta) Google Help",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYTQ3MFp1WFBfWW85MGxQTVlkUlplUGtmQUI1dmtmcnZNX1lRUmd5Z1JDRmNMTE5xWFp3RFNIVHE4cUhROTd3ZTdLclBRYUI1ZXVCTEotLXBIb3hBMDFHX0k1ZlpQNTZqNy1vV3llZ0Y1NktzdG11S0lLRUtUR1NaZDZXN3RBUWZERzdPMW5B?oc=5&hl=en-US&gl=US&ceid=US:en"
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUXZGajEzaWRRN2c5SHJJVjZPQTRtcXE5VG9TOUR3ekZDcVdjQ2pTRDVUd1BRVy1ackhQOGg1TmplcGhqUW9ZNGhUUG15SmlwaV9jZGQ1eUhpdmxzaHN4YldEUU4yTE5qV1dOTVI2MnFBNGI3eEEzSXJuWFZrOExKbG42cVVLZG9N?oc=5&hl=en-US&gl=US&ceid=US:en"
+          },
+          {
+            "source": "Search Engine Roundtable",
+            "when": "25 Dec 2026",
+            "point": "Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats & Christmas Spirit Search Features Search Engine Roundtable",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iRGFvUll0ZkwybFVTWmRBR2tCb3BoSzhHb0tsa0FVRl9tU0JoeEdjYjRacGNrZk55dFZvTGhLNGduQUoxNUI2aDBuOTdBMWhxbjRnWUM4cUZDNkJWNWF3MUxfQzZPaHc?oc=5&hl=en-US&gl=US&ceid=US:en"
           }
         ],
         "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."

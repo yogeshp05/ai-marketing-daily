@@ -11,13 +11,10 @@
   "note": "Rolling news edition refreshed frequently. Official-source searches run first, followed by broader discovery. Search indexing and source availability can delay or omit very recent announcements; this is not a guarantee of instant or exhaustive coverage.",
   "ticker": [
     "Google’s AI-Agent Policy Is Not a Blanket Ban on Google Ads - WeRSM",
-    "Amazon Ended Its AI Agent Ban for Instinct, but Kept the Checkout and the Ads. - AIM Media House",
     "Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats & Christmas Spirit Search Features - Search Engine Roundtable",
     "Update your app SDK version for Google Ads conversion measurement - Google Help",
     "About the AI campaign translation tool for Search campaigns (beta) - Google Help",
-    "Daily Search Forum Recap: December 24, 2026 - Search Engine Roundtable",
-    "Image class - Model Context Protocol",
-    "CreateMessageResultWithTools class - Model Context Protocol"
+    "Amazon opens door to AI shopping assistants despite ad revenue threat - Financial Times"
   ],
   "sections": [
     {
@@ -78,7 +75,8 @@
           "source": "AIM Media House",
           "when": "24 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdzd6ZXZFWHE0TWZQd1VfSFM5ZDlpMlRnN2ZiUXBfUjFVZVhNRERrc1NkcFMtQ1ZVT0JqVkpWZGZwajN6cFlWTHZfcmNkakhDdTRzaEc4Zm5EcDd6bHhNVmt2SHB4MWhsVktuT1NrRW9zRjlSSDRWN2pNeER3R2ZfNW1WVllrN3gzYk52SVNjMEpyb1R4R1hNdTJRMlYtcU85a3pzbkQ5Y3ZpREwwTXc?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         }
       ]
     },
@@ -120,14 +118,6 @@
           "when": "25 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iRGFvUll0ZkwybFVTWmRBR2tCb3BoSzhHb0tsa0FVRl9tU0JoeEdjYjRacGNrZk55dFZvTGhLNGduQUoxNUI2aDBuOTdBMWhxbjRnWUM4cUZDNkJWNWF3MUxfQzZPaHc?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
-        },
-        {
-          "title": "Daily Search Forum Recap: December 24, 2026 - Search Engine Roundtable",
-          "summary": "Daily Search Forum Recap: December 24, 2026 Search Engine Roundtable. For search teams, the key implication is how this changes visibility, query behavior, content strategy, or measurement in AI-driven search.",
-          "source": "Search Engine Roundtable",
-          "when": "24 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QUnZGUmdxOGhIUFl0RlV3NWlwUGthbUk1NTN0dDNyTHhGbEEzejduN3NJSTE4TEJpMU5UNlZZQ3ktdzR6ZkFWMnB5VDJKLTRfcW9selM2WUdnbUJrbXhrRXdnczhqd2s?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
         }
       ]
     },
@@ -154,7 +144,8 @@
           "source": "Model Context Protocol",
           "when": "25 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdFZMbW9XZ3lIdUdyX0xiV0ZETVhGZGc0bkd0S1FFS1BSY1BvalM1c3RLNW51bkJDMGZEVFRPTU9xcEZFanQ0amx0NmoxQXp2RlA2WkFEVmNac29nMWFrYnNlcW16QzZON001bWE4S1FrTXR5U3JUMFJfVzIzZmNmQnNjejJid3E0bVpPc3hwOA?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         },
         {
           "title": "CreateMessageResultWithTools class - Model Context Protocol",
@@ -162,7 +153,8 @@
           "source": "Model Context Protocol",
           "when": "24 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUGFHT3FPQ1R4MEt3Q2U1TFhYaWdpeC16Q1dNQlk2Q0ZuOFFKcURTN2Z0akpScmNiWk1qVFZhY28zd3c5Y3ZJSW05U3F5aDdZMEQ1ZFROMXZKQ1I2V2tjMEFRTXRnbjQ0X2xMZ2hRbEhRRjh0ajVOV2pQeTBBSGVJR0E5V3E0N2swM3c?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         }
       ]
     },
@@ -197,13 +189,12 @@
       "name": "Ecommerce",
       "stories": [
         {
-          "title": "CogitX Brings On Brian Monahan as Strategic Advisor to Scale Agentic Commerce for Retailers - The Des Moines Register",
-          "summary": "CogitX Brings On Brian Monahan as Strategic Advisor to Scale Agentic Commerce for Retailers The Des Moines Register. For ecommerce teams, this can affect discovery, product feeds, agentic shopping, conversion paths or advertising efficiency.",
-          "source": "The Des Moines Register",
-          "when": "17 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMENaWjRKUnI4RmNZMGxOUXRXVXFTYWFSYzRKUjJJOGlqcXBabEx3OUtnc2dnQlhrN2x2aE5fZHZ0NVViZmdNVWNfZ2cxcERPdmxNUE4yVTdyTllreUlyRkFDMFp1WE92RW5YVS1tbk9LbEVCQ2tRdm0ySFNXb3JQZURRU3RhRDRUb0QzQ2R0Wk5ZRWxUWWNnMHoyNlpuUWhfemlDQkpZNU9jcDRBSjFId04ybXJoMGd6UVhtU2NiMVM0NHRPLTZacG5Md1pRTUhPZzdUTU1KbnlKaTFlZDRad0xNZk5uRkVI?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
-          "status": "YTD UPDATE — carried forward because no fresh update was verified"
+          "title": "Amazon opens door to AI shopping assistants despite ad revenue threat - Financial Times",
+          "summary": "Amazon opens door to AI shopping assistants despite ad revenue threat Financial Times. For ecommerce teams, this can affect discovery, product feeds, agentic shopping, conversion paths or advertising efficiency.",
+          "source": "Financial Times",
+          "when": "25 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY2V3dFVxalBoRlRNM3Faa1MtZ0NlRUNZMW1QaS10MGd2SDAxR3dHYTM5VGlPcFpyVEc0RkdVZFpGLVJ5dUN1dTR3MG9STkJmX25ndW56TkxYTDdzaWtFYUJILWRQcml2bDJKZldpaTh1T1dnQTB4VjNSM3RjWFc2enZ2MXc?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
         }
       ]
     }
@@ -234,52 +225,6 @@
             "when": "25 Dec 2026",
             "point": "About the AI campaign translation tool for Search campaigns (beta) Google Help",
             "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYTQ3MFp1WFBfWW85MGxQTVlkUlplUGtmQUI1dmtmcnZNX1lRUmd5Z1JDRmNMTE5xWFp3RFNIVHE4cUhROTd3ZTdLclBRYUI1ZXVCTEotLXBIb3hBMDFHX0k1ZlpQNTZqNy1vV3llZ0Y1NktzdG11S0lLRUtUR1NaZDZXN3RBUWZERzdPMW5B?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "AIM Media House",
-            "when": "24 Dec 2026",
-            "point": "Amazon Ended Its AI Agent Ban for Instinct, but Kept the Checkout and the Ads.",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdzd6ZXZFWHE0TWZQd1VfSFM5ZDlpMlRnN2ZiUXBfUjFVZVhNRERrc1NkcFMtQ1ZVT0JqVkpWZGZwajN6cFlWTHZfcmNkakhDdTRzaEc4Zm5EcDd6bHhNVmt2SHB4MWhsVktuT1NrRW9zRjlSSDRWN2pNeER3R2ZfNW1WVllrN3gzYk52SVNjMEpyb1R4R1hNdTJRMlYtcU85a3pzbkQ5Y3ZpREwwTXc?oc=5&hl=en-US&gl=US&ceid=US:en"
-          }
-        ],
-        "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
-      },
-      {
-        "topic": "Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats & Christmas Spirit Search Features - Search Engine Roundtable",
-        "status": "Cross-source coverage",
-        "common_context": "Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats & Christmas Spirit Search Features Search Engine Roundtable",
-        "unique_points": [
-          {
-            "source": "Search Engine Roundtable",
-            "when": "25 Dec 2026",
-            "point": "Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats & Christmas Spirit Search Features Search Engine Roundtable",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iRGFvUll0ZkwybFVTWmRBR2tCb3BoSzhHb0tsa0FVRl9tU0JoeEdjYjRacGNrZk55dFZvTGhLNGduQUoxNUI2aDBuOTdBMWhxbjRnWUM4cUZDNkJWNWF3MUxfQzZPaHc?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "Search Engine Roundtable",
-            "when": "24 Dec 2026",
-            "point": "Daily Search Forum Recap: December 24, 2026 Search Engine Roundtable",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QUnZGUmdxOGhIUFl0RlV3NWlwUGthbUk1NTN0dDNyTHhGbEEzejduN3NJSTE4TEJpMU5UNlZZQ3ktdzR6ZkFWMnB5VDJKLTRfcW9selM2WUdnbUJrbXhrRXdnczhqd2s?oc=5&hl=en-US&gl=US&ceid=US:en"
-          }
-        ],
-        "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
-      },
-      {
-        "topic": "Image class - Model Context Protocol",
-        "status": "Cross-source coverage",
-        "common_context": "",
-        "unique_points": [
-          {
-            "source": "Model Context Protocol",
-            "when": "25 Dec 2026",
-            "point": "Image class - Model Context Protocol",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdFZMbW9XZ3lIdUdyX0xiV0ZETVhGZGc0bkd0S1FFS1BSY1BvalM1c3RLNW51bkJDMGZEVFRPTU9xcEZFanQ0amx0NmoxQXp2RlA2WkFEVmNac29nMWFrYnNlcW16QzZON001bWE4S1FrTXR5U3JUMFJfVzIzZmNmQnNjejJid3E0bVpPc3hwOA?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "Model Context Protocol",
-            "when": "24 Dec 2026",
-            "point": "CreateMessageResultWithTools class Model Context Protocol",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUGFHT3FPQ1R4MEt3Q2U1TFhYaWdpeC16Q1dNQlk2Q0ZuOFFKcURTN2Z0akpScmNiWk1qVFZhY28zd3c5Y3ZJSW05U3F5aDdZMEQ1ZFROMXZKQ1I2V2tjMEFRTXRnbjQ0X2xMZ2hRbEhRRjh0ajVOV2pQeTBBSGVJR0E5V3E0N2swM3c?oc=5&hl=en-US&gl=US&ceid=US:en"
           }
         ],
         "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."

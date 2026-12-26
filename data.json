@@ -1,5 +1,5 @@
 {
-  "date": "26 December 2026",
+  "date": "27 December 2026",
   "lead": {
     "title": "Google’s AI-Agent Policy Is Not a Blanket Ban on Google Ads - WeRSM",
     "deck": "Google’s AI-Agent Policy Is Not a Blanket Ban on Google Ads WeRSM. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
@@ -14,7 +14,7 @@
     "TryCrush AI Review: The Best AI Media Buyer for Facebook Ads? - Buttondown",
     "About the AI campaign translation tool for Search campaigns (beta) - Google Help",
     "Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats & Christmas Spirit Search Features - Search Engine Roundtable",
-    "Google Ads Help - Google Help"
+    "Amazon Lets Instinct Recommend Products, but Keeps Checkout in Its Own App - WeRSM"
   ],
   "sections": [
     {
@@ -26,14 +26,6 @@
           "source": "Google Help",
           "when": "26 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUXZGajEzaWRRN2c5SHJJVjZPQTRtcXE5VG9TOUR3ekZDcVdjQ2pTRDVUd1BRVy1ackhQOGg1TmplcGhqUW9ZNGhUUG15SmlwaV9jZGQ1eUhpdmxzaHN4YldEUU4yTE5qV1dOTVI2MnFBNGI3eEEzSXJuWFZrOExKbG42cVVLZG9N?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
-        },
-        {
-          "title": "Google Ads Help - Google Help",
-          "summary": ". For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
-          "source": "Google Help",
-          "when": "26 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUktHSkhlYzhGOWQxMFNzZGhzUzdWR3dtdHdyMDJaYjBMU2ZTcE0yMTFqSzBUTkVZRG5rVV91UkgyZllwaTR5Yll0MXRtWVFRZmlyQVU5Zl9zV0R1R29ubFA3MGVqOW1ha29QZlo0TldFQzZhcHdSelJxTVQ0RDdqMzFHMkRtZ1laTE0tNGs4YnFMZldTbXFDZkx2RF9fM2U3Z1FLeGZNTzY0VEhNRk9BbTdEODNCenk5aHc?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -70,13 +62,12 @@
       "name": "Amazon Ads",
       "stories": [
         {
-          "title": "Amazon Ended Its AI Agent Ban for Instinct, but Kept the Checkout and the Ads. - AIM Media House",
-          "summary": "Amazon Ended Its AI Agent Ban for Instinct, but Kept the Checkout and the Ads. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
-          "source": "AIM Media House",
-          "when": "24 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdzd6ZXZFWHE0TWZQd1VfSFM5ZDlpMlRnN2ZiUXBfUjFVZVhNRERrc1NkcFMtQ1ZVT0JqVkpWZGZwajN6cFlWTHZfcmNkakhDdTRzaEc4Zm5EcDd6bHhNVmt2SHB4MWhsVktuT1NrRW9zRjlSSDRWN2pNeER3R2ZfNW1WVllrN3gzYk52SVNjMEpyb1R4R1hNdTJRMlYtcU85a3pzbkQ5Y3ZpREwwTXc?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
-          "status": "YTD UPDATE — carried forward because no fresh update was verified"
+          "title": "Amazon Lets Instinct Recommend Products, but Keeps Checkout in Its Own App - WeRSM",
+          "summary": "Amazon Lets Instinct Recommend Products, but Keeps Checkout in Its Own App WeRSM. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "source": "WeRSM",
+          "when": "26 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1HUVJISnJkOElOOGFtalhqUjdOQlFQS0RTQUtRVXBRWDk3dzJENzVSNlJrMVB0c213LUJ1R1NfSjFUeV9qcnVRZTk4SW94T0hUOG9YN19KU1NKTzdVNmh4UFZnUU92LXBJY2FYY2ZKbERFczZZanlRZldnZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
         }
       ]
     },
@@ -203,26 +194,6 @@
     "title": "Summary — What’s Actually New",
     "intro": "Repeated facts are compressed so the edition highlights what each source adds beyond the common story.",
     "topics": [
-      {
-        "topic": "Google Ads Help - Google Help",
-        "status": "Cross-source coverage",
-        "common_context": "",
-        "unique_points": [
-          {
-            "source": "Google Help",
-            "when": "26 Dec 2026",
-            "point": "Google Ads Help - Google Help",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUktHSkhlYzhGOWQxMFNzZGhzUzdWR3dtdHdyMDJaYjBMU2ZTcE0yMTFqSzBUTkVZRG5rVV91UkgyZllwaTR5Yll0MXRtWVFRZmlyQVU5Zl9zV0R1R29ubFA3MGVqOW1ha29QZlo0TldFQzZhcHdSelJxTVQ0RDdqMzFHMkRtZ1laTE0tNGs4YnFMZldTbXFDZkx2RF9fM2U3Z1FLeGZNTzY0VEhNRk9BbTdEODNCenk5aHc?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "WeRSM",
-            "when": "26 Dec 2026",
-            "point": "Google’s AI-Agent Policy Is Not a Blanket Ban on Google Ads WeRSM",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MSUQwZl9fbnpWMTVXX3lONHYtZ1IxSzVGMUpUZEp0RU1WSEVqblRtLTFsNnhUTElNYlRHOTlGQVFITG51Nkt1NVJhWXZnQlNpc1R3Vl9nb2w0UXNYQ0RLLThRQmRScXl2bVJJeTBIR0kwd1hyeEtr?oc=5&hl=en-US&gl=US&ceid=US:en"
-          }
-        ],
-        "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
-      },
       {
         "topic": "About the AI campaign translation tool for Search campaigns (beta) - Google Help",
         "status": "Cross-source coverage",

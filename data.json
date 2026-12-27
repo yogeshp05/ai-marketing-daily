@@ -11,9 +11,8 @@
   "note": "Rolling news edition refreshed frequently. Official-source searches run first, followed by broader discovery. Search indexing and source availability can delay or omit very recent announcements; this is not a guarantee of instant or exhaustive coverage.",
   "ticker": [
     "Google’s AI-Agent Policy Is Not a Blanket Ban on Google Ads - WeRSM",
-    "TryCrush AI Review: The Best AI Media Buyer for Facebook Ads? - Buttondown",
     "About the AI campaign translation tool for Search campaigns (beta) - Google Help",
-    "AI agents set to rewrite rules of digital commerce - The Financial Express",
+    "TryCrush AI Review: The Best AI Media Buyer for Facebook Ads? - Buttondown",
     "Amazon Lets Instinct Recommend Products, but Keeps Checkout in Its Own App - WeRSM"
   ],
   "sections": [
@@ -25,7 +24,7 @@
           "summary": "About the AI campaign translation tool for Search campaigns (beta) Google Help. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
           "source": "Google Help",
           "when": "26 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUXZGajEzaWRRN2c5SHJJVjZPQTRtcXE5VG9TOUR3ekZDcVdjQ2pTRDVUd1BRVy1ackhQOGg1TmplcGhqUW9ZNGhUUG15SmlwaV9jZGQ1eUhpdmxzaHN4YldEUU4yTE5qV1dOTVI2MnFBNGI3eEEzSXJuWFZrOExKbG42cVVLZG9N?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vbDM5U1VqbUk3QW9DZ1RjNHg5ZXdaYjMyU3VzQXllWkVFbi1PUTVsWFZKQXVndzA5Z1hmOFZldUdRNHQtOHFWT3pSVXJnczR2VTFnRnlkZVVzMk9CN0QtMjYzSmstWFdXSTJUTnBqdEo?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -185,7 +184,8 @@
           "source": "The Financial Express",
           "when": "25 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQnJjdGExR2c0V2lLblRtQS13NHkxZmdjWHFYSTZBX3UtOERpRFFObVU5U05PR1BnLXVwWTRTeW9yN1h0SmZ5Nk5DUWFqazUzYlQwT21fRU5QbXdIX3ZrWnpBRXo1U3Q1Qmp0cThsUlY3aDU2dGVtN09hYXFiSFcxMXN2eXBFalY1QlVlLUhEVFE3Vm1jU2xmeFpsWkU4X1ZCQVNTZUVYWjNpQdIBsAFBVV95cUxPWlpldzhBekk3YnVVd0VrSW11cmgwUHhlNW9DVEFHZjRhY29aWnBreTBNVWJLVG5KRnRmMmhYY0lDX19wOFNGc29lR0hYY19ERHluNXhrZlRlb3pZOVJ2Tjd4N0Jkb1B1a0xKcDh5S210Y2RXRjJvamlObDZ2VjVRR0NublhqeXplMmllaUltQllMY21TTTNfTVAyWm56eGlDUVdJdWVIUGJFVTJBV0F3VA?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         }
       ]
     }

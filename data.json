@@ -13,7 +13,7 @@
     "Google’s AI-Agent Policy Is Not a Blanket Ban on Google Ads - WeRSM",
     "TryCrush AI Review: The Best AI Media Buyer for Facebook Ads? - Buttondown",
     "About the AI campaign translation tool for Search campaigns (beta) - Google Help",
-    "Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats & Christmas Spirit Search Features - Search Engine Roundtable",
+    "AI agents set to rewrite rules of digital commerce - The Financial Express",
     "Amazon Lets Instinct Recommend Products, but Keeps Checkout in Its Own App - WeRSM"
   ],
   "sections": [
@@ -108,7 +108,8 @@
           "source": "Search Engine Roundtable",
           "when": "25 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iRGFvUll0ZkwybFVTWmRBR2tCb3BoSzhHb0tsa0FVRl9tU0JoeEdjYjRacGNrZk55dFZvTGhLNGduQUoxNUI2aDBuOTdBMWhxbjRnWUM4cUZDNkJWNWF3MUxfQzZPaHc?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         }
       ]
     },
@@ -179,13 +180,12 @@
       "name": "Ecommerce",
       "stories": [
         {
-          "title": "Amazon opens door to AI shopping assistants despite ad revenue threat - Financial Times",
-          "summary": "Amazon opens door to AI shopping assistants despite ad revenue threat Financial Times. For ecommerce teams, this can affect discovery, product feeds, agentic shopping, conversion paths or advertising efficiency.",
-          "source": "Financial Times",
+          "title": "AI agents set to rewrite rules of digital commerce - The Financial Express",
+          "summary": "AI agents set to rewrite rules of digital commerce The Financial Express. For ecommerce teams, this can affect discovery, product feeds, agentic shopping, conversion paths or advertising efficiency.",
+          "source": "The Financial Express",
           "when": "25 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY2V3dFVxalBoRlRNM3Faa1MtZ0NlRUNZMW1QaS10MGd2SDAxR3dHYTM5VGlPcFpyVEc0RkdVZFpGLVJ5dUN1dTR3MG9STkJmX25ndW56TkxYTDdzaWtFYUJILWRQcml2bDJKZldpaTh1T1dnQTB4VjNSM3RjWFc2enZ2MXc?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
-          "status": "YTD UPDATE — carried forward because no fresh update was verified"
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQnJjdGExR2c0V2lLblRtQS13NHkxZmdjWHFYSTZBX3UtOERpRFFObVU5U05PR1BnLXVwWTRTeW9yN1h0SmZ5Nk5DUWFqazUzYlQwT21fRU5QbXdIX3ZrWnpBRXo1U3Q1Qmp0cThsUlY3aDU2dGVtN09hYXFiSFcxMXN2eXBFalY1QlVlLUhEVFE3Vm1jU2xmeFpsWkU4X1ZCQVNTZUVYWjNpQdIBsAFBVV95cUxPWlpldzhBekk3YnVVd0VrSW11cmgwUHhlNW9DVEFHZjRhY29aWnBreTBNVWJLVG5KRnRmMmhYY0lDX19wOFNGc29lR0hYY19ERHluNXhrZlRlb3pZOVJ2Tjd4N0Jkb1B1a0xKcDh5S210Y2RXRjJvamlObDZ2VjVRR0NublhqeXplMmllaUltQllMY21TTTNfTVAyWm56eGlDUVdJdWVIUGJFVTJBV0F3VA?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
         }
       ]
     }
@@ -193,28 +193,7 @@
   "summary": {
     "title": "Summary — What’s Actually New",
     "intro": "Repeated facts are compressed so the edition highlights what each source adds beyond the common story.",
-    "topics": [
-      {
-        "topic": "About the AI campaign translation tool for Search campaigns (beta) - Google Help",
-        "status": "Cross-source coverage",
-        "common_context": "About the AI campaign translation tool for Search campaigns (beta) Google Help",
-        "unique_points": [
-          {
-            "source": "Google Help",
-            "when": "26 Dec 2026",
-            "point": "About the AI campaign translation tool for Search campaigns (beta) Google Help",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUXZGajEzaWRRN2c5SHJJVjZPQTRtcXE5VG9TOUR3ekZDcVdjQ2pTRDVUd1BRVy1ackhQOGg1TmplcGhqUW9ZNGhUUG15SmlwaV9jZGQ1eUhpdmxzaHN4YldEUU4yTE5qV1dOTVI2MnFBNGI3eEEzSXJuWFZrOExKbG42cVVLZG9N?oc=5&hl=en-US&gl=US&ceid=US:en"
-          },
-          {
-            "source": "Search Engine Roundtable",
-            "when": "25 Dec 2026",
-            "point": "Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats & Christmas Spirit Search Features Search Engine Roundtable",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iRGFvUll0ZkwybFVTWmRBR2tCb3BoSzhHb0tsa0FVRl9tU0JoeEdjYjRacGNrZk55dFZvTGhLNGduQUoxNUI2aDBuOTdBMWhxbjRnWUM4cUZDNkJWNWF3MUxfQzZPaHc?oc=5&hl=en-US&gl=US&ceid=US:en"
-          }
-        ],
-        "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."
-      }
-    ]
+    "topics": []
   },
   "engine": {
     "model": "none",

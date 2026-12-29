@@ -136,9 +136,7 @@ ARCHIVE_QUERIES = {
 # Only add feeds that the publisher's robots.txt allows automated readers to fetch.
 PUBLISHER_FEEDS = {
     "PPC Land": "https://ppc.land/rss/",
-    "Search Engine Land": "https://searchengineland.com/feed",
     "Search Engine Journal": "https://www.searchenginejournal.com/feed/",
-    "Search Engine Roundtable": "https://feeds.seroundtable.com/SearchEngineRoundtable1",
     "Social Media Today": "https://www.socialmediatoday.com/feeds/news/",
     "MarTech": "https://martech.org/feed/",
     "Digiday": "https://digiday.com/feed/",
@@ -245,7 +243,7 @@ def fetch_publisher_items(feed):
         return []
     items = []
     for node in root.findall(".//item"):
-        title = plain_text(node.findtext("title"))
+        title = without_byline(plain_text(node.findtext("title")))
         url = without_tracking(node.findtext("link"))
         published = parse_date(node.findtext("pubDate") or "")
         if not title or not url or not published or published < ARCHIVE_WINDOW:
@@ -335,6 +333,10 @@ def is_official(platform, source):
     extra = {"Google Ads": r"|the keyword", "Meta Ads": r"|about\.fb\.com"}.get(platform, "")
     return bool(re.search(PLATFORM_TERMS[platform] + extra, publisher))
 
+def without_byline(title):
+    """Search Engine Journal's feed ends its headlines with "via @sejournal, @author"."""
+    return re.sub(r"\s+via @sejournal\b.*$", "", title)
+
 def archive_key(title):
     return re.sub(r"\W+", " ", title.lower()).strip()
 
@@ -389,7 +391,10 @@ def update_archive(candidates, publisher_items=()):
     candidates are (category, raw item) pairs from the searches; publisher_items come from PUBLISHER_FEEDS.
     """
     cutoff = ARCHIVE_WINDOW.astimezone(IST).strftime("%Y-%m-%d")
-    merged = {archive_key(item["title"]): item for item in load_archive()}
+    merged = {}
+    for item in load_archive():
+        item["title"] = without_byline(item["title"])
+        merged.setdefault(archive_key(item["title"]), item)
     for category, raw in candidates:
         item = archive_item(category, raw)
         if item:
@@ -452,7 +457,7 @@ INVESTOR_PRESS = {"tradingview", "24/7 wall st.", "the motley fool", "seeking al
                   "investing.com", "stocktwits", "benzinga", "barron's", "barchart.com", "marketbeat", "tipranks"}
 NOT_NEWS = (r"^(how|why|what|when|where|which|who|is|are|can|should|do|does)\b|\?$|\breviews?\b(?!.*insight)|\bvs\.?\b|\btips?\b|\bguide\b"
             r"|\bbest\b|\bcagr\b|\bmarket to reach\b|\btop \d+|\bexplained\b|\bideas\b|\bstrategist|\bhighlights\b|\brecap\b|\byear in review\b|\bappoints\b|\bbrings on\b"
-            r"|^(about|use|request|set up|manage|create)\b|\bstocks?\b|\bshares\b|\bweek in\b|\bpast week\b|\bnews and views\b")
+            r"|^\d+ (ways|tips|ideas|signals|reasons|steps|things)\b|\bpredictions?\b|\bresolutions\b|^(about|use|request|set up|manage|create)\b|\bstocks?\b|\bshares\b|\bweek in\b|\bpast week\b|\bnews and views\b")
 
 def has_term(pattern, text):
     return bool(re.search(r"\b(?:" + pattern + r")(?!\w)", text, re.I))

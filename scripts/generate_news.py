@@ -4,7 +4,6 @@ import html
 import ssl
 from urllib.parse import urljoin, quote_plus
 from urllib.request import Request, urlopen
-from urllib.parse import urlparse
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -133,67 +132,11 @@ ARCHIVE_QUERIES = {
     "LinkedIn Ads": '"LinkedIn ads" when:30d',
 }
 
-TRUSTED_DOMAINS = (
-    "blog.google", "support.google.com", "developers.google.com",
-    "about.ads.microsoft.com", "learn.microsoft.com", "business.linkedin.com", "linkedin.com",
-    "about.fb.com", "facebook.com", "developers.facebook.com", "ads.tiktok.com", "advertising.amazon.com",
-    "ads-developers.googleblog.com", "blog.google", "developers.google.com", "support.google.com",
-    "hubspot.com", "salesforce.com", "shopify.com", "shopify.dev", "modelcontextprotocol.io", "github.blog",
-    "openai.com", "anthropic.com", "perplexity.ai",
-    "reuters.com", "techcrunch.com", "axios.com", "wsj.com",
-    "searchengineland.com", "searchenginejournal.com", "martech.org",
-)
-
 def clean_url(value):
     value = html.unescape((value or "").strip())
     if not re.match(r"^https?://", value):
         return ""
     return value
-
-def source_name(url, fallback="News"):
-    host = urlparse(url).netloc.lower().replace("www.", "")
-    mapping = {
-        "blog.google": "Google",
-        "support.google.com": "Google",
-        "developers.google.com": "Google",
-        "about.ads.microsoft.com": "Microsoft Advertising",
-        "learn.microsoft.com": "Microsoft / Platform Documentation",
-        "business.linkedin.com": "LinkedIn Marketing Solutions",
-        "linkedin.com": "LinkedIn",
-        "ads-developers.googleblog.com": "Google Ads Developer Blog",
-        "facebook.com": "Meta for Business",
-        "developers.facebook.com": "Meta for Developers",
-        "hubspot.com": "HubSpot",
-        "salesforce.com": "Salesforce",
-        "shopify.com": "Shopify",
-        "shopify.dev": "Shopify Developers",
-        "modelcontextprotocol.io": "Model Context Protocol",
-        "github.blog": "GitHub",
-        "about.fb.com": "Meta",
-        "ads.tiktok.com": "TikTok",
-        "advertising.amazon.com": "Amazon Ads",
-        "openai.com": "OpenAI",
-        "anthropic.com": "Anthropic",
-        "reuters.com": "Reuters",
-        "techcrunch.com": "TechCrunch",
-        "axios.com": "Axios",
-        "wsj.com": "The Wall Street Journal",
-        "searchengineland.com": "Search Engine Land",
-        "searchenginejournal.com": "Search Engine Journal",
-        "martech.org": "MarTech",
-    }
-    return mapping.get(host, host.split(".")[0].title() if host else fallback)
-
-def resolve_url(url):
-    url = clean_url(url)
-    if not url:
-        return ""
-    try:
-        request = Request(url, headers={"User-Agent": "Mozilla/5.0 (AI-Marketing-Daily/1.0)"})
-        with urlopen(request, timeout=12, context=ssl.create_default_context()) as response:
-            return response.geturl()
-    except Exception:
-        return url
 
 def parse_date(value):
     if not value:
@@ -214,44 +157,27 @@ def google_news_feed(query):
         return response.read()
 
 def fetch_feed_items(query):
-    """Return (fresh, month): stories for today's edition and for the 30-day archive."""
+    """Return raw stories from the archive window. Fresh ones are kept even past the per-query limit."""
     try:
         root = ET.fromstring(google_news_feed(query))
     except Exception:
-        return [], []
+        return []
     items = []
-    month = []
     for node in root.findall(".//item"):
         title = html.unescape((node.findtext("title") or "").strip())
-        raw_link = (node.findtext("link") or "").strip()
-        description = html.unescape(re.sub(r"<[^>]+>", " ", node.findtext("description") or "")).strip()
+        url = clean_url(node.findtext("link"))
         published = parse_date(node.findtext("pubDate") or "")
-        if not title or not raw_link or not published or published < ARCHIVE_WINDOW:
+        if not title or not url or not published or published < ARCHIVE_WINDOW:
             continue
-        if len(month) < ARCHIVE_PER_QUERY and clean_url(raw_link):
-            month.append({
-                "title": title,
-                "url": clean_url(raw_link),
-                "source": (node.findtext("source") or "News").strip(),
-                "date": published.astimezone(IST).strftime("%Y-%m-%d"),
-            })
-        if published < WINDOW or len(items) >= 5:
+        if len(items) >= ARCHIVE_PER_QUERY and published < WINDOW:
             continue
-        link = resolve_url(raw_link)
-        if not link:
-            continue
-        source = source_name(link)
-        if source == "News":
-            source_node = node.find("source")
-            source = (source_node.text or "News").strip() if source_node is not None else "News"
         items.append({
-            "title": re.sub(r"\s+", " ", title),
-            "description": re.sub(r"\s+", " ", description),
-            "url": link,
-            "source": source,
-            "published": published,
+            "title": title,
+            "url": url,
+            "source": (node.findtext("source") or "News").strip(),
+            "date": published.astimezone(IST).strftime("%Y-%m-%d"),
         })
-    return items, month
+    return items
 
 # Publisher names, as Google News reports them, that belong to the platforms themselves.
 OFFICIAL_PUBLISHERS = {
@@ -273,7 +199,7 @@ PLATFORM_TERMS = {
 # Reference pages, forum threads and listicles that are indexed as news but are not updates.
 ARCHIVE_NOISE = re.compile(
     r"\b(class|interface|enum)$|: page \d+$|google ads community|\bblog$|^google ads help$|^who's suing ai|^(the )?(top )?\d+ best\b|\balternatives\b"
-    r"|\(20\d\d\)$|- google ads us$|^how much do\b",
+    r"|marketing api v(\d|1\d|2[0-3])\b|\(20\d\d\)$|- google ads us$|^how much do\b",
     re.I,
 )
 
@@ -378,41 +304,99 @@ def update_archive(candidates):
         encoding="utf-8",
     )
     print(f"30-day archive: {len(items)} updates")
+    return items
 
 def tokens(text):
     words = re.findall(r"[a-z0-9]{3,}", text.lower())
     stop = {"the","and","for","with","from","that","this","into","will","about","after","over","says","said","new","more","than","its","are","has","have","how","what","why","you","their","they","can"}
     return {w for w in words if w not in stop}
 
-def relevance(item):
-    text = (item["title"] + " " + item["description"]).lower()
-    score = 0
-    for term in ["launch","announc","update","rollout","available","introduc","api","agent","ai","ads","advertis","search","marketing","automation","mcp"]:
-        if term in text:
-            score += 2
-    if any(domain in item["url"] for domain in TRUSTED_DOMAINS):
-        score += 5
-    return score
+# --- Choosing stories for the Today page -------------------------------------------------
+STORIES_PER_SECTION = 3
+STORIES_PER_SOURCE = 2
+RECENT_DAYS = 14
+MIN_QUALITY = 3
+CROSS_SOURCE_DAYS = 7
 
-def dedupe(items):
-    chosen = {}
-    for item in sorted(items, key=lambda x: (relevance(x), x["published"]), reverse=True):
-        key = re.sub(r"[^a-z0-9]+", " ", item["title"].lower()).strip()
-        key = " ".join(key.split()[:14])
-        if key not in chosen:
-            chosen[key] = item
-    return list(chosen.values())
+# A headline must match its section's topic to appear there.
+AD_TOPIC = (r"ads?|advertis\w*|campaigns?|marketing|marketers?|brands?|conversions?|bidding|budgets?|targeting|sponsored"
+            r"|demand gen|performance max|ai max|dv360|measurement|merchants?|retail media|commerce media|lead gen\w*|creators?")
+SECTION_TOPICS = {
+    "Search & SEO": r"search|seo|geo|aeo|bing|rankings?|crawl\w*|index\w*|ai overviews?|ai mode|ai visibility|citations?|serps?",
+    "Analytics": r"analytics|attribution|measure\w*|ga4|conversions?|tag manager|incrementality|marketing mix|mmm|tracking",
+    "AI & Agents": r"agents?|agentic|mcp|claude|chatgpt|gemini|copilot|muse|codex|gpt\S*|llms?|ai models?|assistants?",
+    "Creative AI & Design": r"creatives?|images?|videos?|design\w*|visuals?|avatars?",
+    "MarTech & Automation": r"martech|marketing|marketers?|crm|salesforce|hubspot|whatsapp|advertis\w*|dv360|newsletters?|emails?",
+    "Ecommerce": r"e-?commerce|commerce|shopping|shoppers?|retail\w*|shopify|merchants?|checkout|sellers?",
+}
+UPDATE_TERMS = (r"launch\w*|announc\w*|introduc\w*|updat\w*|roll(?:s|ed|ing)? ?out|rollout|adds?|adding|expands?|releas\w*|available|beta"
+                r"|tests?|testing|brings?|clarifies|pauses?|will bar|opens?|lets|unveils?|debuts?|now|new|gets?|hands|puts|connects?|ends?|requires?")
+TRADE_PRESS = {
+    "search engine land", "search engine journal", "search engine roundtable", "ppc land", "martech", "social media today",
+    "digiday", "adweek", "ad age", "adexchanger", "marketing brew", "marketing dive", "retail dive", "modern retail",
+    "practical ecommerce", "emarketer", "reuters", "techcrunch", "axios", "cnbc", "the verge", "the wall street journal", "wsj",
+    "bloomberg", "wersm", "thekeyword.co", "about amazon", "storyboard18",
+}
+# Share-price commentary is about investors, not marketers.
+INVESTOR_PRESS = {"tradingview", "24/7 wall st.", "the motley fool", "seeking alpha", "simply wall st", "zacks", "yahoo finance",
+                  "investing.com", "stocktwits", "benzinga", "barron's", "barchart.com", "marketbeat", "tipranks"}
+NOT_NEWS = (r"^(how|why|what|when|where|which|who|is|are|can|should|do|does)\b|\?$|\breviews?\b(?!.*insight)|\bvs\.?\b|\btips?\b|\bguide\b"
+            r"|\bbest\b|\bcagr\b|\bmarket to reach\b|\btop \d+|\bexplained\b|\bideas\b|\bstrategist|\bhighlights\b|\brecap\b|\byear in review\b|\bappoints\b|\bbrings on\b"
+            r"|^(about|use|request|set up|manage|create)\b|\bstocks?\b|\bshares\b|\bweek in\b|\bpast week\b|\bnews and views\b")
 
-def compact_description(text):
-    text = re.sub(r"\s+", " ", text).strip()
-    if not text:
-        return "A recent development relevant to digital and performance marketing."
-    parts = re.split(r"(?<=[.!?])\s+", text)
-    useful = [p.strip() for p in parts if len(p.strip()) > 35]
-    return " ".join(useful[:2])[:420]
+def has_term(pattern, text):
+    return bool(re.search(r"\b(?:" + pattern + r")(?!\w)", text, re.I))
 
-def marketing_impact(category, title, description):
-    text = (title + " " + description).lower()
+def fits_section(item):
+    title = item["title"]
+    if item["source"].lower() in INVESTOR_PRESS or is_archive_noise(item["platform"], title, item["source"]):
+        return False
+    if item["platform"] in PLATFORM_TERMS:
+        return has_term(PLATFORM_TERMS[item["platform"]], title + " " + item["source"]) and has_term(AD_TOPIC, title)
+    if item["platform"] == "Creative AI & Design" and not has_term(r"ai|generative|muse|sora|veo|firefly|gemini|gpt\S*", title):
+        return False
+    return has_term(SECTION_TOPICS[item["platform"]], title)
+
+def age_days(item):
+    return max(0, (NOW_IST.date() - datetime.strptime(item["date"], "%Y-%m-%d").date()).days)
+
+def story_score(item, daily_decay=0.3):
+    """Favour recent product updates from the platforms and the trade press over evergreen and opinion pieces."""
+    title = item["title"]
+    score = 3 if item["official"] or item["source"].lower() in TRADE_PRESS else 0
+    score += 3 if has_term(UPDATE_TERMS, title) else 0
+    score += 2 if has_term(AD_TOPIC, title) else 0
+    score -= 5 if re.search(NOT_NEWS, title, re.I) else 0
+    return score - daily_decay * age_days(item)
+
+def is_same_story(a, b):
+    first, second = tokens(a["title"]), tokens(b["title"])
+    return len(first & second) >= 0.5 * max(1, min(len(first), len(second)))
+
+def select_stories(archive):
+    """Pick each section's stories: the best of the past two weeks, or the single best of the past month."""
+    chosen = {category: [] for category in CATEGORIES}
+    used = []
+    for category in CATEGORIES:
+        pool = [i for i in archive if i["platform"] == category and fits_section(i)]
+        pool.sort(key=lambda i: (story_score(i), i["date"], i["title"]), reverse=True)
+        # Evergreen or opinion pieces only appear when a section has nothing better.
+        recent = [i for i in pool if age_days(i) <= RECENT_DAYS and story_score(i, 0) >= MIN_QUALITY]
+        # When news is quiet, quality matters more than a few days' difference in age.
+        fallback = sorted(pool, key=lambda i: story_score(i, 0.1), reverse=True)
+        for item in recent or fallback:
+            section = chosen[category]
+            if any(is_same_story(item, other) for other in used):
+                continue
+            if sum(other["source"] == item["source"] for other in section) >= STORIES_PER_SOURCE:
+                continue
+            section.append(item)
+            used.append(item)
+            if len(section) >= (STORIES_PER_SECTION if recent else 1):
+                break
+    return chosen
+
+def marketing_impact(category):
     if category in ("Google Ads", "Microsoft Ads", "Meta Ads", "TikTok Ads"):
         return "For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows."
     if category == "Search & SEO":
@@ -423,78 +407,52 @@ def marketing_impact(category, title, description):
         return "For ecommerce teams, this can affect discovery, product feeds, agentic shopping, conversion paths or advertising efficiency."
     return "For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity."
 
+def display_date(item):
+    return datetime.strptime(item["date"], "%Y-%m-%d").strftime("%-d %b %Y")
+
 def make_story(item, category):
-    desc = compact_description(item["description"])
-    summary = desc
-    impact = marketing_impact(category, item["title"], desc)
+    summary = item["title"]
     if not summary.endswith((".", "!", "?")):
         summary += "."
-    summary += " " + impact
-    return {
+    story = {
         "title": item["title"],
-        "summary": summary[:900],
+        "summary": (summary + " " + marketing_impact(category))[:900],
         "source": item["source"],
-        "when": item["published"].astimezone(IST).strftime("%-d %b %Y"),
+        "when": display_date(item),
         "url": item["url"],
-        "published_dt": item["published"],
     }
+    if age_days(item) > 1:
+        story["status"] = "Earlier update"
+    return story
 
-def split_sentences(text):
-    return [s.strip() for s in re.split(r"(?<=[.!?])\s+", text) if len(s.strip()) > 35]
-
-def build_cross_source_summary(all_items):
+def build_cross_source_summary(items):
+    """Group recent stories that different publishers ran about the same development."""
+    recent = [i for i in items if age_days(i) <= CROSS_SOURCE_DAYS and fits_section(i)]
     clusters = []
-    for item in all_items:
-        title_tokens = tokens(item["title"])
-        best = None
-        best_score = 0
+    for item in recent:
+        words = tokens(item["title"])
         for cluster in clusters:
-            score = len(title_tokens & cluster["tokens"])
-            if score >= 2 and score > best_score:
-                best = cluster
-                best_score = score
-        if best:
-            best["items"].append(item)
-            best["tokens"] |= title_tokens
+            # Compared with the first story only, so that a cluster cannot drift between topics.
+            shared = words & cluster["words"]
+            if len(shared) >= 4 and len(shared) >= 0.5 * min(len(words), len(cluster["words"])):
+                if item["source"] not in {other["source"] for other in cluster["items"]}:
+                    cluster["items"].append(item)
+                break
         else:
-            clusters.append({"tokens": set(title_tokens), "items": [item]})
-
-    topics = []
-    for cluster in clusters:
-        if len(cluster["items"]) < 2:
-            continue
-        cluster_items = sorted(cluster["items"], key=lambda x: x["published"], reverse=True)
-        topic = cluster_items[0]["title"]
-        common = cluster_items[0]["description"] or cluster_items[0]["title"]
-        unique_points = []
-        corpus = [tokens(x["title"] + " " + x["description"]) for x in cluster_items]
-        for idx, item in enumerate(cluster_items[:4]):
-            sentences = split_sentences(item["description"]) or [item["title"]]
-            best_sentence = sentences[0]
-            best_unique = -1
-            for sentence in sentences:
-                st = tokens(sentence)
-                overlap = max([len(st & other) for j, other in enumerate(corpus) if j != idx] or [0])
-                score = len(st) - overlap
-                if score > best_unique:
-                    best_unique = score
-                    best_sentence = sentence
-            unique_points.append({
-                "source": item["source"],
-                "when": item["published"].astimezone(IST).strftime("%-d %b %Y"),
-                "point": best_sentence[:500],
-                "url": item["url"],
-            })
-        topics.append({
-            "topic": topic,
-            "status": "Cross-source coverage",
-            "common_context": compact_description(common),
-            "unique_points": unique_points,
-            "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting.",
-        })
+            clusters.append({"words": words, "items": [item]})
+    topics = [{
+        "topic": cluster["items"][0]["title"],
+        "status": "Cross-source coverage",
+        "common_context": f"{len(cluster['items'])} publishers covered this development.",
+        "unique_points": [
+            {"source": i["source"], "when": display_date(i), "point": i["title"], "url": i["url"]}
+            for i in cluster["items"][:4]
+        ],
+        "bottom_line": "Compare the sources before acting, because each may report different details.",
+    } for cluster in clusters if len(cluster["items"]) > 1]
     return {
         "title": "Summary — What’s Actually New",
-        "intro": "Repeated facts are compressed so the edition highlights what each source adds beyond the common story.",
+        "intro": "Developments from the past week that more than one publisher covered.",
         "topics": topics[:6],
     }
 
@@ -577,28 +535,10 @@ def validate(payload):
 
 def run_research_query(task):
     category, query, method = task
-    try:
-        items, month = fetch_feed_items(query)
-    except Exception:
-        items, month = [], []
-    return category, query, method, items, month
+    return category, query, method, fetch_feed_items(query)
 
 def main():
-    # Preserve the latest useful YTD coverage when rolling 36-hour discovery has no story
-    # for a platform. Without this fallback, sparse RSS results create blank sections.
-    previous_payload = {}
-    try:
-        previous_payload = json.loads(DATA_PATH.read_text(encoding="utf-8"))
-    except Exception:
-        previous_payload = {}
-    previous_by_category = {
-        section.get("name"): section.get("stories", [])
-        for section in previous_payload.get("sections", [])
-        if isinstance(section, dict)
-    }
-
-    collected = {category: [] for category in CATEGORIES}
-    archive_candidates = []
+    candidates = []
     audit = []
     tasks = []
     for category, queries in OFFICIAL_SOURCE_QUERIES.items():
@@ -609,97 +549,56 @@ def main():
 
     # Run bounded parallel searches so the frequent refresh schedule is practical.
     with ThreadPoolExecutor(max_workers=8) as pool:
-        for category, query, method, items, month in pool.map(run_research_query, tasks):
-            archive_candidates.extend((category, raw) for raw in month)
-            if method == "30-day archive":
-                continue
-            collected[category].extend(items)
-            audit.append({
-                "category": category, "query": query, "method": method,
-                "candidate_count": len(items),
-                "status": "results_found" if items else "zero_results_or_search_failure",
-            })
-    # Runs before the early return below so the archive stays current on quiet days too.
-    update_archive(archive_candidates)
+        for category, query, method, items in pool.map(run_research_query, tasks):
+            candidates.extend((category, raw) for raw in items)
+            audit.append((category, query, method, len(items)))
 
-    for category in CATEGORIES:
-        collected[category] = dedupe(collected[category])[:6]
+    # The archive survives failed searches, so the edition can always be rebuilt from it.
+    archive = update_archive(candidates)
+    selected = select_stories(archive)
+    ranked = sorted(
+        (item for items in selected.values() for item in items),
+        key=lambda i: (story_score(i), i["date"], i["title"]), reverse=True,
+    )
+    if not ranked:
+        print("No suitable stories found. Preserving the existing edition.")
+        return
 
-    stories_by_category = {}
-    all_items = []
-    for category in CATEGORIES:
-        stories = [make_story(item, category) for item in collected[category]]
-        # Only use dated fallback stories when no verified fresh story was found for
-        # this category. Keep the source/date and explicitly label it as YTD coverage.
-        if not stories:
-            stories = []
-            for prior in previous_by_category.get(category, []):
-                if not isinstance(prior, dict) or not prior.get("url") or not prior.get("title"):
-                    continue
-                carried = dict(prior)
-                carried["status"] = carried.get("status") or "YTD UPDATE — carried forward because no fresh update was verified"
-                carried["when"] = carried.get("when") or "2026 YTD"
-                carried["summary"] = (carried.get("summary") or "").strip()
-                stories.append(carried)
-            stories = stories[:4]
-        stories_by_category[category] = stories
-        all_items.extend(collected[category])
-
-    all_items = dedupe(all_items)
-    all_story_items = [make_story(item, next((c for c in CATEGORIES if item in collected[c]), "AI & Agents")) for item in all_items]
-
-    if not all_story_items:
-        # All current feeds can fail temporarily; keep the existing edition rather than
-        # publishing a blank or fabricated front page.
-        if previous_payload and previous_payload.get("sections"):
-            print("No fresh RSS stories found. Preserving the existing edition and its YTD coverage.")
-            return
-        raise RuntimeError("No recent stories could be retrieved and no previous edition is available")
-
-    lead_story = max(all_story_items, key=lambda x: relevance({
-        "title": x["title"], "description": x["summary"], "url": x["url"]
-    }))
-
+    lead_item = ranked[0]
+    lead = make_story(lead_item, lead_item["platform"])
     payload = {
         "date": NOW_IST.strftime("%-d %B %Y"),
         "lead": {
-            "title": lead_story["title"],
-            "deck": lead_story["summary"],
-            "url": lead_story["url"],
-            "source": lead_story["source"],
-            "when": lead_story["when"],
+            "title": lead["title"],
+            "deck": lead["summary"],
+            "url": lead["url"],
+            "source": lead["source"],
+            "when": lead["when"],
         },
-        "note": "Rolling news edition refreshed frequently. Official-source searches run first, followed by broader discovery. Search indexing and source availability can delay or omit very recent announcements; this is not a guarantee of instant or exhaustive coverage.",
-        "ticker": [x["title"] for x in all_story_items[:8]],
+        "note": "Each section shows the strongest updates from the past two weeks, or the best one from the past month when news was quiet. Search indexing can delay or miss very recent announcements, so coverage is not exhaustive.",
+        "ticker": [item["title"] for item in ranked[:8]],
         "sections": [
-            {"name": category, "stories": stories_by_category[category][:4]}
+            {"name": category, "stories": [make_story(item, category) for item in selected[category]]}
             for category in CATEGORIES
         ],
-        "summary": build_cross_source_summary(all_items),
+        "summary": build_cross_source_summary(archive),
         "engine": {
             "model": "none",
             "research": "official-domain Google News RSS searches first, then broader news discovery and source-page metadata",
-            "window": "rolling 36 hours; no minimum story age",
+            "window": f"best of the past {RECENT_DAYS} days per section, falling back to {ARCHIVE_DAYS} days",
             "refresh_target": "every 5 minutes; scheduled runs and search indexing may be delayed",
             "api_credits_required": False,
         },
     }
 
-    # Remove internal datetime objects before serialization.
-    for section in payload["sections"]:
-        for story in section["stories"]:
-            story.pop("published_dt", None)
-
     payload = validate(payload)
     payload = add_images(payload)
     DATA_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    count = len([x for s in payload["sections"] for x in s["stories"]])
-    print(f"Published {count} stories for {payload['date']} without an AI API dependency")
-    official_count = sum(1 for x in audit if x["method"] == "official-domain Google News RSS discovery")
-    found_count = sum(1 for x in audit if x["candidate_count"] > 0)
-    print(f"Coverage audit: {official_count} official-source queries and {len(audit)-official_count} discovery queries; {found_count}/{len(audit)} returned candidates.")
-    for item in audit:
-        print(f"[{item['status']}] {item['category']}: {item['query']} (candidates={item['candidate_count']})")
+    print(f"Published {len(ranked)} stories for {payload['date']} without an AI API dependency")
+    found = sum(1 for entry in audit if entry[3])
+    print(f"Coverage audit: {found}/{len(audit)} queries returned candidates.")
+    for category, query, method, count in audit:
+        print(f"[{method}] {category}: {query} (candidates={count})")
     print("Audit caveat: zero results can mean no indexed story or a search failure; it does not prove there was no announcement.")
 
 if __name__ == "__main__":

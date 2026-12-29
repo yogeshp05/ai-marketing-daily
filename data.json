@@ -24,6 +24,15 @@
       "name": "Google Ads",
       "stories": [
         {
+          "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says",
+          "summary": "Google says the Gemini app can pause Google Ads campaigns and change daily budgets in eligible accounts, after asking you to confirm the changes.",
+          "source": "Search Engine Journal",
+          "when": "24 Dec 2026",
+          "url": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/",
+          "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/gemini-google-ads-daily-budgets.jpg",
+          "status": "Earlier update"
+        },
+        {
           "title": "Update your app SDK version for Google Ads conversion measurement",
           "summary": "",
           "source": "Google Help",
@@ -38,15 +47,6 @@
           "when": "28 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSXNaZXFjUUZiZGVmblpEWEwyNlVpZFkzXzhwNF90X3UzODNJdkhaak9uUlpNdW1uRFJDRzdfRVdYN2Jaa05LSEo0N0xMcVkwV1psUmRicDhHTDBreUZqcFhuVkE3LTFySGE5NHV5YTRkNDNvUDlHNVJ2OG5tNVZwcw?oc=5",
           "image": ""
-        },
-        {
-          "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says",
-          "summary": "Google says the Gemini app can pause Google Ads campaigns and change daily budgets in eligible accounts, after asking you to confirm the changes.",
-          "source": "Search Engine Journal",
-          "when": "24 Dec 2026",
-          "url": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/",
-          "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/gemini-google-ads-daily-budgets.jpg",
-          "status": "Earlier update"
         }
       ]
     },
@@ -357,10 +357,16 @@
     "intro": "Developments from the past week that more than one publisher covered.",
     "topics": [
       {
-        "topic": "Gemini Can Now Change Google Ads Budgets From Chat",
+        "topic": "Gemini Can Now Pause Google Ads Campaigns and Edit Budgets",
         "status": "Cross-source coverage",
-        "common_context": "2 publishers covered this development.",
+        "common_context": "3 publishers covered this development.",
         "unique_points": [
+          {
+            "source": "thekeyword.co",
+            "when": "29 Dec 2026",
+            "point": "Gemini Can Now Pause Google Ads Campaigns and Edit Budgets",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Xa2l2aWtIcXhTWmV3b0U1a3JVVm9HSEsybmp4eFpGLTBTMmRTOTdjeWFiSk93c2hVN2YycXlhVkpkZ2U3c3J2Wm42VTFlOE9xSXJkVDRUMExDaTd2bWdEVkc0cUE3XzQ2VXN5MUhEVEZfMlk?oc=5"
+          },
           {
             "source": "WeRSM",
             "when": "28 Dec 2026",

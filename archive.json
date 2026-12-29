@@ -3,6 +3,14 @@
  "items": [
   {
    "platform": "Google Ads",
+   "title": "Gemini Can Now Pause Google Ads Campaigns and Edit Budgets",
+   "source": "thekeyword.co",
+   "official": false,
+   "date": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Xa2l2aWtIcXhTWmV3b0U1a3JVVm9HSEsybmp4eFpGLTBTMmRTOTdjeWFiSk93c2hVN2YycXlhVkpkZ2U3c3J2Wm42VTFlOE9xSXJkVDRUMExDaTd2bWdEVkc0cUE3XzQ2VXN5MUhEVEZfMlk?oc=5"
+  },
+  {
+   "platform": "Google Ads",
    "title": "Gemini Can Now Change Google Ads Budgets From Chat",
    "source": "WeRSM",
    "official": false,
@@ -427,6 +435,15 @@
    "date": "2026-12-23",
    "url": "https://www.socialmediatoday.com/news/meta-adds-more-data-to-help-connect-ads-to-conversions/886665/",
    "description": "A new option is designed to match ad response events to individual customers across an extended timeframe."
+  },
+  {
+   "platform": "Meta Ads",
+   "title": "Meta introduces white paper series exploring AI for marketers",
+   "source": "Social Media Today",
+   "official": false,
+   "date": "2026-12-23",
+   "url": "https://www.socialmediatoday.com/news/meta-introduces-whitepaper-series-exploring-ai-for-marketers/886654/",
+   "description": "The first paper in the “From Output to Outcome” series looks at Meta’s approach to artificial intelligence development as it relates to marketing science."
   },
   {
    "platform": "Meta Ads",
@@ -1679,6 +1696,14 @@
    "official": false,
    "date": "2026-12-22",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVFZweXhpT0xzNU1CbThpQkJyb1U5M05WVnJwTHpXY2MyUGx1bE9aTXAzbjNocEtMSElsRlctNUdscGpZbEhQOUpMQUVoXzlCdjBjQmp0Si1JdWJiN0hKTUpCSC1jYm1Jd1daQ3VYNTkzellTM3JVQUk2YjlwT1c1VDBxSkt0RHNnNlFRNzNVYTd3dW44S2tWdXc0WjJ6QWZmVzVxcEF2MkRVaTNtUVEyNmdqeFlnNnhmNjh0N3pYVkFGWW5IYkluMncwVjV2WVg1Yk1zeTVMU3VvR2VzelE?oc=5&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "platform": "AI & Agents",
+   "title": "Ads MCP servers and the future of agent-led reporting",
+   "source": "ContentGrip",
+   "official": false,
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yYU5rQWQ2aHcwVFRjX2RqY0hodGRvemJ6dFpkV0NYUnk1WEpWdlFuVGRVcW9TQ3dRTDk1M1paV3FqbFl5aUdNLWtNanZPTlEwNHl6SG1MZDROUmFXYmF3bXJVdkMxWHhNUEl3?oc=5"
   },
   {
    "platform": "AI & Agents",

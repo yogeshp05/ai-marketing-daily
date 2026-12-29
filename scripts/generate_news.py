@@ -13,10 +13,15 @@ from concurrent.futures import ThreadPoolExecutor
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = ROOT / "data.json"
+ARCHIVE_PATH = ROOT / "archive.json"
 IST = ZoneInfo("Asia/Kolkata")
 NOW_UTC = datetime.now(timezone.utc)
 NOW_IST = NOW_UTC.astimezone(IST)
 WINDOW = NOW_UTC - timedelta(hours=36)
+ARCHIVE_DAYS = 30
+ARCHIVE_WINDOW = NOW_UTC - timedelta(days=ARCHIVE_DAYS)
+ARCHIVE_PER_QUERY = 20
+ARCHIVE_PER_PLATFORM = 100
 
 CATEGORIES = [
     "Google Ads",
@@ -199,17 +204,28 @@ def google_news_feed(query):
         return response.read()
 
 def fetch_feed_items(query):
+    """Return (fresh, month): stories for today's edition and for the 30-day archive."""
     try:
         root = ET.fromstring(google_news_feed(query))
     except Exception:
-        return []
+        return [], []
     items = []
+    month = []
     for node in root.findall(".//item"):
         title = html.unescape((node.findtext("title") or "").strip())
         raw_link = (node.findtext("link") or "").strip()
         description = html.unescape(re.sub(r"<[^>]+>", " ", node.findtext("description") or "")).strip()
         published = parse_date(node.findtext("pubDate") or "")
-        if not title or not raw_link or not published or published < WINDOW:
+        if not title or not raw_link or not published or published < ARCHIVE_WINDOW:
+            continue
+        if len(month) < ARCHIVE_PER_QUERY and clean_url(raw_link):
+            month.append({
+                "title": title,
+                "url": clean_url(raw_link),
+                "source": (node.findtext("source") or "News").strip(),
+                "date": published.astimezone(IST).strftime("%Y-%m-%d"),
+            })
+        if published < WINDOW or len(items) >= 5:
             continue
         link = resolve_url(raw_link)
         if not link:
@@ -225,9 +241,108 @@ def fetch_feed_items(query):
             "source": source,
             "published": published,
         })
-        if len(items) >= 5:
-            break
-    return items
+    return items, month
+
+# Publisher names, as Google News reports them, that belong to the platforms themselves.
+OFFICIAL_PUBLISHERS = {
+    "google", "google help", "blog.google", "google blog", "google for developers", "the keyword",
+    "google ads developer blog", "microsoft", "microsoft advertising", "microsoft learn", "bing blogs",
+    "the official microsoft blog", "facebook", "meta", "about.fb.com", "meta for developers",
+    "meta for business", "meta newsroom", "meta ai", "ai at meta", "amazon ads", "tiktok",
+    "tiktok for business", "tiktok ads", "linkedin", "openai", "anthropic", "model context protocol",
+    "github", "the github blog", "hubspot", "salesforce", "shopify",
+}
+PLATFORM_TERMS = {
+    "Google Ads": r"google|youtube|demand gen|performance max|dv360",
+    "Microsoft Ads": r"microsoft|bing|copilot",
+    "Meta Ads": r"meta|facebook|instagram|whatsapp",
+    "Amazon Ads": r"amazon",
+    "TikTok Ads": r"tiktok",
+    "LinkedIn Ads": r"linkedin",
+}
+# Reference pages, forum threads and listicles that are indexed as news but are not updates.
+ARCHIVE_NOISE = re.compile(
+    r"\b(class|interface|enum)$|: page \d+$|google ads community|\bblog$|^google ads help$|^who's suing ai|^(the )?(top )?\d+ best\b|\balternatives\b",
+    re.I,
+)
+
+# Anyone can post here, so only results from the platform's own searches count.
+SOCIAL_PUBLISHERS = {"facebook": "Meta Ads", "linkedin": "LinkedIn Ads"}
+
+def is_archive_noise(category, title, source):
+    publisher = source.lower()
+    if ARCHIVE_NOISE.search(title):
+        return True
+    if SOCIAL_PUBLISHERS.get(publisher, category) != category:
+        return True
+    # Help-centre forum threads are phrased as questions or requests.
+    if publisher == "google help" and re.search(r"\?$|^(plz|please)\b", title, re.I):
+        return True
+    # Some publishers put the original date in the headline when old stories are re-indexed.
+    stamp = re.search(r"\b(\d{2})/(\d{2})/(\d{4})$", title)
+    return bool(stamp) and "-".join(stamp.group(3, 1, 2)) < ARCHIVE_WINDOW.strftime("%Y-%m-%d")
+
+def archive_platform(category, title, source):
+    """Return the platform a story really concerns, or "" when it does not fit an ad platform."""
+    if category not in PLATFORM_TERMS:
+        return category
+    def mentions(name, text):
+        return re.search(r"\b(?:" + PLATFORM_TERMS[name] + r")\b", text, re.I)
+    for text in (title, source):
+        for name in [category] + [n for n in PLATFORM_TERMS if n != category]:
+            if mentions(name, text):
+                return name
+    return ""
+
+def archive_key(title):
+    return re.sub(r"\W+", " ", title.lower()).strip()
+
+def archive_item(category, raw):
+    source = re.sub(r"^https?://(www\.)?|/$", "", raw["source"].strip())
+    title = re.sub(r"\s+", " ", raw["title"]).strip()
+    # Google News appends " - Publisher"; the publisher is shown separately.
+    for suffix in (raw["source"].strip(), source):
+        if title.endswith(" - " + suffix):
+            title = title[: -len(suffix) - 3].strip()
+    if not archive_key(title) or is_archive_noise(category, title, source):
+        return None
+    platform = archive_platform(category, title, source)
+    if not platform:
+        return None
+    return {
+        "platform": platform,
+        "title": title,
+        "source": source,
+        "official": source.lower() in OFFICIAL_PUBLISHERS,
+        "date": raw["date"],
+        "url": raw["url"],
+    }
+
+def load_archive():
+    try:
+        return json.loads(ARCHIVE_PATH.read_text(encoding="utf-8"))["items"]
+    except FileNotFoundError:
+        return []
+
+def update_archive(candidates):
+    """Merge (category, raw item) pairs into archive.json and drop anything past the window."""
+    cutoff = ARCHIVE_WINDOW.astimezone(IST).strftime("%Y-%m-%d")
+    merged = {archive_key(item["title"]): item for item in load_archive()}
+    for category, raw in candidates:
+        item = archive_item(category, raw)
+        if item:
+            # Existing entries win so that repeated runs do not rewrite the file.
+            merged.setdefault(archive_key(item["title"]), item)
+    recent = sorted((i for i in merged.values() if i["date"] >= cutoff), key=lambda i: i["title"])
+    recent.sort(key=lambda i: i["date"], reverse=True)
+    items = []
+    for category in CATEGORIES:
+        items.extend([i for i in recent if i["platform"] == category][:ARCHIVE_PER_PLATFORM])
+    ARCHIVE_PATH.write_text(
+        json.dumps({"window_days": ARCHIVE_DAYS, "items": items}, ensure_ascii=False, indent=1) + "\n",
+        encoding="utf-8",
+    )
+    print(f"30-day archive: {len(items)} updates")
 
 def tokens(text):
     words = re.findall(r"[a-z0-9]{3,}", text.lower())
@@ -428,10 +543,10 @@ def validate(payload):
 def run_research_query(task):
     category, query, method = task
     try:
-        items = fetch_feed_items(query)
+        items, month = fetch_feed_items(query)
     except Exception:
-        items = []
-    return category, query, method, items
+        items, month = [], []
+    return category, query, method, items, month
 
 def main():
     # Preserve the latest useful YTD coverage when rolling 36-hour discovery has no story
@@ -448,6 +563,7 @@ def main():
     }
 
     collected = {category: [] for category in CATEGORIES}
+    archive_candidates = []
     audit = []
     tasks = []
     for category, queries in OFFICIAL_SOURCE_QUERIES.items():
@@ -457,13 +573,17 @@ def main():
 
     # Run bounded parallel searches so the frequent refresh schedule is practical.
     with ThreadPoolExecutor(max_workers=8) as pool:
-        for category, query, method, items in pool.map(run_research_query, tasks):
+        for category, query, method, items, month in pool.map(run_research_query, tasks):
             collected[category].extend(items)
+            archive_candidates.extend((category, raw) for raw in month)
             audit.append({
                 "category": category, "query": query, "method": method,
                 "candidate_count": len(items),
                 "status": "results_found" if items else "zero_results_or_search_failure",
             })
+    # Runs before the early return below so the archive stays current on quiet days too.
+    update_archive(archive_candidates)
+
     for category in CATEGORIES:
         collected[category] = dedupe(collected[category])[:6]
 

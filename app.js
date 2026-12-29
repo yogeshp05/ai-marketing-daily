@@ -1,51 +1,84 @@
 const dataUrl='data.json';
 const fallbackDataUrl='https://raw.githubusercontent.com/yogeshp05/ai-marketing-daily/main/data.json';
 
-// Stories without a usable source image get an illustration drawn here from the headline.
-// The same headline always gives the same drawing, so nothing has to be stored or maintained.
+// Stories without a usable source image get an illustration drawn here from the headline: oversized
+// objects, long shadows and tiny figures in a few flat colors. The same headline always gives the
+// same drawing, so nothing has to be stored or maintained.
 const sectionColors={
-  'google ads':'#2f5d50','microsoft ads':'#2b5572','meta ads':'#8a3b2e','amazon ads':'#7a5420',
-  'tiktok ads':'#6b3350','linkedin ads':'#34507d','search & seo':'#4f5a2c','analytics':'#2c5f66',
-  'ai & agents':'#514379','creative ai & design':'#7d3f5f','martech & automation':'#4a5560','ecommerce':'#6d4a35'
+  'google ads':'#1f6b52','microsoft ads':'#1f4fa3','meta ads':'#3b3f9c','amazon ads':'#a8641a',
+  'tiktok ads':'#7a2f63','linkedin ads':'#1d5f8f','search & seo':'#58702a','analytics':'#14707a',
+  'ai & agents':'#5a3d9a','creative ai & design':'#96386b','martech & automation':'#345a7c','ecommerce':'#8a4a24'
 };
-const accents=['#e2a93f','#e07a5f','#8fc1b5','#e9c9a1'];
-// Each scene: the headline words that call for it, and its drawing on a 320x180 canvas.
-// Classes: p = paper, a = accent, d = dark, l = outline.
+// Drawing helpers for a 320x180 canvas. Colors: m = section color, c = cream, r = red, o = ochre, k = ink,
+// sh = shaded face, hl = lit face, sd = cast shadow. Light falls from the upper left.
+const poly=(points,color)=>'<polygon class="'+color+'" points="'+points.join(' ')+'"/>';
+const dot=(x,y,r,color)=>'<circle class="'+color+'" cx="'+x+'" cy="'+y+'" r="'+r+'"/>';
+const line=(x1,y1,x2,y2,color,width)=>'<path class="ln '+color+'" style="stroke-width:'+width+'" d="M'+x1+' '+y1+'L'+x2+' '+y2+'"/>';
+const shadow=points=>poly(points,'sd');
+// A block at (x, y), its front-bottom-left corner, with depth d running back to the right.
+// Raised blocks cast no shadow of their own on the ground.
+const box=(x,y,w,h,d,color,raised=false)=>{
+  const u=d/2,sx=h*.8,sy=h*.24,top=[x,y-h,x+d,y-h-u,x+w+d,y-h-u,x+w,y-h],side=[x+w,y,x+w+d,y-u,x+w+d,y-h-u,x+w,y-h];
+  return (raised?'':shadow([x,y,x+sx,y+sy,x+w+sx,y+sy,x+w+d+sx,y-u+sy,x+w+d,y-u]))+poly([x,y,x+w,y,x+w,y-h,x,y-h],color)+
+    poly(side,color)+poly(side,'sh')+poly(top,color)+poly(top,'hl');
+};
+const person=(x,y,k,color='k')=>'<g transform="translate('+x+' '+y+') scale('+k+')">'+
+  '<path class="sd" d="M-2 0L10 4.5 13 3.2 2 0z"/><path class="'+color+'" d="M-2.3 0l.5-6-.9-.3.4-5.200Q0-13 2.3-11.500l.4 5.2-.9.3.5 6H.5L0-5-.5 0z"/>'+
+  '<circle class="'+color+'" cx="0" cy="-14" r="1.9"/></g>';
+const coins=(x,y,r,count,color)=>{
+  const h=count*7;
+  let out=shadow([x-r,y,x-r+h*.8,y+h*.24+6,x+r+h*.8,y+h*.24+6,x+r,y]);
+  for(let i=0;i<count;i++){
+    const t=y-i*7;
+    out+='<path class="'+color+'" d="M'+(x-r)+' '+(t-6)+'v6a'+r+' 7 0 0 0 '+2*r+' 0v-6z"/><path class="sh" d="M'+x+' '+(t-6)+'v13a'+r+' 7 0 0 0 '+r+' -7v-6z"/>'+
+      '<ellipse class="'+color+'" cx="'+x+'" cy="'+(t-6)+'" rx="'+r+'" ry="7"/><ellipse class="hl" cx="'+x+'" cy="'+(t-6)+'" rx="'+r+'" ry="7"/>';
+  }
+  return out;
+};
+const flag=(x,y)=>line(x,y,x,y-24,'k',2)+poly([x,y-24,x+16,y-19,x,y-13],'r');
+const wall=(x,y,w)=>poly([x,y,x+w,y-14,x+w,y-44,x,y-34],'m')+poly([x,y,x+w,y-14,x+w,y-44,x,y-34],'sh');
+const stripes=(x,y,w)=>poly([x,y,x+w,y-6,x+w,y,x,y+7],'c')+[0,2,4,6].map(i=>{
+  const s=w/8,p=x+i*s,f=n=>y-6*(n-x)/w;
+  return poly([p,f(p),p+s,f(p+s),p+s,f(p+s)+6.5,p,f(p)+6.8],'r');
+}).join('');
+const slab=(x,y,w,h,raised)=>box(x,y,w,h,7,'c',raised)+poly([x+6,y-h+7,x+w-6,y-h+7,x+w-6,y-h+16,x+6,y-h+16],'m')+
+  [0,1,2,3].map(i=>y-h+23+i*8).filter(t=>t<y-6).map((t,i)=>poly([x+6,t,x+w-(i%2?16:6),t,x+w-(i%2?16:6),t+3,x+6,t+3],'k')).join('');
+// Each scene: the headline words that call for it, and its drawing.
 const scenes={
   policy:[/\b(bans?|banned|bars?|barred|block\w*|polic\w*|rules?|privacy|fraud\w*|alarm|scrambled|unapproved|exclusions?|fines?|sues?|lawsuit|accus\w*|injection|safety|locks?|clause|constitution|watchdog)\b/i,
-    '<path class="p" d="M160 28l52 18v40c0 34-22 56-52 68-30-12-52-34-52-68V46z"/><path class="a" d="M160 42l39 14v31c0 26-16 43-39 53z"/><path class="l" d="M138 90l16 17 30-34" style="stroke:#1f1d1a;stroke-width:8"/>'],
+    ()=>wall(40,96,240)+box(60,132,34,58,18,'m')+poly([66,88,88,88,88,106,66,106],'k')+shadow([104,134,250,134,262,140,116,140])+box(98,136,8,30,5,'r')+stripes(104,108,146)+box(212,152,34,24,16,'r')+person(150,156,1.2)],
   budget:[/\b(budgets?|spend\w*|costs?|pric\w*|revenue|sales?|money|paid|pay|dollars?|roi|bidding|growth|deals?)\b/i,
-    '<g class="p"><rect x="86" y="118" width="60" height="14" rx="7"/><rect x="90" y="100" width="60" height="14" rx="7"/><rect x="84" y="82" width="60" height="14" rx="7"/></g><g class="a"><rect x="160" y="118" width="60" height="14" rx="7"/><rect x="164" y="100" width="60" height="14" rx="7"/><rect x="160" y="82" width="60" height="14" rx="7"/><rect x="163" y="64" width="60" height="14" rx="7"/><rect x="159" y="46" width="60" height="14" rx="7"/></g><path class="l" d="M92 66l28-26m0 0h-18m18 0v18"/>'],
+    ()=>coins(74,146,20,3,'o')+coins(124,140,20,6,'m')+coins(176,134,20,10,'o')+coins(230,142,20,5,'m')+flag(176,64)+person(186,63,.9)+person(44,140,1.2)],
   video:[/\b(videos?|tv|ctv|television|streaming|youtube|film|vizio|reels?|livestreams?)\b/i,
-    '<path class="l" d="M140 22l20 20 22-24"/><rect class="p" x="92" y="42" width="136" height="88" rx="8"/><rect class="d" x="102" y="52" width="116" height="68" rx="3"/><path class="a" d="M147 66l34 20-34 20z"/><path class="l" d="M124 130l-10 16M196 130l10 16"/>'],
+    ()=>box(84,132,140,86,20,'m')+poly([93,55,215,55,215,123,93,123],'k')+poly([140,70,178,89,140,108],'r')+box(98,142,14,10,8,'o')+box(196,142,14,10,8,'o')+person(56,138,1.4)+person(72,146,1.4)],
   agent:[/\b(agents?|agentic|robots?|bots?|automat\w*|autonomous|muse|symphony)\b/i,
-    '<path class="l" d="M160 46V28"/><circle class="a" cx="160" cy="25" r="7"/><rect class="p" x="112" y="46" width="96" height="70" rx="16"/><circle class="d" cx="141" cy="78" r="9"/><circle class="d" cx="179" cy="78" r="9"/><circle class="a" cx="143" cy="76" r="3"/><circle class="a" cx="181" cy="76" r="3"/><rect class="d" x="143" y="97" width="34" height="6" rx="3"/><rect class="a" x="98" y="68" width="10" height="28" rx="5"/><rect class="a" x="212" y="68" width="10" height="28" rx="5"/><path class="p" d="M122 150c0-18 14-26 38-26s38 8 38 26z"/>'],
+    ()=>shadow([128,146,176,166,262,166,196,140])+box(128,146,20,30,10,'k',true)+box(164,146,20,30,10,'k',true)+box(118,118,74,46,22,'m',true)+box(128,68,54,36,18,'m',true)+dot(145,50,6,'c')+dot(167,50,6,'c')+dot(146,50,2.5,'k')+dot(168,50,2.5,'k')+line(155,32,155,20,'k',3)+dot(155,17,4.5,'r')+poly([118,80,110,80,84,110,92,116,118,94],'m')+poly([110,80,84,110,92,116,96,111],'sh')+box(70,120,22,18,12,'r',true)+person(58,146,1.4)+dot(155,95,8,'o')],
   shopping:[/\b(shop\w*|commerce|ecommerce|retail\w*|checkout|merchants?|products?|stores?|sellers?|carousels?|black friday)\b/i,
-    '<path class="p" d="M96 62h128v84H96z"/><path class="a" d="M88 38h144l10 28H78z"/><path class="p" d="M110 38h24l-4 28h-26zM160 38h24l6 28h-30z"/><rect class="d" x="110" y="84" width="46" height="34"/><rect class="d" x="172" y="84" width="34" height="62"/><circle class="a" cx="199" cy="116" r="3"/>'],
+    ()=>box(92,142,84,84,28,'r')+poly([120,142,120,112,146,112,146,142],'k')+'<path class="ln k" d="M112 66c0-40 40-40 40 0"/>'+box(208,150,40,42,16,'m')+'<path class="ln k" d="M218 114c0-20 20-20 20 0"/>'+person(133,142,1.2,'c')+person(70,146,1.3)],
   data:[/\b(analytics|data|measur\w*|reports?|reporting|attribution|conversions?|insights?|kpis?|tracking|trends?|study|studies|scores?|findings|count|credit|ranks?)\b/i,
-    '<path class="l" d="M88 146h146"/><rect class="p" x="98" y="104" width="22" height="42"/><rect class="a" x="130" y="82" width="22" height="64"/><rect class="p" x="162" y="92" width="22" height="54"/><rect class="a" x="194" y="56" width="22" height="90"/><path class="l" d="M104 82l36-28 34 14 38-36"/><circle class="p" cx="212" cy="32" r="6"/>'],
+    ()=>box(66,146,34,26,16,'o')+box(110,142,34,50,16,'m')+box(154,138,34,72,16,'o')+box(198,134,34,92,16,'m')+flag(224,37)+person(90,117,1)+person(212,40,.9)],
   search:[/\b(search|seo|geo|ai overviews?|rankings?|visibility|queries|crawl\w*|index\w*|websites?|bing|traffic)\b/i,
-    '<rect class="p" x="82" y="34" width="140" height="104" rx="5"/><rect class="d" x="94" y="46" width="116" height="14" rx="7"/><rect class="a" x="94" y="72" width="70" height="7"/><rect class="d" x="94" y="86" width="96" height="4"/><rect class="d" x="94" y="95" width="80" height="4"/><rect class="a" x="94" y="110" width="56" height="7"/><rect class="d" x="94" y="123" width="70" height="4"/><circle class="a" cx="206" cy="104" r="24"/><circle class="p" cx="206" cy="104" r="16"/><path class="l" d="M223 122l20 22" stroke-width="9"/>'],
+    ()=>slab(66,134,46,66)+slab(118,128,46,66)+shadow([176,146,262,170,276,166,200,136])+'<path class="ln k" style="stroke-width:9" d="M206 98l38 48"/>'+dot(184,72,36,'r')+dot(184,72,27,'lens')+'<path class="hl" d="M166 72a20 20 0 0 1 18-19l3 7a14 14 0 0 0-14 13z"/>'+person(100,160,1.4)],
   creative:[/\b(image\w*|creatives?|design\w*|visuals?|studio|art|photos?|animat\w*|worlds?)\b/i,
-    '<rect class="p" x="94" y="34" width="118" height="106" rx="3"/><rect class="d" x="104" y="44" width="98" height="78"/><circle class="a" cx="178" cy="66" r="11"/><path class="p" d="M104 122l32-44 22 28 14-16 30 32z"/><path class="a" d="M236 34l12 8-46 72-14 8 2-16z"/>'],
+    ()=>shadow([88,138,196,138,268,164,140,164])+line(110,130,94,150,'k',4)+line(196,130,210,150,'k',4)+box(88,132,128,96,10,'c',true)+poly([96,44,208,44,208,124,96,124],'m')+dot(182,66,11,'o')+poly([96,124,132,78,156,104,172,88,208,124],'k')+poly([132,78,146,124,96,124],'sh')+shadow([236,150,286,164,290,160,246,146])+poly([238,54,250,58,240,138,232,150,228,136],'r')+poly([250,58,240,138,234,137,244,56],'sh')+poly([228,136,240,138,232,150],'c')+person(70,146,1.4)],
   code:[/\b(apis?|sdk|mcp|developers?|integrations?|connect\w*|code|javascript|version|algorithm|open source)\b/i,
-    '<rect class="p" x="84" y="36" width="152" height="108" rx="7"/><path class="d" d="M84 58h152v79a7 7 0 0 1-7 7H91a7 7 0 0 1-7-7z"/><circle class="a" cx="97" cy="47" r="4"/><circle class="d" cx="110" cy="47" r="4"/><circle class="d" cx="123" cy="47" r="4"/><path class="l" d="M130 82l-20 19 20 19M190 82l20 19-20 19M170 76l-20 50"/>'],
+    ()=>box(52,142,60,74,22,'m')+box(206,142,56,74,22,'o')+shadow([134,150,206,150,226,158,150,158])+box(112,104,94,9,22,'r',true)+'<path class="ln c" d="M76 88l-10 13 10 13M90 88l10 13-10 13"/>'+poly([220,86,246,86,246,94,220,94],'k')+poly([220,102,246,102,246,110,220,110],'k')+person(160,97,1.2)+person(150,164,1.3)],
   message:[/\b(emails?|newsletters?|whatsapp|messag\w*|inbox|sms)\b/i,
-    '<rect class="p" x="92" y="48" width="136" height="88" rx="5"/><path class="a" d="M92 52l68 50 68-50v-1a4 4 0 0 0-4-3H96a4 4 0 0 0-4 3z"/><path class="l" d="M98 130l40-38M222 130l-40-38" style="stroke:var(--cover)"/>'],
+    ()=>box(84,140,136,82,24,'c')+poly([84,58,152,108,220,58],'m')+poly([152,108,220,58,220,63,152,114,84,63,84,58],'sh')+dot(152,104,11,'r')+line(84,140,132,96,'m',2)+line(220,140,172,96,'m',2)+person(64,146,1.4)+box(250,160,14,14,8,'r')],
   chat:[/\b(chat\w*|gemini|claude|gpt\S*|openai|assistants?|copilot|ai models?|llms?|voice|prompt\w*)\b/i,
-    '<path class="p" d="M84 36h108a8 8 0 0 1 8 8v50a8 8 0 0 1-8 8h-70l-22 20v-20H84a8 8 0 0 1-8-8V44a8 8 0 0 1 8-8z"/><path class="a" d="M150 84h86a8 8 0 0 1 8 8v36a8 8 0 0 1-8 8h-6v18l-20-18h-60a8 8 0 0 1-8-8V92a8 8 0 0 1 8-8z"/><path class="d" d="M118 46l5 14 14 5-14 5-5 14-5-14-14-5 14-5z"/><circle class="d" cx="174" cy="110" r="5"/><circle class="d" cx="193" cy="110" r="5"/><circle class="d" cx="212" cy="110" r="5"/>'],
+    ()=>shadow([92,134,170,134,196,146,120,146])+box(62,104,108,64,16,'m',true)+poly([84,104,108,104,84,128],'m')+dot(94,72,6,'c')+dot(116,72,6,'c')+dot(138,72,6,'c')+box(176,138,78,46,14,'r')+poly([226,138,240,138,240,156],'r')+poly([188,104,240,104,240,110,188,110],'c')+poly([188,118,224,118,224,124,188,124],'c')+person(146,160,1.4)],
   people:[/\b(creators?|brands?|audiences?|people|customers?|influencers?|b2b|agenc\w*|buyers?|users?|teens|consumers?|community)\b/i,
-    '<circle class="p" cx="112" cy="76" r="17"/><path class="p" d="M80 144c0-28 12-42 32-42s32 14 32 42z"/><circle class="p" cx="208" cy="76" r="17"/><path class="p" d="M176 144c0-28 12-42 32-42s32 14 32 42z"/><circle class="a" cx="160" cy="60" r="22"/><path class="a" d="M118 144c0-36 16-54 42-54s42 18 42 54z"/>'],
+    ()=>[[70,120],[104,112],[142,118],[182,110],[222,118],[250,130]].map(p=>person(p[0],p[1],2.2)).join('')+person(88,152,3)+person(206,154,3)+person(148,160,4,'r')],
   billboard:[/\b(ads?|advertis\w*|campaigns?|sponsored|marketing|marketers?|media|promot\w*)\b/i,
-    '<path class="l" d="M124 112v36M196 112v36"/><rect class="p" x="82" y="36" width="156" height="80" rx="3"/><rect class="d" x="90" y="44" width="140" height="64"/><path class="a" d="M112 68v16h10l28 14V54l-28 14z"/><path class="l" d="M162 64c7 7 7 17 0 24M174 56c12 12 12 28 0 40"/><path class="p" d="M196 62h24v6h-24zM200 74h20v6h-20zM196 86h24v6h-24z"/>'],
+    ()=>line(110,100,110,148,'k',6)+line(206,100,206,142,'k',6)+shadow([106,148,206,142,272,160,170,168])+box(78,112,150,76,14,'m',true)+poly([86,44,220,44,220,104,86,104],'c')+poly([108,66,124,66,152,50,152,98,124,82,108,82],'r')+poly([108,74,152,74,152,98,124,82,108,82],'sh')+'<path class="ln k" style="stroke-width:4" d="M164 62c8 7 8 17 0 24M176 54c14 12 14 28 0 40"/>'+line(240,150,228,82,'o',3)+line(248,150,236,82,'o',3)+[0,1,2,3,4,5].map(i=>line(238-i*1.9,140-i*11,247-i*1.9,140-i*11,'o',2)).join('')+person(238,108,1.1)+person(74,146,1.3)],
   news:[/$^/,
-    '<path class="p" d="M88 38h120v108H100a12 12 0 0 1-12-12z"/><path class="a" d="M208 62h24v72a12 12 0 0 1-24 0z"/><rect class="d" x="100" y="50" width="96" height="14"/><rect class="d" x="100" y="74" width="42" height="34"/><path class="d" d="M152 74h44v5h-44zM152 86h44v5h-44zM152 98h44v5h-44zM100 118h96v5h-96zM100 130h70v5h-70z"/>']
+    ()=>box(92,144,120,20,34,'m')+box(98,124,112,14,32,'c',true)+box(90,110,122,16,34,'o',true)+box(100,94,110,14,32,'c',true)+poly([152,76,216,76,226,71,206,71],'sd')+slab(148,76,54,50,true)+person(130,76,1.2)+person(70,146,1.4)]
 };
 const backdrops=[
-  '<circle class="s" cx="160" cy="92" r="78"/>',
-  '<path class="s" d="M160 92L-40 20V-30L30-60zM160 92L90-60h90zM160 92L250-60l90 40zM160 92L380 40v90zM160 92l200 110H240zM160 92l20 130H70zM160 92L10 220-60 130z"/>',
-  '<path class="s" d="M-20 110q60-40 120 0t120 0 120 0v90H-20z"/>',
-  '<path class="s" d="M0 0h110L20 180H0zM190 0h60l-90 180h-60zM330 0h20v180H240z"/>'
+  '<path class="sky1" d="M0 0h320v98L0 112z"/>',
+  '<path class="sky2" d="M0 0h320v110L0 92z"/>',
+  '<path class="sky1" d="M0 0h320v104H0z"/><circle class="o" cx="262" cy="36" r="17"/>',
+  '<path class="sky2" d="M0 0h320v96L0 110z"/><path class="m" opacity=".3" d="M0 70l70-7v41L0 110zM250 58l70-10v48l-70 3z"/>'
 ];
 const hash=text=>[...String(text)].reduce((h,c)=>Math.imul(h^c.charCodeAt(0),16777619)>>>0,2166136261);
 // Prefers a scene that the section has not used yet, so that neighbors look different.
@@ -58,9 +91,10 @@ const pickScene=(title,used)=>{
 const cover=(title,section,used=new Set(),hidden=false)=>{
   const h=hash(title);
   const color=sectionColors[String(section||'').toLowerCase()]||'#3f3b35';
-  const scene=scenes[pickScene(String(title||''),used)][1];
-  return '<div class="cover" style="--cover:'+color+';--accent-art:'+accents[h%4]+'" aria-hidden="true"'+(hidden?' hidden':'')+'>'+
-    '<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">'+backdrops[(h>>>4)%4]+scene+'</svg>'+
+  const name=pickScene(String(title||''),used);
+  const flip=name!=='video'&&(h>>>7)%2;
+  return '<div class="cover" style="--cover:'+color+'" aria-hidden="true"'+(hidden?' hidden':'')+'>'+
+    '<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">'+'<g'+(flip?' transform="matrix(-1 0 0 1 320 0)"':'')+'>'+backdrops[(h>>>4)%4]+scenes[name][1]()+'</g></svg>'+
     '<span class="cover-label">Illustration</span></div>';
 };
 // A source image that fails to load is swapped for the illustration that follows it.

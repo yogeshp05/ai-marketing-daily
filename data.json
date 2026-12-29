@@ -1,35 +1,34 @@
 {
   "date": "29 December 2026",
   "lead": {
-    "title": "Amazon rethinks AI shopping strategy, opens platform to third-party agents amid Meta and OpenAI talks - Storyboard18",
-    "deck": "Amazon rethinks AI shopping strategy, opens platform to third-party agents amid Meta and OpenAI talks Storyboard18. For ecommerce teams, this can affect discovery, product feeds, agentic shopping, conversion paths or advertising efficiency.",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNamNrSmZNSTFkSTZMYXAzTExwOExKeFhidFJaZ3F3NjBiaUgwU3VkZUJmcUJHakpLV0pOa0xoYy1uRWhBMFFMQWxFZE10UlFhaTFoUmYtY0lXbDlGRE9udExta3I5MlhEak1hZFAtRHlld2ZXQ1ptT0JQZ1hjUF8zcXJfY2pTZTFoTDdtZWd1bTRVTFRBTDd1NlRxNmJUd0tiRVJYMXF6cDFvTHFfYjMtMGNQdnFwVEtQNi1sYy1hN2xpNFU1REh6V2dtaXJNOG9RM3k4blNCU3I1c0cxcFdFdF8tNjNrcWNf0gHuAUFVX3lxTE1Kb0QwU2YtWTJPSUtBcnRGLWlmaXZuNkRFUWdVcERiTGxaZHQ2dG95R2VzOEo5NHhkUUtrV2tjNHVCQlVqTEdoTk1sTll5eFNfSV9lLU5ycTFmU0pnUlhoS1h1NFR0aHYxZk5UNWU3NFdoUGNmajRmVDVQSE1xSkNnMUJ2bmFzN3d4OGtQREVHbWxBNkxqbk9EUWFDOEVSWVpMTHRoUE5BeEZFNTMxMkRQd1lmaHVXOW9xZE9Wd0F4d202dE04VU5Na3YtLVFESWotT2doaTg2bE5DSHQ0enMwQ0tRdmhMVTZPUzR2b2c?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "source": "Storyboard18",
-    "when": "27 Dec 2026",
+    "title": "Update your app SDK version for Google Ads conversion measurement - Google Help",
+    "deck": "Update your app SDK version for Google Ads conversion measurement Google Help. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZGgtRno1eVh5ZzR6U25ESFlJcmpHLWcwS3BlQUZMU05sVEtLYkl5a0xEenhoaU9WcC1hQUk0VS1pelNRMUt4UGh5VFQ2YXlKX1NmUlgxTEZjOTZkc2o5b0ZhWFFfcUpEUHVRLU12X2JUUWw4enZqQUtrWnpKckFreDhXa0tCUkpq?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "source": "Google Help",
+    "when": "28 Dec 2026",
     "image": ""
   },
   "note": "Rolling news edition refreshed frequently. Official-source searches run first, followed by broader discovery. Search indexing and source availability can delay or omit very recent announcements; this is not a guarantee of instant or exhaustive coverage.",
   "ticker": [
-    "Amazon rethinks AI shopping strategy, opens platform to third-party agents amid Meta and OpenAI talks - Storyboard18",
+    "Update your app SDK version for Google Ads conversion measurement - Google Help",
     "Meta Vibes Alternatives: 5 AI Video Tools for Business - Emergent",
-    "SubscriptionsListenRequest class - Model Context Protocol",
-    "GetSkillRequestParams class - Model Context Protocol",
-    "ModelHint class - Model Context Protocol",
-    "ProgressNotificationParams class - Model Context Protocol",
-    "UrlElicitationCapability - Model Context Protocol"
+    "AudioContent class - Model Context Protocol",
+    "ListRootsRequest class - Model Context Protocol",
+    "ListTasksResult class - Model Context Protocol",
+    "PaginatedResult class - Model Context Protocol",
+    "ResourceContents class - Model Context Protocol"
   ],
   "sections": [
     {
       "name": "Google Ads",
       "stories": [
         {
-          "title": "About the AI campaign translation tool for Search campaigns (beta) - Google Help",
-          "summary": "About the AI campaign translation tool for Search campaigns (beta) Google Help. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
+          "title": "Update your app SDK version for Google Ads conversion measurement - Google Help",
+          "summary": "Update your app SDK version for Google Ads conversion measurement Google Help. For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows.",
           "source": "Google Help",
-          "when": "26 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vbDM5U1VqbUk3QW9DZ1RjNHg5ZXdaYjMyU3VzQXllWkVFbi1PUTVsWFZKQXVndzA5Z1hmOFZldUdRNHQtOHFWT3pSVXJnczR2VTFnRnlkZVVzMk9CN0QtMjYzSmstWFdXSTJUTnBqdEo?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
-          "status": "YTD UPDATE — carried forward because no fresh update was verified"
+          "when": "28 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZGgtRno1eVh5ZzR6U25ESFlJcmpHLWcwS3BlQUZMU05sVEtLYkl5a0xEenhoaU9WcC1hQUk0VS1pelNRMUt4UGh5VFQ2YXlKX1NmUlgxTEZjOTZkc2o5b0ZhWFFfcUpEUHVRLU12X2JUUWw4enZqQUtrWnpKckFreDhXa0tCUkpq?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": ""
         }
       ]
     },
@@ -135,35 +134,35 @@
       "name": "AI & Agents",
       "stories": [
         {
-          "title": "SubscriptionsListenRequest class - Model Context Protocol",
-          "summary": "SubscriptionsListenRequest class Model Context Protocol. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "title": "AudioContent class - Model Context Protocol",
+          "summary": "AudioContent class Model Context Protocol. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
           "source": "Model Context Protocol",
           "when": "28 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNazFTWmFYVEpsNk5SNThBVUlTbC0tWEN0SDZ0SDE0dzgxa0dyR2xzZF9CaV9qR0dRSTJ1VUt6RTZ6emdIaEdOWkx0MGNFdXhCRkdiNW9rdmtienlkUlUtRkxEMlRXamdmc3AtY0RyQWxkNm45SU9ma1FhU0lqVC1zREUxNThlSnc?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE04RkwxSWQxNFY3cFl5MUg4eHVRQVdCVUk2dEx6emlMT2sxU1BvZlZDU0hLdEpGMl9tRXRTSm5ZcWVTMlJGblhtTkZiNDA1THNsSkxLSkhzVUZrMGJUbGdMdGk0NHBuV3c4cS1iaUJ2Vkp2TTBh?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         },
         {
-          "title": "GetSkillRequestParams class - Model Context Protocol",
-          "summary": "GetSkillRequestParams class Model Context Protocol. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "title": "ListRootsRequest class - Model Context Protocol",
+          "summary": "ListRootsRequest class Model Context Protocol. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
           "source": "Model Context Protocol",
           "when": "28 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY1M2UU43Y2ZoNlZQZENLVWYwdmpvR3BJakhVdzJMWGxFYmRTMXBuemlBNWJyYXc5U3JwVmkwT21KTUVlTU8wZDJEM3ZvSU5wd296dzZRcEhhTUFFSm1zb1JWRl9BZnR1MHBiYS1QVEJ0V1JoYjRPeWl1b2I4b1VrX3liYUFZOHQtSlZNdlZ5OUU0cGRReHpfVw?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JcDRoSWV0SS11NzhuZlJxWjhndVlnbktQS1JiQ2ZqUlNXZnlKSmlLNTVQak1UT0N0T1QzaG9ESEw5OFNBaWhnU1VjRm9peWJtZjdkMjNYaHBMS1hKNVNjWmwxZTFfVTgyVEVRR0FDdFZjTkVQZUdXQTd3?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         },
         {
-          "title": "ModelHint class - Model Context Protocol",
-          "summary": "ModelHint class Model Context Protocol. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "title": "ListTasksResult class - Model Context Protocol",
+          "summary": "ListTasksResult class Model Context Protocol. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
           "source": "Model Context Protocol",
           "when": "28 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kMl82SmpvcE8tdlAxZ2tjX2hIc3FBa1p4UnZrZktWMW8zNTcxbVRLVXVQTnpGNDZkNDgtUWl5bV91SzJHTWRGNmlQeXVFcTlUYjBIWWc4S1Frd3FxbWhTSDV2ejZiV0g4RU52NUVuUno?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9UdE9tSTY0THdwRlhJVnMxRTZpU3dtT3dXT2NCbGVqRFppd01Xa1VNbVJoVG01dy1VNlNSMGV3Z3gtTzVLWHRYYmliaDRLemhLczhfYnR4ZkFDMWNScDZtZXRrb1ZSTzFvMVhYMzNZY0tLU0IxaEpfQg?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         },
         {
-          "title": "ProgressNotificationParams class - Model Context Protocol",
-          "summary": "ProgressNotificationParams class Model Context Protocol. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
+          "title": "PaginatedResult class - Model Context Protocol",
+          "summary": "PaginatedResult class Model Context Protocol. For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity.",
           "source": "Model Context Protocol",
           "when": "28 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSHhGSzFlVXZZd25oeFJqRURHNjZTbzY2RnJudFo0NGhuRXlXQTBaMnk4aWJEbXVySDIxX0MwYnlBVUVaSFFjTWJTNF9xUFJwMTFKbGxwWkxseHk2dmlzSXl0eUIzVXZFYjdQbkdaWVdOR0xIczhta0sxSVRpNjhKNWFfcEpSRVk?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpNnJIRjNLUXVEV1I4UjBpNG9fVGs4b3RydkRmaG5YSjF6MmU4Z1VvOHpWOEZnb2xDdC1remZmeU9VcUNOQjFSM3VRRWpxaER1QXhnLTZ1ZUd2b1ZfVlRSQmlYd2pPMFU4SmpJZVJ1d0lPaVVzV1FzRA?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": ""
         }
       ]
@@ -204,7 +203,8 @@
           "source": "Storyboard18",
           "when": "27 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNamNrSmZNSTFkSTZMYXAzTExwOExKeFhidFJaZ3F3NjBiaUgwU3VkZUJmcUJHakpLV0pOa0xoYy1uRWhBMFFMQWxFZE10UlFhaTFoUmYtY0lXbDlGRE9udExta3I5MlhEak1hZFAtRHlld2ZXQ1ptT0JQZ1hjUF8zcXJfY2pTZTFoTDdtZWd1bTRVTFRBTDd1NlRxNmJUd0tiRVJYMXF6cDFvTHFfYjMtMGNQdnFwVEtQNi1sYy1hN2xpNFU1REh6V2dtaXJNOG9RM3k4blNCU3I1c0cxcFdFdF8tNjNrcWNf0gHuAUFVX3lxTE1Kb0QwU2YtWTJPSUtBcnRGLWlmaXZuNkRFUWdVcERiTGxaZHQ2dG95R2VzOEo5NHhkUUtrV2tjNHVCQlVqTEdoTk1sTll5eFNfSV9lLU5ycTFmU0pnUlhoS1h1NFR0aHYxZk5UNWU3NFdoUGNmajRmVDVQSE1xSkNnMUJ2bmFzN3d4OGtQREVHbWxBNkxqbk9EUWFDOEVSWVpMTHRoUE5BeEZFNTMxMkRQd1lmaHVXOW9xZE9Wd0F4d202dE04VU5Na3YtLVFESWotT2doaTg2bE5DSHQ0enMwQ0tRdmhMVTZPUzR2b2c?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "YTD UPDATE — carried forward because no fresh update was verified"
         }
       ]
     }
@@ -214,33 +214,33 @@
     "intro": "Repeated facts are compressed so the edition highlights what each source adds beyond the common story.",
     "topics": [
       {
-        "topic": "SubscriptionsListenRequest class - Model Context Protocol",
+        "topic": "AudioContent class - Model Context Protocol",
         "status": "Cross-source coverage",
-        "common_context": "SubscriptionsListenRequest class Model Context Protocol",
+        "common_context": "AudioContent class Model Context Protocol",
         "unique_points": [
           {
             "source": "Model Context Protocol",
             "when": "28 Dec 2026",
-            "point": "SubscriptionsListenRequest class Model Context Protocol",
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNazFTWmFYVEpsNk5SNThBVUlTbC0tWEN0SDZ0SDE0dzgxa0dyR2xzZF9CaV9qR0dRSTJ1VUt6RTZ6emdIaEdOWkx0MGNFdXhCRkdiNW9rdmtienlkUlUtRkxEMlRXamdmc3AtY0RyQWxkNm45SU9ma1FhU0lqVC1zREUxNThlSnc?oc=5&hl=en-US&gl=US&ceid=US:en"
+            "point": "AudioContent class Model Context Protocol",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE04RkwxSWQxNFY3cFl5MUg4eHVRQVdCVUk2dEx6emlMT2sxU1BvZlZDU0hLdEpGMl9tRXRTSm5ZcWVTMlJGblhtTkZiNDA1THNsSkxLSkhzVUZrMGJUbGdMdGk0NHBuV3c4cS1iaUJ2Vkp2TTBh?oc=5&hl=en-US&gl=US&ceid=US:en"
           },
           {
             "source": "Model Context Protocol",
             "when": "28 Dec 2026",
-            "point": "GetSkillRequestParams class Model Context Protocol",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY1M2UU43Y2ZoNlZQZENLVWYwdmpvR3BJakhVdzJMWGxFYmRTMXBuemlBNWJyYXc5U3JwVmkwT21KTUVlTU8wZDJEM3ZvSU5wd296dzZRcEhhTUFFSm1zb1JWRl9BZnR1MHBiYS1QVEJ0V1JoYjRPeWl1b2I4b1VrX3liYUFZOHQtSlZNdlZ5OUU0cGRReHpfVw?oc=5&hl=en-US&gl=US&ceid=US:en"
+            "point": "ListRootsRequest class Model Context Protocol",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JcDRoSWV0SS11NzhuZlJxWjhndVlnbktQS1JiQ2ZqUlNXZnlKSmlLNTVQak1UT0N0T1QzaG9ESEw5OFNBaWhnU1VjRm9peWJtZjdkMjNYaHBMS1hKNVNjWmwxZTFfVTgyVEVRR0FDdFZjTkVQZUdXQTd3?oc=5&hl=en-US&gl=US&ceid=US:en"
           },
           {
             "source": "Model Context Protocol",
             "when": "28 Dec 2026",
-            "point": "ModelHint class Model Context Protocol",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kMl82SmpvcE8tdlAxZ2tjX2hIc3FBa1p4UnZrZktWMW8zNTcxbVRLVXVQTnpGNDZkNDgtUWl5bV91SzJHTWRGNmlQeXVFcTlUYjBIWWc4S1Frd3FxbWhTSDV2ejZiV0g4RU52NUVuUno?oc=5&hl=en-US&gl=US&ceid=US:en"
+            "point": "ListTasksResult class Model Context Protocol",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9UdE9tSTY0THdwRlhJVnMxRTZpU3dtT3dXT2NCbGVqRFppd01Xa1VNbVJoVG01dy1VNlNSMGV3Z3gtTzVLWHRYYmliaDRLemhLczhfYnR4ZkFDMWNScDZtZXRrb1ZSTzFvMVhYMzNZY0tLU0IxaEpfQg?oc=5&hl=en-US&gl=US&ceid=US:en"
           },
           {
             "source": "Model Context Protocol",
             "when": "28 Dec 2026",
-            "point": "ProgressNotificationParams class Model Context Protocol",
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSHhGSzFlVXZZd25oeFJqRURHNjZTbzY2RnJudFo0NGhuRXlXQTBaMnk4aWJEbXVySDIxX0MwYnlBVUVaSFFjTWJTNF9xUFJwMTFKbGxwWkxseHk2dmlzSXl0eUIzVXZFYjdQbkdaWVdOR0xIczhta0sxSVRpNjhKNWFfcEpSRVk?oc=5&hl=en-US&gl=US&ceid=US:en"
+            "point": "PaginatedResult class Model Context Protocol",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpNnJIRjNLUXVEV1I4UjBpNG9fVGs4b3RydkRmaG5YSjF6MmU4Z1VvOHpWOEZnb2xDdC1remZmeU9VcUNOQjFSM3VRRWpxaER1QXhnLTZ1ZUd2b1ZfVlRSQmlYd2pPMFU4SmpJZVJ1d0lPaVVzV1FzRA?oc=5&hl=en-US&gl=US&ceid=US:en"
           }
         ],
         "bottom_line": "The coverage overlaps on the core development, but the points above are the incremental details surfaced by each source. Treat the source-specific details as the items to verify before acting."

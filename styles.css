@@ -91,3 +91,10 @@
   .grid:has(> .story:only-child) > .story > .cover svg{width:40px;height:40px}
   .grid:has(> .story:only-child) > .story > .cover .cover-source{display:block}
 }
+
+/* In a row with photos, covers take the photo's shape so that headlines line up */
+@media(min-width:761px){
+  .grid:has(> .story:nth-child(2)):has(.story-image:not([hidden])) .cover{flex-direction:column;justify-content:center;text-align:center;gap:8px;aspect-ratio:16/9;padding:16px}
+  .grid:has(> .story:nth-child(2)):has(.story-image:not([hidden])) .cover svg{width:40px;height:40px}
+  .grid:has(> .story:nth-child(2)):has(.story-image:not([hidden])) .cover-source{display:block}
+}

@@ -109,3 +109,4 @@
 
 /* Banner under the site name. The sides are trimmed on narrow screens. */
 .banner{display:block;width:100%;height:clamp(96px,14vw,168px);object-fit:cover;margin:0 0 14px}
+.story .read-more{color:var(--accent);text-decoration:underline;text-underline-offset:2px}

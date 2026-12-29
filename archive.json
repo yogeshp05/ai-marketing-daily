@@ -3,6 +3,38 @@
  "items": [
   {
    "platform": "Google Ads",
+   "title": "Gemini Can Now Change Google Ads Budgets From Chat",
+   "source": "WeRSM",
+   "official": false,
+   "date": "2026-12-28",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NdE9qUFZwSE90QzBULXBXbmZGcU1kQWFlM2Z5MUpTQWp1bFJPdnVzRkJnM0dXUzVsTWpUeG13bFVGUi11MWtQMUJkMzlUMkNONERtTmF2V3ZjRWRKZlptR0swR3o1eGM?oc=5"
+  },
+  {
+   "platform": "Google Ads",
+   "title": "Google Ads Goat Slips Unicode Into Ad Headline",
+   "source": "Search Engine Roundtable",
+   "official": false,
+   "date": "2026-12-28",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EbXdheVlLdnlfV0trUThscVVwVV9rRldKeEQzTlQzRUJGSm5ramtoR2hzVkRYUTl6U2J2UDJ5ZnlYN0djbG5uVTNJS3pLckdyWWZJZ3JJQTl0RU9rMGxzVGdJRl9hcnphWEE?oc=5"
+  },
+  {
+   "platform": "Google Ads",
+   "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+   "source": "The Decoder",
+   "official": false,
+   "date": "2026-12-28",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVWRWaHUtRkRrdXBXcV9CUEY5c0dGVWFYZUFtUExvV2RZZzhBR1RUOG9qSlRtRkxEd1hWeGtJdkNhb09fSGFuY3Vqb3piYlpEZkRCaUtLZzhWUkRwSjhWS2NTSnB5MFA5ZDlpSDRSSEhzN29uZmZxenFYbFgzZjNXY0dTbEVLT1pnS2JEVVN3UTZ6blI4YlJXRWhDb21ia0lSWDdUMmhmNjA0dkk?oc=5"
+  },
+  {
+   "platform": "Google Ads",
+   "title": "Scrambled IP addresses now set off an alarm in Google Ads",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2026-12-28",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSXNaZXFjUUZiZGVmblpEWEwyNlVpZFkzXzhwNF90X3UzODNJdkhaak9uUlpNdW1uRFJDRzdfRVdYN2Jaa05LSEo0N0xMcVkwV1psUmRicDhHTDBreUZqcFhuVkE3LTFySGE5NHV5YTRkNDNvUDlHNVJ2OG5tNVZwcw?oc=5"
+  },
+  {
+   "platform": "Google Ads",
    "title": "Update your app SDK version for Google Ads conversion measurement",
    "source": "Google Help",
    "official": true,
@@ -283,11 +315,35 @@
   },
   {
    "platform": "Meta Ads",
+   "title": "Best AI for Meta Advertising 2026: Practical Guide for Marketers",
+   "source": "openPR.com",
+   "official": false,
+   "date": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNW80aDZhdHJuTG92MWVKZkdMdGFWenhJTlRhZ3IzZ3JvNzM1NWhpa0FuN1hHdWs4NVk4OXl5Sk5YQkhmTTRwSVZ0Uy1oeldTSUhMc0tMUkJ6c2FVUnZvX2VkOUJsdE1ZdzdaV2pnTmQ5QVJ5eTJXWlQ4VzNJTUk3WDUtSTNwMnJWVjlfbGxLUHNXMVc1VGtianZVRk9PV2kt?oc=5"
+  },
+  {
+   "platform": "Meta Ads",
+   "title": "WhatsApp could make money from brands that want users’ attention and users who want to escape ads. Here’s how",
+   "source": "Storyboard18",
+   "official": false,
+   "date": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYmkwLWllQ1BfMmVwVFhmTDhEbDNITW54ZHB3T0tlYll2SmN0blhKMm94Nmh6SU9BVVF0V0NraGtrckFQay03bXFuSmxsa3FqQklrT1BYUGp0dUJUdVZmaDVZeGRGWG5FQkhmNTRqOEYyQXlXaVhSRjVjOWszemJBd3JYdlBmZTl4d2Q2TFIwMlYxSGpmVUhOZFFWZjliUnYtLUstMWg4VUF6Z1RvN1VYONIBtgFBVV95cUxQZzJqbEtnbTNoUVJ1N3JURnBrcEhYUDFqWW0tYkRhVWFpVTV1Tjk4a0YtUU9ZUzBPcXFvMjREZHpGS19ROFlzck1CYTEtT2lBZU9EUFRkamVqdHJLZGdmclRubW9mSDNUVkpMY0NieHpMSVJYcnlpcUNjQ0NRdl9OOHVVdWdLcTN2dUZrZngxazVNX0JtSVg0ay1DMzRGQjlwWXJUTzJXRGFDWWF3ajhlYkdnZVhxZw?oc=5"
+  },
+  {
+   "platform": "Meta Ads",
    "title": "META's Advertising Growth Accelerates: Can GOOGL and AMZN Slow it?",
    "source": "TradingView",
    "official": false,
    "date": "2026-12-28",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTU9vekhHcjhBTnNRd19TVVh1SkJ4TVpzWGlYaGZVREdFQkNVV1lXQ0RzalF6MXFzSnZUT0NUb2w3TDhWand1aWRBeGJQZlJ3Y0hRUHMzeDM2V21pR0tXSlhRaUNBdlVVWGxTQzd1MGxqOWlDck93bDJwcTkwcUlkMFh1d0JlTW9mYmpwaThoODdNekpxX1BJVHNtS294MXJCSWc2cjd3clc0aEdvRndXRExHRlhPeWFacFowUQ?oc=5"
+  },
+  {
+   "platform": "Meta Ads",
+   "title": "Meta Q3 Ad Revenue Surges 26% to $63.1 Billion as AI Drives Up Ad Prices",
+   "source": "BigGo Finance",
+   "official": false,
+   "date": "2026-12-28",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWTnI4dWx5SE83OURxbFZUYUR3RjBTbXNUZlNsT09QeE0tbGFQemJRa0pQbVpBdVllZXJicEgxclpQVlFBN1poQzQzRjhlVUdseWItRTZkV2lIUjd1N1JTbVNIVjVDTTZrZDNaZGJyMm16NWlIaEE?oc=5"
   },
   {
    "platform": "Meta Ads",
@@ -440,6 +496,14 @@
    "official": false,
    "date": "2026-12-15",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa1lHMGFHd0F2UlZJM25xaDFXcm5fVGZHMFc4ejM1dVFHTlFBS29hOG56bGhEVERGRlR1MnExV2htTUxMQWJWcmdDV0lIdE8ydmRKV29fSGRPSDRmdF9UaFJ0Y2VCdGd0VGFUaDROeWVDRVZmSklpUFJ5Y09acHNWUTBRM3BFcC1CWldHTmUzS25KUVc0dDd1VmdFa3VOLW5tUTdHdmUwUkM2SVJXWXhyd3BKaEhIYTBSekcwMkloYXNEakRWWkRZS0tB?oc=5"
+  },
+  {
+   "platform": "Meta Ads",
+   "title": "Meta fined €275 million by French watchdog over online advertising practices",
+   "source": "France 24",
+   "official": false,
+   "date": "2026-12-15",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdzY1bkpaemhURjE0bjNKdlZYbk5RVlpBVThpOVRCQm83VzlxaUNDTURoVG5zQWNqSWxRcWlxQnFiREFRcVdKbUo5am53VU5uTktZRkh2OF9SWFItSFJhZE16RG8wZGotVWdySlpHUlE5YUo2MWVQNDhXWnlQZGZCYXFjc0JfLTdMR0laOU1NZWsyZEFzYS1CdUliYlhkUXVqU3lVVDYwWU5IYlFXNDkxLXpkWF8tc3l1RDk4aTNfeG9PM3c?oc=5"
   },
   {
    "platform": "Meta Ads",
@@ -635,6 +699,14 @@
   },
   {
    "platform": "Amazon Ads",
+   "title": "Amazon banned guilt-trip charity ads. Now it just limits where they run",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN3JaekdRdFd0R0dnOEZnRG5FeF9WNW1yR1JtZkV4ajQ2aWhiZEU2WFpNQnRZdE56ZWdkRF9QUHZDTlpvYXJzanBjUzlOcjJGNmdsUlh0Y3RzWFlxcVprRG1uUnpfNEl1blJiQlpxWTg2a25adnhObFVsU1ZVdVRvQmRRdG9URldseFpuMjV6RVdGZw?oc=5"
+  },
+  {
+   "platform": "Amazon Ads",
    "title": "If Amazon Ads Agent Builds Campaigns, What Should Brands Pay an Agency For?",
    "source": "DesignRush",
    "official": false,
@@ -643,11 +715,43 @@
   },
   {
    "platform": "Amazon Ads",
+   "title": "One mismatched setting freezes Amazon's automatic ad budgets",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZHUyXzlrUmRhYVJCeFdRUkEyTHZMbnhtWlhMZHpETDZNZzItVVV0Y3Y2MWxQSjV3eGd3elpZTi1ja2t0REdKd3FtbzZDdDJnY3dCbWU5MEc4bXFtRHE0aWFGcFJYWUJtN2NyTk9QNVpSamRoUV8ybzh6TUlYSEl4RGFEWQ?oc=5"
+  },
+  {
+   "platform": "Amazon Ads",
+   "title": "One sale, one ad: Amazon ranks which author campaign gets the credit",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRi14RW5yMWVkWVZ1RHozb0hOOXRrR1pIRk0xUFdCWVprM1AxeVY0WEVPS2c1RWR0TGVWSjJnNktWOWtJVUdDc3VnWVItZGxlLUlOa24xTmJXUzU2Mll1a0xVVW1YV2hOVGpUbnl1MktsY0V2Wnh6QzdSLVFPSHRjZmd6WnJzVmQzRlQ5MQ?oc=5"
+  },
+  {
+   "platform": "Amazon Ads",
    "title": "Sell Amazon ads, but don't say Amazon: the rules of its partner directory",
    "source": "PPC Land",
    "official": false,
    "date": "2026-12-29",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWWdSazNZZzNNNlVaVzEzVjdqVjl3QXhPTjRQUFU1ZDkzbVVxQzlSRExBVTZTcTRVdmJjT1lpa0F3SHR5aWlQd0xlQXNYSThoUkx4TS1lYkFSWVJKRGJPNTZ1RUw4TE1HbnM2TmtPMDMzMGt1WDlzZllRbjlmZHJBX3kyWm9SQXhIcDcxMXdJTHNRUQ?oc=5"
+  },
+  {
+   "platform": "Amazon Ads",
+   "title": "The doctor is in the audience. Amazon now has a label for it",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPalF0SWE2dmpTbThDT2NqVVRzUzZiRHAtUFUydWNIM2tNSlZHaWV0aVdsNndqMTg3Y2g5aUFrZTRMVndieDBzVHZhRi1CNE9XTDlBSldWN0haeW1iMTY0MUVJT0VtOEwyOVU2dnlfWUVacF9pZm1wX0FKbHE4eHl0M3daNA?oc=5"
+  },
+  {
+   "platform": "Amazon Ads",
+   "title": "Amazon lets software order ad studies. The measurer may be Amazon itself",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2026-12-28",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQXzkxM1VCMm1HTGIxVEhsSnNsMEpCUVNCZHJ2dXZkdDI5SVdiMENMcGN3RUJNbWR3WEFqRWhkSjJZVC0zVTRhMUl4MHFPYWtUcU1BT09SRUp5azZzNlJJQVVIdExDbHVXWEJqRzVSbTJQRmhLWXpIUVFhT1NBUTRXOVRVTDdxcGRndDRFbGh0al9aNk0?oc=5"
   },
   {
    "platform": "Amazon Ads",

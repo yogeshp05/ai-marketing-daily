@@ -41,7 +41,7 @@ const fallbackImage=(title='',section='')=>{
   '<path d="M760 430 L900 290 L1010 380 L1120 230" fill="none" stroke="#e2e8f0" stroke-width="5" opacity=".65"/>'+
   '<text x="70" y="100" font-family="Arial,sans-serif" font-size="26" letter-spacing="4" fill="#cbd5e1">'+escapeXml(label.toUpperCase())+'</text>'+
   '<text x="70" y="205" font-family="Arial,sans-serif" font-size="40" font-weight="700" fill="white">'+tspans+'</text>'+
-  '<text x="70" y="620" font-family="Arial,sans-serif" font-size="22" fill="#cbd5e1">AI MARKETING DAILY</text>'+
+  '<text x="70" y="620" font-family="Arial,sans-serif" font-size="22" fill="#cbd5e1">ADZETTE</text>'+
   '</svg>';
   return 'data:image/svg+xml;charset=UTF-8,'+encodeURIComponent(svg);
 };const topicImage=(title,section='')=>fallbackImage(title,section);
@@ -90,11 +90,11 @@ function story(s){
   const why=s.why||'';
   const use=s.use_case||'';
   const status=s.status||'';
-  return '<article class="story">'+safeImage(img,s.title,'story-image',fallbackImage(s.title,s.section||'AI Marketing'))+'<div class="meta">'+safeText(status?status+' · ':'')+safeText(s.source||'AI Marketing Daily')+' · '+safeText(s.when||'')+'</div><h4><a href="'+(s.url||'#')+'" target="_blank" rel="noopener">'+safeText(s.title||'Untitled story')+'</a></h4><p><strong>What happened:</strong> '+safeText(body)+'</p>'+(why?'<p><strong>Why it matters:</strong> '+safeText(why)+'</p>':'')+(use?'<p><strong>Practical use case:</strong> '+safeText(use)+'</p>':'')+'</article>';
+  return '<article class="story">'+safeImage(img,s.title,'story-image',fallbackImage(s.title,s.section||'AI Marketing'))+'<div class="meta">'+safeText(status?status+' · ':'')+safeText(s.source||'Adzette')+' · '+safeText(s.when||'')+'</div><h4><a href="'+(s.url||'#')+'" target="_blank" rel="noopener">'+safeText(s.title||'Untitled story')+'</a></h4><p><strong>What happened:</strong> '+safeText(body)+'</p>'+(why?'<p><strong>Why it matters:</strong> '+safeText(why)+'</p>':'')+(use?'<p><strong>Practical use case:</strong> '+safeText(use)+'</p>':'')+'</article>';
 }
 function slug(s){return s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/(^-|-$)/g,'')}
 init().catch(error=>{
-  console.error('AI Marketing Daily load error:',error);
+  console.error('Adzette load error:',error);
   document.getElementById('leadTitle').textContent='Today\'s edition is temporarily unavailable.';
   document.getElementById('leadDeck').textContent='Please refresh in a moment while the daily edition finishes publishing.';
   document.getElementById('ticker').textContent='Edition refresh in progress…';

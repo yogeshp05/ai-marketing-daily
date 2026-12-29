@@ -76,25 +76,24 @@
 .month-more{margin-top:14px}
 @media(max-width:760px){.month-group li{grid-template-columns:1fr;gap:2px}.month-title{font-size:18px}}
 
-/* Covers for stories without a source image: a slim band by default, a small tile beside a single story */
-.cover{display:flex;align-items:center;gap:12px;margin:0 0 12px;padding:10px 14px;background:var(--cover);color:#f7f4ed;box-shadow:inset 0 0 0 4px var(--cover),inset 0 0 0 5px rgba(247,244,237,.45)}
-.cover svg{width:28px;height:28px;flex:none}
-.cover-name{font-size:18px;line-height:1.1;font-weight:700;overflow-wrap:anywhere}
-.cover-source{display:none;font:10px/1.3 Arial,sans-serif;letter-spacing:.7px;text-transform:uppercase;overflow-wrap:anywhere}
-.lead-figure .cover{flex-direction:column;justify-content:center;text-align:center;aspect-ratio:16/10;padding:20px;margin:0}
-.lead-figure .cover svg{width:52px;height:52px}
-.lead-figure .cover-name{font-size:28px}
-.lead-figure .cover-source{display:block}
+/* Illustrations for stories without a source image, drawn in app.js at the same size as photos */
+.cover{position:relative;overflow:hidden;aspect-ratio:16/9;margin:0 0 12px;background:#f3ead2}
+.cover svg{position:absolute;inset:0;width:100%;height:100%}
+.cover .m{fill:var(--cover)}
+.cover .c{fill:#fbf6e8}
+.cover .r{fill:#d8342b}
+.cover .o{fill:#dd9a35}
+.cover .k{fill:#161a35}
+.cover .sh{fill:#0b0f2a;opacity:.42}
+.cover .hl{fill:#fff;opacity:.2}
+.cover .sd{fill:color-mix(in srgb,var(--cover) 45%,#0b0f2a)}
+.cover .lens{fill:#e9f0ea}
+.cover .sky1{fill:color-mix(in srgb,var(--cover) 26%,#f3ead2)}
+.cover .sky2{fill:#e8cf9d}
+.cover .ln{fill:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.cover .ln.m{stroke:var(--cover)}.cover .ln.c{stroke:#fbf6e8}.cover .ln.o{stroke:#dd9a35}.cover .ln.k{stroke:#161a35}
+.cover-label{position:absolute;left:0;bottom:0;max-width:100%;padding:4px 8px;background:#1f1d1a;color:#f7f4ed;font:10px/1.3 Arial,sans-serif;letter-spacing:.7px;text-transform:uppercase;overflow-wrap:anywhere}
+.lead-figure .cover{aspect-ratio:16/10;margin:0}
 @media(min-width:761px){
-  .grid:has(> .story:only-child) > .story:has(> .cover:not([hidden])){grid-template-columns:200px minmax(0,1fr)}
-  .grid:has(> .story:only-child) > .story > .cover{grid-column:1;grid-row:1 / span 5;flex-direction:column;justify-content:center;text-align:center;gap:8px;min-height:150px;padding:16px;margin:0}
-  .grid:has(> .story:only-child) > .story > .cover svg{width:40px;height:40px}
-  .grid:has(> .story:only-child) > .story > .cover .cover-source{display:block}
-}
-
-/* In a row with photos, covers take the photo's shape so that headlines line up */
-@media(min-width:761px){
-  .grid:has(> .story:nth-child(2)):has(.story-image:not([hidden])) .cover{flex-direction:column;justify-content:center;text-align:center;gap:8px;aspect-ratio:16/9;padding:16px}
-  .grid:has(> .story:nth-child(2)):has(.story-image:not([hidden])) .cover svg{width:40px;height:40px}
-  .grid:has(> .story:nth-child(2)):has(.story-image:not([hidden])) .cover-source{display:block}
+  .grid:has(> .story:only-child) > .story > .cover{grid-column:1;grid-row:1 / span 5;aspect-ratio:4/3;margin:0}
 }

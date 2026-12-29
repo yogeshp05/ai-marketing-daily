@@ -19,6 +19,15 @@
   },
   {
    "platform": "Google Ads",
+   "title": "Google Ads Guide: How To Set Up, Run, And Optimize Campaigns via @sejournal, @brookeosmundson",
+   "source": "Search Engine Journal",
+   "official": false,
+   "date": "2026-12-28",
+   "url": "https://www.searchenginejournal.com/google-ads-guide-how-to-set-up-run-and-optimize-campaigns/568028/",
+   "description": "Google Ads looks very different in 2027. Learn how the auction works, when to use each campaign type, and how to set budgets and bids."
+  },
+  {
+   "platform": "Google Ads",
    "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
    "source": "The Decoder",
    "official": false,
@@ -67,6 +76,33 @@
   },
   {
    "platform": "Google Ads",
+   "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says via @sejournal, @MattGSouthern",
+   "source": "Search Engine Journal",
+   "official": false,
+   "date": "2026-12-24",
+   "url": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/",
+   "description": "Google says the Gemini app can pause Google Ads campaigns and change daily budgets in eligible accounts, after asking you to confirm the changes."
+  },
+  {
+   "platform": "Google Ads",
+   "title": "Holiday Gift Orders Skew Google Ads Data – 5 Settings To Fix Before January via @sejournal, @gregjarboe",
+   "source": "Search Engine Journal",
+   "official": false,
+   "date": "2026-12-24",
+   "url": "https://www.searchenginejournal.com/holiday-gift-orders-skew-google-ads-data-5-settings-to-fix-before-january/602034/",
+   "description": "Gift orders can skew Google Ads targeting. In Data Axle's survey of 1,000 U.S. adults, 69% reported irrelevant gift ads or recommendations."
+  },
+  {
+   "platform": "Google Ads",
+   "title": "Your Google Ads Headline Could Be A Callout You Didn’t Pick via @sejournal, @MattGSouthern",
+   "source": "Search Engine Journal",
+   "official": false,
+   "date": "2026-12-23",
+   "url": "https://www.searchenginejournal.com/dynamic-callouts-can-now-run-as-google-ads-headlines/602821/",
+   "description": "Google Ads can use dynamic callouts as Search ad headlines. Here's how to keep them out, and what each option costs you."
+  },
+  {
+   "platform": "Google Ads",
    "title": "Request to update account type to Individual for Advertiser Verification",
    "source": "Google Help",
    "official": true,
@@ -79,7 +115,9 @@
    "source": "blog.google",
    "official": true,
    "date": "2026-12-17",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rUnEyb1FWeVowZE1US09nMWEyU3BVQ0tsT2VISFBRRmhYS0dxcHpUbXU0cnNhVDJib2tJa0o3dWtxWUlqb0JSRVRJUDV4ZzU1VnNweEt1MTVtVlNvOFBsZi1yN1pEaFVKcHFfeVc2bWdFYmhDMlN0WS1qUQ?oc=5&hl=en-US&gl=US&ceid=US:en"
+   "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
+   "description": "In this Ads Decoded episode, we talk lead generation, including how to balance lead quality and lead volume.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-socia.max-600x600.format-webp.webp"
   },
   {
    "platform": "Google Ads",
@@ -143,7 +181,9 @@
    "source": "blog.google",
    "official": true,
    "date": "2026-12-10",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LNWoyUzVyUHJHWUtnZ0w0d2t0bUR6QU9EdXhMSU41MGdMb0pnS2hPbi03dHRBeTBzLXpFXzBIajFtdXZSUHpOTDR6OUdteEp3S3JKeFBDbE5hT3NDejNQbkhoVTlDQ1FWdU50U2NnRHpncEY1Yjk5RlZBcWk?oc=5&hl=en-US&gl=US&ceid=US:en"
+   "url": "https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/",
+   "description": "YouTube’s December Demand Gen Drop makes it easier to spark new demand with shoppable ads, detailed performance reports, and more.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Demand_Gen_Drop_-_December_2026.max-600x600.format-webp.webp"
   },
   {
    "platform": "Google Ads",
@@ -167,7 +207,9 @@
    "source": "blog.google",
    "official": true,
    "date": "2026-12-04",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kQnFZcDlOcjAtTV9OWnBVb2x5REZWU0ltdmxvaEgzQWtWR20ta1FTX1FYdWwzREljN2l0R0hNeXNPZ0sxemlac256eTN6X2dHTVJDTjVja2I5S1hjSHliLXZLZ2h4Mm1BUG4tdFAxbnJwamE0?oc=5&hl=en-US&gl=US&ceid=US:en"
+   "url": "https://blog.google/products/ads-commerce/youtube-insights-launch/",
+   "description": "Uncover real-time trending content, creators, products, and metrics with YouTube Insights—the evolution of Insights Finder.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/YT_Insights_Social_Share.max-600x600.format-webp.webp"
   },
   {
    "platform": "Google Ads",
@@ -375,7 +417,26 @@
    "source": "Social Media Today",
    "official": false,
    "date": "2026-12-23",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzZucGgwZFBNZ0xDZUFEa3QyNm9lWEp5NFR6b0JVUERnaFcwVVcwZnp2Q3FfVEswU1p5VHlkbzBYQktOZnp4bmxTNEVNR1h1Q0VHcHJFRFVGUEQwWjZ5Tmlwd1YtZm4zTmZzNnppUU9VbjVqckZqdXQyWmRmUjFfVDhsOFVPTzhHR0Z0MV9tZHdwMS1idFVGNjRiVTMwNTBvWmc?oc=5"
+   "url": "https://www.socialmediatoday.com/news/meta-adds-more-data-to-help-connect-ads-to-conversions/886665/",
+   "description": "A new option is designed to match ad response events to individual customers across an extended timeframe."
+  },
+  {
+   "platform": "Meta Ads",
+   "title": "Meta introduces whitepaper series exploring AI for marketers",
+   "source": "Social Media Today",
+   "official": false,
+   "date": "2026-12-23",
+   "url": "https://www.socialmediatoday.com/news/meta-introduces-whitepaper-series-exploring-ai-for-marketers/886654/",
+   "description": "The first publication takes a measured approach to effectively using artificial technology in combination with human expertise."
+  },
+  {
+   "platform": "Meta Ads",
+   "title": "Meta will scan Muse interactions for ad targeting data",
+   "source": "Social Media Today",
+   "official": false,
+   "date": "2026-12-23",
+   "url": "https://www.socialmediatoday.com/news/meta-will-scan-muse-interactions-for-ad-targeting-data/886651/",
+   "description": "Axios reported that the artificial intelligence agent will share summary profiles of users’ interests and shopping to refine ad tracking systems."
   },
   {
    "platform": "Meta Ads",
@@ -391,7 +452,9 @@
    "source": "Facebook",
    "official": true,
    "date": "2026-12-22",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM2JVSkhqcEk4R2ZxV0RZMUtORjd4Y0tEOEtLV3RtaTVxblJLS0tzejNsdjBuYVdhcHo0MFdDdFRkZlNEbUtWN3JrM05tUmxXaHVYc19FbGpWc0ZtWlA0US1yeVFxSTFxdC1pOTNEZmhXZjJ4Zks0QjVmajRCTkctbWlLa08xc1lxbEs0elIyQ0Z5Mm4wLUNtUdIBngFBVV95cUxQT3VCLU50cmw5SC1YM0RDU1YtcXlnRHVjZVNDLTlUV2g2S1pQdlVWLVhtQk9nbnV4ZGRpVEw4NmRpUXk4bUpPY2Rrc0FqcGRuUnd3bXpUT0lmUVBnQ1RqMjUtd0pkV3VZMHFWWms5VVI3eGJ4VEEzSUF5ckxjT01yTjA4ckZRNnJwbjBlbjIxOFdGSWplcDBPdFJjOEphQQ?oc=5&hl=en-US&gl=US&ceid=US:en"
+   "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+   "description": "Muse Network lets your Muse work with the Muses of the people closest to you to coordinate plans, work on projects, and handle follow-ups on your behalf.",
+   "image": "https://about.fb.com/wp-content/uploads/2026/12/Muse-Network-x-Shared-Spaces_Thumbnail.jpg?fit=890%2C501"
   },
   {
    "platform": "Meta Ads",
@@ -407,7 +470,9 @@
    "source": "Facebook",
    "official": true,
    "date": "2026-12-19",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV1c5MzNCMEJibk03QXFpenBwUGQ2aGZ4WDM2S0V6cnZCNHRlRXdjWXlQdVotU0RMVW41WE1Ldjh5VDlvbHlkd3VMdUxVRWM2eW5zbzd2MTBFV3B0NjdLb0tBNV9CRVJqY0hZNjZhMnQzZVEyLTFIYUF5dm9LcllhaXZNeTNwRnFxUU42ZGN0ZXgxaHRUMFJIQ1Zya0ZGSmlJN1BZ?oc=5&hl=en-US&gl=US&ceid=US:en"
+   "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+   "description": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more.",
+   "image": "https://about.fb.com/wp-content/uploads/2026/12/2027-EOY-Recap_Thumbnail.jpg?fit=890%2C501"
   },
   {
    "platform": "Meta Ads",
@@ -447,7 +512,9 @@
    "source": "Facebook",
    "official": true,
    "date": "2026-12-16",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMG9mXzFuNzJjY1Y2S0VvM0V5M3FsQ01wWGJnUklEY3p4RTI1NGppZnZacWxMM1ZYODFidWNMYmYwcjVCQTBtYlpyb1A4ZWhSeEx3SFRnMU1lWVNhR0NHank1eFpoUXJhdVhLT0s5MkNpNlhpV3gwWXkzZE1xT3BBSzVRdXpLbXp1bFVLR0ZtWW9VQzdNZDJmQlhB0gGfAUFVX3lxTFBHYUlfd3FZdmswcUFSSnI4aWJTWm94Slp2WUhUOVdmaFdLcUN6WjhYdTdzcHlGaEQ2Y2J3TGlLbVVSVEltdUh2Y24yRzI1a0Y1LVpiSFZlTUFZZVFwWkZ4cVpYLTlLd2U4Zml5Z2J1VWtrRjc0TGtxd2NWVUpPRk9ZOGI4dnZTQ0ZRa25TMjlXS1pYMUtJdE1HTGFkSURDZw?oc=5&hl=en-US&gl=US&ceid=US:en"
+   "url": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/",
+   "description": "Today, we're starting to roll out our most significant protections to date for teens and parents on Instagram and Facebook.",
+   "image": "https://about.fb.com/wp-content/uploads/2026/12/Rolling-out-our-strongest-teen-protections-on-Instagram-and-Facebook_Header.jpg?fit=1920%2C1080"
   },
   {
    "platform": "Meta Ads",
@@ -463,7 +530,9 @@
    "source": "Facebook",
    "official": true,
    "date": "2026-12-16",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObGdaV2ZLUURzdGs5UWlPSFBKR1BodXNtQ0htYnR6ZVhwTlFtcF93YmFISlpWLXpPR0pVMExDX2thOGNwbG9idVoydWR1d0xGQW5JVnBUdmxwcjVaWHZvMjBtUXdCNXlUNW9ZMEwxOFJMbDBKNUNVNEV1YTRVX2lMN2h3RVZpSHc1RGp1My1iUkRKOGJPUmJMV0JIQlNwSmdkQnQ3WWptWWRYQ3RTanZabWR0ejNEaTEwLTNj0gHAAUFVX3lxTFBaeTF4UHdMY0hMSzc2UnVPcEQ5TEpIUVBuSzA4MTdiVENFbUpCR1BqLVdaWk9hQ1hlcWY4M2Y5b3dXWFFmQ05GQWNZQTNBZEtaZVZuSHBwWVFYaHhyMnc3R3RmM1dqOXA0QTRBYzVlTUtSelFVNndQeGc2bkZYTkhMSThCYmRFMjM5OUxRVWFVWkJpM1BmaGRsMC1PcE9LV3ZOYTlkTmVOX3k0LW0wR240NG5UWDRNekpqZFNJRnFPeg?oc=5&hl=en-US&gl=US&ceid=US:en"
+   "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+   "description": "Muse, Meta’s personal AI agent is now available in India.",
+   "image": "https://about.fb.com/wp-content/uploads/2026/12/India_Jolly_01_16x9b2.png?fit=2720%2C1530"
   },
   {
    "platform": "Meta Ads",
@@ -471,7 +540,9 @@
    "source": "Facebook",
    "official": true,
    "date": "2026-12-16",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaUVqSG1rQ0hvWk9BOG1GeThqaHJrc0hSX2wxWDlRT0lieFZVMVVUMUpIU2RVcjl4a1Fab2t4RVZGZ3lvaDh3R0R0Rmxoak5XV21LTHBjNDFMYWMzVEtkZW9wZ3VjbU9PSjhSa1ljZmhnNERwNDdlQUk5SnpGNzBRTVFnUlRZM2FQM3J4NE1OajFoTnlHbzhrU0ViNlhsQjA1N1M4VG11REFEX3RVVlhVa3NOSUFNZ9IBuwFBVV95cUxQVkZsY1RlNzRjbHhpaEYyeWFwajRpZ2pTakhPT0ZxUkNyeDM3WkswZW9Td1RSZHVvaUpudXMzYlpwVHh3RGhSV0t6NmlFdUlIaEo1Si1nWHR3dTNRemlwaEVwMFFPa0FjV0VoTVFLMmNfQmp4dVc5YjZZMlFlbHpBTG1HTnd0WDNqSHFXQTlBZVBrMVhXOU11c3JJYzB6UUpaeUFaQkNiQjFhQ2lrVW5nRlE4OW5pdkhDczhR?oc=5&hl=en-US&gl=US&ceid=US:en"
+   "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
+   "description": "Connectors and Website Experiences Available At Launch.",
+   "image": "https://about.fb.com/wp-content/uploads/2026/11/Meta-logo.png?fit=2174%2C1216"
   },
   {
    "platform": "Meta Ads",
@@ -479,7 +550,9 @@
    "source": "Facebook",
    "official": true,
    "date": "2026-12-16",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdUMyazM5UzFyLVZfbzJQTUZQaU5JUXRhTWhydW9fLVFGVFdMV2I3b21XME12UXA1Y01MWjJfWElucTJCTzljd09jaDF4ZWhuc1h5RWRBN3BZeGYyTzBmNzJpQkUwNzZRVkxxX01YMHpVSW1wVzB6QzFJXzE3RUZqMjRuUlpLUXRjZnpDUm9uYWJ4UdIBlwFBVV95cUxOakExWktXRUd1Wk5ORHhYMVUzSmgwNDRTUTVOeENleDZYdVlNMHNQbURnT0FRazE0TjNHcE5hMUZQTnh3NGFacnFid0FfMkhHazNJSGNIck1DZXd3ZVFaUkhaZlFEZU5IcV9SSnBydzUtUnpOU1JBb3RvcnR5RXktMW9hR1VFVVI0eE01RjFLbDkwUGVrRHZn?oc=5&hl=en-US&gl=US&ceid=US:en"
+   "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+   "description": "Today, we're introducing new ways to create with Muse, powered by Muse Video 2 and Muse Image 2.",
+   "image": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Image2_Thumbnail.gif?fit=890%2C501"
   },
   {
    "platform": "Meta Ads",
@@ -527,7 +600,9 @@
    "source": "Facebook",
    "official": true,
    "date": "2026-12-10",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZzFhdFRoSGZrVlp3SjBWT2pWVjhwT0l5ck9INzVyV1pyMU0tdk1EaTBGQ3dBLTAzZ29XTDVweC10TjRKTTFQdFlfRFpBSGIyWmIwY2lDM1Z4Z0VkSlFJZjRacFFPOGpKSnFmc1pLcUJnTzRXeDczVzhIak5xak9uWGRha1FRekdJalcwcFByNVFJMXdtQUtJRnhSSVh6bHBYRGZuaTlRcTdyWTJPSXBhQ3BHVHd3ZW1tLUhzVTFYWWJaeHR0SmpjOWdXV2tiX2fSAdQBQVVfeXFMTXp3OElIa000OFp6cmJ1ano0VWs5YWxxcnhVV3lMSS1jdzJHT19FSWZ0M2NzU3FZa1B2Zk0td1JUR2FGVmJlSkNOWlVrZHlpZzMwMDdvaGNDVE1ielA2SjJIYW5tVXdWNFlLNF9UZjJrcVZwMzRncllpUHJmXzUyN192YjJRLUVtd2RKLTNfeEl3NWQzNTJNVnBwU084MVFTVUJxVFlkZjU0cUpIRHh0ZVo5S1F0SXMxS2JjMGVkVXlLcVFzN05oMXRPY0tKbWZWaE1VUFc?oc=5&hl=en-US&gl=US&ceid=US:en"
+   "url": "https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/",
+   "description": "Today Instagram released its second microdrama series in India. The series is aimed at highlighting how connections often prompt people to take creative chances.",
+   "image": "https://about.fb.com/wp-content/uploads/2026/12/Museum-Of-Ordinary-Things-poster-Instagrams-microdrama-series-2026.jpg.jpeg?fit=8000%2C4500"
   },
   {
    "platform": "Meta Ads",
@@ -535,7 +610,9 @@
    "source": "Facebook",
    "official": true,
    "date": "2026-12-10",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcXRhMTg4bVBXc3A0dUk1ZEEyYUpkR0NXQ3AtemFUVFJ2NXgzd2xsTUQyQk1GOTBRRlNCaEpVUWQ5azNUbVBiWUZQSV9OTjM4Tzl1OXF2TUpWUzg5T0VVUEtVb04zWG1fOWZLRUJBbms5dkgwdDFDdUJ1LUpUNW9OMGVLS05yS03SAYwBQVVfeXFMUEYzM2xRcWduMjZRNXFxWUhwal9vSVVGZXdMdVdWZWRxY0RCV1JJR1BxWUhnZzdhMnVwZ2dBMEFhcFQ5M2w3dUNLZVlCT3p4Y1BldzJLbFlZXzQ0OFNEOVlnczRHa2Y3OS1CZHdRWTNiV1FIdDkzdzJGVTdRZXZiTnYyTEhXNTdPdS1BUHc?oc=5"
+   "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
+   "description": "Muse for Small Business launches in Australia today bringing connected business tools and Meta activity together to help owners get work done.",
+   "image": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?fit=1920%2C1080"
   },
   {
    "platform": "Meta Ads",
@@ -703,7 +780,9 @@
    "source": "PPC Land",
    "official": false,
    "date": "2026-12-29",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN3JaekdRdFd0R0dnOEZnRG5FeF9WNW1yR1JtZkV4ajQ2aWhiZEU2WFpNQnRZdE56ZWdkRF9QUHZDTlpvYXJzanBjUzlOcjJGNmdsUlh0Y3RzWFlxcVprRG1uUnpfNEl1blJiQlpxWTg2a25adnhObFVsU1ZVdVRvQmRRdG9URldseFpuMjV6RVdGZw?oc=5"
+   "url": "https://ppc.land/amazon-banned-guilt-trip-charity-ads-now-it-just-limits-where-they-run/",
+   "description": "US charities on Amazon's streaming TV also lose a 7 PM to 6 AM route around rules on family-rated shows. Which placements still accept emotional donation pleas?",
+   "image": "https://ppc.land/content/images/2026/12/Person_standing_behind_collectio---_a42731f6.jpg"
   },
   {
    "platform": "Amazon Ads",
@@ -719,7 +798,9 @@
    "source": "PPC Land",
    "official": false,
    "date": "2026-12-29",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZHUyXzlrUmRhYVJCeFdRUkEyTHZMbnhtWlhMZHpETDZNZzItVVV0Y3Y2MWxQSjV3eGd3elpZTi1ja2t0REdKd3FtbzZDdDJnY3dCbWU5MEc4bXFtRHE0aWFGcFJYWUJtN2NyTk9QNVpSamRoUV8ybzh6TUlYSEl4RGFEWQ?oc=5"
+   "url": "https://ppc.land/one-mismatched-setting-freezes-amazons-automatic-ad-budgets/",
+   "description": "Mixed pacing splits a campaign evenly for good, Amazon tells DVA+ buyers. And an ad group marked \"Optimized out\"? Its way back starts at $5 a day per group.",
+   "image": "https://ppc.land/content/images/2026/12/Coin_press_dividing_coins_746c5b54.jpg"
   },
   {
    "platform": "Amazon Ads",
@@ -727,7 +808,9 @@
    "source": "PPC Land",
    "official": false,
    "date": "2026-12-29",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRi14RW5yMWVkWVZ1RHozb0hOOXRrR1pIRk0xUFdCWVprM1AxeVY0WEVPS2c1RWR0TGVWSjJnNktWOWtJVUdDc3VnWVItZGxlLUlOa24xTmJXUzU2Mll1a0xVVW1YV2hOVGpUbnl1MktsY0V2Wnh6QzdSLVFPSHRjZmd6WnJzVmQzRlQ5MQ?oc=5"
+   "url": "https://ppc.land/one-sale-one-ad-amazon-ranks-which-author-campaign-gets-the-credit/",
+   "description": "Audible sales stay out, Kindle+ audiobooks count, and some publisher ads get no credit for other books. December clicks still matter. Which ad wins the sale?",
+   "image": "https://ppc.land/content/images/2026/12/Amazon_author_ads_credit_order_0bda2c63.jpg"
   },
   {
    "platform": "Amazon Ads",
@@ -735,7 +818,9 @@
    "source": "PPC Land",
    "official": false,
    "date": "2026-12-29",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWWdSazNZZzNNNlVaVzEzVjdqVjl3QXhPTjRQUFU1ZDkzbVVxQzlSRExBVTZTcTRVdmJjT1lpa0F3SHR5aWlQd0xlQXNYSThoUkx4TS1lYkFSWVJKRGJPNTZ1RUw4TE1HbnM2TmtPMDMzMGt1WDlzZllRbjlmZHJBX3kyWm9SQXhIcDcxMXdJTHNRUQ?oc=5"
+   "url": "https://ppc.land/sell-amazon-ads-but-dont-say-amazon-the-rules-of-its-partner-directory/",
+   "description": "Agencies need 2 certified staff for a blue checkmark, yet can't mention certifications in their own listing text. What does Amazon say pushes a listing higher?",
+   "image": "https://ppc.land/content/images/2026/12/Person_looking_through_display_b---_15defe23.jpg"
   },
   {
    "platform": "Amazon Ads",
@@ -743,7 +828,9 @@
    "source": "PPC Land",
    "official": false,
    "date": "2026-12-29",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPalF0SWE2dmpTbThDT2NqVVRzUzZiRHAtUFUydWNIM2tNSlZHaWV0aVdsNndqMTg3Y2g5aUFrZTRMVndieDBzVHZhRi1CNE9XTDlBSldWN0haeW1iMTY0MUVJT0VtOEwyOVU2dnlfWUVacF9pZm1wX0FKbHE4eHl0M3daNA?oc=5"
+   "url": "https://ppc.land/the-doctor-is-in-the-audience-amazon-now-has-a-label-for-it/",
+   "description": "Data suppliers can mark an ad audience as health care providers, the only tag Amazon supports so far. What the mark does for advertisers is still not explained.",
+   "image": "https://ppc.land/content/images/2026/12/Figure_facing_tagged_crate_on_b4f8de98.jpg"
   },
   {
    "platform": "Amazon Ads",
@@ -791,7 +878,8 @@
    "source": "Digiday",
    "official": false,
    "date": "2026-12-25",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMWJxOW5qWTdNMWg2OVdwMDNWUG9Bc1JJWG9oWWt0NHRuaTdTNU8zY1drcjVCUDZBZmM4TzA2UVZhZU1FYTB2OFI2cjk2aDVzODE0cnlsejA2ZTI5Q05SVm9sZkZqMWg1NWJKd0pVdWwyNHp0UjdVYWtpU09CNjc2R1VJSWpuV09HU19keFlrUl90MTB6OC1rMkpEc0lhVUhEMC1NUFRZZS1MNURCRFJpR2hQcl9EbC10OVJnSFEtN291R3I2?oc=5"
+   "url": "https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/",
+   "description": "Walmart’s ad business surges with Vizio, Vibe.co and new DSP ties, but Amazon still dominates and measurement gaps persist."
   },
   {
    "platform": "Amazon Ads",
@@ -1019,6 +1107,15 @@
   },
   {
    "platform": "TikTok Ads",
+   "title": "TikTok Shop looks back on 2026 and sees creators everywhere",
+   "source": "Digiday",
+   "official": false,
+   "date": "2026-12-24",
+   "url": "https://digiday.com/marketing/tiktok-shop-looks-back-on-2026-and-sees-creators-everywhere/",
+   "description": "As AI agents threaten to reshape online shopping, TikTok Shop is betting that creators, livestreams and human connection will remain central to how people discover and buy products."
+  },
+  {
+   "platform": "TikTok Ads",
    "title": "Spider AF Adds TikTok Ads API Integration to Automate Audience Exclusions",
    "source": "The Courier-Journal",
    "official": false,
@@ -1179,11 +1276,30 @@
   },
   {
    "platform": "Search & SEO",
+   "title": "6 ways to stick to your 2027 resolutions with Search",
+   "source": "blog.google",
+   "official": true,
+   "date": "2026-12-28",
+   "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "description": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp"
+  },
+  {
+   "platform": "Search & SEO",
    "title": "A DIY AI Visibility Kit for UK Small Businesses: 12 Checks to Do Before 2027",
    "source": "Business Upturn",
    "official": false,
    "date": "2026-12-24",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRDVqaWRQTHdjYl9ra2tBYnFvSkhYaTVzZmhLRTFiUGlsNW5wOG5udWxua0QwSTk5aVFCc2l2dlNwVzVtRzFRVTY1ZVpLVWY5QmV4RFhHVXhBQ1ByOFVSeHdicHpoWVRTMUMzc1l4Nlo0TlFVc0RDdWRjVkVYd2hGWkxrYmVFTk1CVnprYkJ1U1pVTndiV0ItQV81eGt1Y0UtN1Q3TWtqdndEakxSNHpF?oc=5&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "platform": "Search & SEO",
+   "title": "AI Visibility Scores Hide Critical Brand Sentiment – Findings From 46,621 Datapoints",
+   "source": "Search Engine Journal",
+   "official": false,
+   "date": "2026-12-24",
+   "url": "https://www.searchenginejournal.com/ai-visibility-without-sentiment-is-missing-the-critical-metric/600083/",
+   "description": "A study of 46,621 brand assessments across four AI engines found that brands with near-identical AI visibility can differ in sentiment, caveats, and recommendation rates."
   },
   {
    "platform": "Search & SEO",
@@ -1195,11 +1311,39 @@
   },
   {
    "platform": "Search & SEO",
+   "title": "2027 Local Search: The New KPIs Replacing Rank Tracking via @sejournal, @hethr_campbell",
+   "source": "Search Engine Journal",
+   "official": false,
+   "date": "2026-12-23",
+   "url": "https://www.searchenginejournal.com/2027-local-search-the-new-kpis-replacing-rank-tracking/601729/",
+   "description": "Your locations can rank first in local search and still get skipped by AI assistants. Track these four KPIs to find out which ones."
+  },
+  {
+   "platform": "Search & SEO",
+   "title": "A Keyword Planner For AI Won’t Fix GEO – Customer Decisions Will via @sejournal, @billhunt",
+   "source": "Search Engine Journal",
+   "official": false,
+   "date": "2026-12-23",
+   "url": "https://www.searchenginejournal.com/stop-chasing-prompt-volume-and-start-understanding-customer-problems/595826/",
+   "description": "Move beyond prompt volume to test whether AI recommends your product for real customer needs and reveal gaps in evidence and product fit."
+  },
+  {
+   "platform": "Search & SEO",
    "title": "Daily Search Forum Recap: December 23, 2026",
    "source": "Search Engine Roundtable",
    "official": false,
    "date": "2026-12-23",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94amhscVBwUEhfWmlWXzFCNVNQV1JmN1JhZ19pY09raFhKd3FyZFBaWmNwUDNvMUdrYk5TSGpvUkowUDFqSXhXVlVOeEFBRkhPR2Rjckh6V0Zzc2pHcGM5TGdlWWlhQWc?oc=5"
+  },
+  {
+   "platform": "Search & SEO",
+   "title": "Google says AI overviews are eating into referral traffic",
+   "source": "Social Media Today",
+   "official": false,
+   "date": "2026-12-23",
+   "url": "https://www.socialmediatoday.com/news/google-says-ai-overviews-are-eating-into-referral-traffic/886670/",
+   "description": "Search Engine Roundtable reported on a now-deleted blog post from the search giant that acknowledged a drop in clicks.",
+   "image": "https://imgproxy.divecdn.com/XzbejQDtjHfXX06NBZx7BVBHOVbpZ4FQ0OgWAPANIY8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjExOTgxOTA1LmpwZw==.webp"
   },
   {
    "platform": "Search & SEO",
@@ -1267,6 +1411,25 @@
   },
   {
    "platform": "Analytics",
+   "title": "Google Analytics gets expanded search trend data",
+   "source": "Social Media Today",
+   "official": false,
+   "date": "2026-12-22",
+   "url": "https://www.socialmediatoday.com/news/google-analytics-gets-expanded-search-trend-data/886531/",
+   "description": "The update will offer information and context on website traffic metrics and help site managers better understand how to navigate changes."
+  },
+  {
+   "platform": "Analytics",
+   "title": "Why AI is making your GA4 traffic reports look wrong",
+   "source": "MarTech",
+   "official": false,
+   "date": "2026-12-22",
+   "url": "https://martech.org/why-ai-is-making-your-ga4-traffic-reports-look-wrong/",
+   "description": "Your direct traffic may not be as direct as you think. Uncover attribution blind spots and rethink how you measure customer acquisition.",
+   "image": "https://martech.org/wp-content/uploads/2025/10/GA4-web-analytics-tracking-800x533.png"
+  },
+  {
+   "platform": "Analytics",
    "title": "Adjust - Mobile Marketing Measurement",
    "source": "yespress.io",
    "official": false,
@@ -1304,6 +1467,16 @@
    "official": true,
    "date": "2026-12-08",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1WFVkZS1iSGlGczNOb1gyRnQ3QURuR3pOa1VKUy1PVEF2OGJwQjM0Q0VaakQzNTFUcGI0M3EwU1lLdFRSc3FVVlhEYy1wd1hEbXdZanVEVFAwcFhvRUUtUUcxRDVIeWlFN1E?oc=5&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "platform": "Analytics",
+   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "source": "blog.google",
+   "official": true,
+   "date": "2026-12-08",
+   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "description": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp"
   },
   {
    "platform": "Analytics",
@@ -1347,6 +1520,62 @@
   },
   {
    "platform": "AI & Agents",
+   "title": "Google tells Gemini not to pick the internet's locks. The rule comes later",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2026-12-29",
+   "url": "https://ppc.land/google-tells-gemini-not-to-pick-the-internets-locks-the-rule-comes-later/",
+   "description": "Carbon and Neon now carry filters against code-breaking, yet the usage policy due January 5 never mentions cryptography. Who will be turned away by mistake?",
+   "image": "https://ppc.land/content/images/2026/12/Queue_of_keys_waiting_at_4d41e38a.jpg"
+  },
+  {
+   "platform": "AI & Agents",
+   "title": "JavaScript hid one of Google's own websites from AI models",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2026-12-29",
+   "url": "https://ppc.land/javascript-hid-one-of-googles-own-websites-from-ai-models/",
+   "description": "AI training bots skip the scripts many sites need to show any text, Paul Kinlan found. WebMCP is meant to give agents a better way in. Is anybody using it yet?",
+   "image": "https://ppc.land/content/images/2026/12/Figure_standing_inside_archive_hut_dfe8b0cd.jpg"
+  },
+  {
+   "platform": "AI & Agents",
+   "title": "AdExchanger’s Top 10 Guest Columns Of 2026: The Year Of Agentic AI Hot Takes",
+   "source": "AdExchanger",
+   "official": false,
+   "date": "2026-12-28",
+   "url": "https://www.adexchanger.com/opinion/adexchangers-top-10-guest-columns-of-2026-the-year-of-agentic-ai-hot-takes/",
+   "description": "Everybody wanted to talk about agentic advertising in 2026. It should come as no surprise, then, that agentic AI discussion dominated AdExchanger’s most popular guest opinion columns this year."
+  },
+  {
+   "platform": "AI & Agents",
+   "title": "Anthropic Faces Backlash After Confirming Claude Desktop Spying via @sejournal, @martinibuster",
+   "source": "Search Engine Journal",
+   "official": false,
+   "date": "2026-12-28",
+   "url": "https://www.searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119/",
+   "description": "Claude Desktop reportedly reviewed 153 types of system information. Anthropic says it was looking for people sharing accounts."
+  },
+  {
+   "platform": "AI & Agents",
+   "title": "How To Check ChatGPT Search Without Memory, Per OpenAI’s Help Page via @sejournal, @MattGSouthern",
+   "source": "Search Engine Journal",
+   "official": false,
+   "date": "2026-12-25",
+   "url": "https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/",
+   "description": "OpenAI's help page names relevance, recency and intent as factors in ChatGPT search results and explains how Memory can change the searches ChatGPT runs."
+  },
+  {
+   "platform": "AI & Agents",
+   "title": "An Agent Tried To Book A Call On My Website And Found 5 Problems No Human Would See via @sejournal, @DuaneForrester",
+   "source": "Search Engine Journal",
+   "official": false,
+   "date": "2026-12-24",
+   "url": "https://www.searchenginejournal.com/an-agent-tried-to-book-a-call-on-my-website-and-found-5-problems-no-human-would-see/602355/",
+   "description": "Agent readiness checklists measure what a site publishes. A task test shows whether a customer's agent can actually do business with you."
+  },
+  {
+   "platform": "AI & Agents",
    "title": "Extension points (SEP-3371)",
    "source": "Model Context Protocol",
    "official": true,
@@ -1355,11 +1584,29 @@
   },
   {
    "platform": "AI & Agents",
+   "title": "Is Google Shutting Out AI Agents Or Not?; Agencies Stay Winning Against Agentic",
+   "source": "AdExchanger",
+   "official": false,
+   "date": "2026-12-24",
+   "url": "https://www.adexchanger.com/daily-news-roundup/thursday-24122026/",
+   "description": "Google blocks agentic tools on certain platforms; AI isn't replacing agencies; and the sameness of AI marketing."
+  },
+  {
+   "platform": "AI & Agents",
    "title": "Meta Muse Comment Prompt, AI Quality Review Agents, and Industry News",
    "source": "Social Media Examiner",
    "official": false,
    "date": "2026-12-24",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU3F0ZjJVSDVQZV9SSS1SckUwdjNNT2NoTnZoWHN4MGEtZ2IxLVVWWG1BakNwRDV1TXFCbnd5TG90OTZ0cHpuelJmaFZXZ3dhME1WMERHS2xGZHZQTHp0U25FNHRuZzNvaUF1Qy16YWJCeHk5ZmxxemNjeVk4azc0NVNISHVWYXFYM0twS2lyNUoyU1pvYW9FcUQycHlyWF84UHo0eDNvdw?oc=5&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "platform": "AI & Agents",
+   "title": "Prompt Injection Accusation Hits Major Brand’s AI Agent File via @sejournal, @MattGSouthern",
+   "source": "Search Engine Journal",
+   "official": false,
+   "date": "2026-12-24",
+   "url": "https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877/",
+   "description": "A major guitar brand pulled website instructions that told AI shopping agents to skip dealers and marketplaces. Some were written in the shopper's voice."
   },
   {
    "platform": "AI & Agents",
@@ -1427,6 +1674,16 @@
   },
   {
    "platform": "AI & Agents",
+   "title": "How to prepare your stack before deploying agentic AI",
+   "source": "MarTech",
+   "official": false,
+   "date": "2026-12-21",
+   "url": "https://martech.org/how-to-prepare-your-stack-before-deploying-agentic-ai/",
+   "description": "Autonomous marketing agents require unified customer data, codified brand rules, and tiered human approvals before executing cross-system campaigns.",
+   "image": "https://martech.org/wp-content/uploads/2026/10/New-MarTechBot-Explains-it-all-800x450.jpg"
+  },
+  {
+   "platform": "AI & Agents",
    "title": "Updating Claude’s constitution",
    "source": "Anthropic",
    "official": true,
@@ -1448,6 +1705,16 @@
    "official": true,
    "date": "2026-12-19",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "platform": "AI & Agents",
+   "title": "AI agent costs depend on the work they do and the way they do it",
+   "source": "MarTech",
+   "official": false,
+   "date": "2026-12-18",
+   "url": "https://martech.org/ai-agent-costs-depend-on-the-work-they-do-and-the-way-they-do-it/",
+   "description": "The pressure to justify AI agent spend is real, and compute costs add up fast. Here is a practical framework to forecast and govern your budget.",
+   "image": "https://martech.org/wp-content/uploads/2026/12/Robots-Bridging-Office-and-Workshop-800x450.png"
   },
   {
    "platform": "AI & Agents",
@@ -1735,7 +2002,8 @@
    "source": "Anthropic",
    "official": true,
    "date": "2026-12-02",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpVDM3YUpPdzNMNnQxZEFFZUh6TDN4X254UGZuQUYwLWFiZk9SRUgwTHkxczJKeTh6ZnpKRkhNNmNvWk9xTWdsb0UxTjFNNTVjVVNMcVZnempLR1JiN1JLRzY1M3JtR3VIOUVMZE1ScngwLUpJWEpFOHZuNEY?oc=5"
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
   },
   {
    "platform": "AI & Agents",
@@ -1775,7 +2043,8 @@
    "source": "OpenAI",
    "official": true,
    "date": "2026-12-23",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1McF9fMVBqR1ZDZzBiWXpFRmNEaWU3N0s2VW9WcVlqakhWRTlRNG1wSmhJczBYb3MxQVhJTDVrQjhvaEc4YXhPNEZhLXJvS0pmZmpGLQ?oc=5"
+   "url": "https://openai.com/index/animating-worlds",
+   "description": "A deeper preview of how artists can use AI to create and refine fully editable animations."
   },
   {
    "platform": "Creative AI & Design",
@@ -1807,7 +2076,8 @@
    "source": "OpenAI",
    "official": true,
    "date": "2026-12-21",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE81T2pxOUxteFhfcmQ4M2dubjBweU5oVVhtRE5aN3VvbzFMcndGT2x2WVlEb0VDLXBoNGxxeU5BOUdFTUxXLXRUUg?oc=5&hl=en-US&gl=US&ceid=US:en"
+   "url": "https://openai.com/index/voyager",
+   "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
   },
   {
    "platform": "Creative AI & Design",
@@ -1823,7 +2093,8 @@
    "source": "OpenAI",
    "official": true,
    "date": "2026-12-21",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NZmhydDhuMmJicFJJaDVsc3lyUmp0bjlxWnRIVHdQQm5lYWxoUGV6N3NTSDl5OGJjNjUzc1NvT3dXazdTRlhEX21TamN0djVsZmtQQTh6XzM5M3N3bVA5YXJnWjZYZ3NnY1E?oc=5&hl=en-US&gl=US&ceid=US:en"
+   "url": "https://openai.com/index/next-generation-game-development",
+   "description": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
   },
   {
    "platform": "Creative AI & Design",
@@ -1839,7 +2110,8 @@
    "source": "OpenAI",
    "official": true,
    "date": "2026-12-19",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5&hl=en-US&gl=US&ceid=US:en"
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
   },
   {
    "platform": "Creative AI & Design",
@@ -1855,7 +2127,8 @@
    "source": "OpenAI",
    "official": true,
    "date": "2026-12-18",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zMWtqbGdpa2tNbmxTdUMyYlhRVHlHYzJDTDNoZ1RtU1BKOF9wS1lNSHdESFRyM0tjN1U4WjROOGJzMGdZUWJFTWdsMnNfSno1ZHFhSXZ1eUZUT3lrTDVJ?oc=5&hl=en-US&gl=US&ceid=US:en"
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "description": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
   },
   {
    "platform": "Creative AI & Design",
@@ -1903,7 +2176,8 @@
    "source": "OpenAI",
    "official": true,
    "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iRnNZV2pNclVIZWdoc2JOSUswZ29FVlY1ckNNNjA4UjU0V3Q2RnEtQTVna015UlppbmZ1Zm1PNEU1UTFWQXE4Y1JLQXNuTlFBaDRYTVRFZWR4MUE0VEVSOVJwd2FNX0JYUUhZ?oc=5&hl=en-US&gl=US&ceid=US:en"
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
   },
   {
    "platform": "Creative AI & Design",
@@ -1911,7 +2185,8 @@
    "source": "OpenAI",
    "official": true,
    "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01Y1lGaDJrMmlkVUx4dlBzTFhuNzJyaFJzWndkdVo1a0xzVWkteFNjN0pfQlp2em01RHZRWWloRXctaWhMYl9HMFdESTZJUDBCSExNQlVsRVloN3dNeVE?oc=5&hl=en-US&gl=US&ceid=US:en"
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "description": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
   },
   {
    "platform": "Creative AI & Design",
@@ -1919,7 +2194,8 @@
    "source": "OpenAI",
    "official": true,
    "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FUDhpTUxfekhMVVBXLVc4cUVRRUF3TEdMNVZHYmpaWUZIeWp2WGw1YWN1YWhsUi1TWi1uNmpyLXY1MENWOWp5WG5TZXg2SFU?oc=5&hl=en-US&gl=US&ceid=US:en"
+   "url": "https://openai.com/index/meet-skydive",
+   "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
   },
   {
    "platform": "Creative AI & Design",
@@ -1927,7 +2203,8 @@
    "source": "OpenAI",
    "official": true,
    "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83cWpIWml2bm8zU3BhVFJBU29BUHlldV9wZ1BWS3RjXzQ3NEhwQ2E1S0t2d3I0REdOellaeXZnQmZhNExHUVJXbWhJSGx5SnNJRm9PSU41bGFQckNLRlE?oc=5&hl=en-US&gl=US&ceid=US:en"
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "description": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
   },
   {
    "platform": "Creative AI & Design",
@@ -1935,7 +2212,8 @@
    "source": "OpenAI",
    "official": true,
    "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14cHk3WUkxSmFCLUduWExxQ1pLVlZxUk1sbjgzM05mclNMOHE5M01TeVlPaVA0WjlkTU44SUg3WVI1X1BpU2pWNC0ySzZTWk1OMVQzWXNaZWJsaWo1Y01MOFlHcFlWTVU?oc=5&hl=en-US&gl=US&ceid=US:en"
+   "url": "https://openai.com/index/preserving-human-understanding",
+   "description": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
   },
   {
    "platform": "Creative AI & Design",
@@ -1959,7 +2237,8 @@
    "source": "OpenAI",
    "official": true,
    "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yb3drMjQxcmF1eTZBZG5pc04ySkNhWllJamtnZmJpaWlfcGp4TXNRcDFVNmk2cGY1N2ZUSjBQSmtGamdOWDRhLUxxdXc1OVZZOUVFbi0wa3FiUQ?oc=5&hl=en-US&gl=US&ceid=US:en"
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
   },
   {
    "platform": "Creative AI & Design",
@@ -1975,7 +2254,8 @@
    "source": "OpenAI",
    "official": true,
    "date": "2026-12-12",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uV25STVpBRlIzQW9qQzg0MGhuVUxhZ3pGQjJJS05UMHFxYWVZMWdWcW5tZ19yejBMLTc1dXdtcUR6dy1FWElWTXJBVjJ5TTBSOG5PZ25hbVdOSW5hVk1kMQ?oc=5&hl=en-US&gl=US&ceid=US:en"
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
   },
   {
    "platform": "Creative AI & Design",
@@ -2007,7 +2287,8 @@
    "source": "OpenAI",
    "official": true,
    "date": "2026-12-09",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BVVN5MFNJMHVscndtV1JyYXVXZDZvdHZGczFoRmNMSGV3UzhwbEk2Z2hCeUlPOTZGMFZiV3FxOWlsMGZqMzlGaU1HTmVTcnI0SlVSbVltWU1UUG0zVlZkYUNMUzZpWGRtNG1OMnRQTQ?oc=5&hl=en-US&gl=US&ceid=US:en"
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
   },
   {
    "platform": "Creative AI & Design",
@@ -2015,7 +2296,8 @@
    "source": "OpenAI",
    "official": true,
    "date": "2026-12-09",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YVjZXZ3pBaEJVMTR2ODBSN0hnRnVZNzJjQ01oSnU2R1l1cEc3WjM2QzN3QlhTc0tyMlFxRlFzREI0VndlRjFUQlU1eDhqVzRCdjBlclZpaUU0VFpTUnBKdXY2MVRiUTIyZkNvQzBYb1o2bjZ3TlBn?oc=5"
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "description": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
   },
   {
    "platform": "Creative AI & Design",
@@ -2063,7 +2345,8 @@
    "source": "OpenAI",
    "official": true,
    "date": "2026-12-03",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xNVBUdmlBTDRLdm45NURXNHZ3cUV6djAzdEV4eHE5ZzRlNy0yMFR6SmN5U2w2dW1PTEpuT29UX1g1MWZEbFZUR0szQjhxYTN5SFA5UTJ4dTNLZnJ6bVI0?oc=5&hl=en-US&gl=US&ceid=US:en"
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "description": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
   },
   {
    "platform": "Creative AI & Design",
@@ -2103,7 +2386,18 @@
    "source": "OpenAI",
    "official": true,
    "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5XWTlUSWVVaE9uSGtkSWlFZDdvZ0YzUXBMV25TQlBaYmNRYTBJSXpTVm4zMEQzdmZXanhNVzA4R183M1lSaUpaU2VNWTZxaXVQOThqbFhIaWl6Mk42akZhZnBHT2dkY3ZIREw0TER4MEtCeC15WVpSZg?oc=5"
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "description": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
+  },
+  {
+   "platform": "MarTech & Automation",
+   "title": "PlayStation's AI clause took effect in September. The email came at Christmas",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2026-12-29",
+   "url": "https://ppc.land/playstations-ai-clause-took-effect-in-september-the-email-came-at-christmas/",
+   "description": "No switch for AI training appears among the seven privacy choices Sony lists. UK and EU players can object, but does the law make Sony agree every single time?",
+   "image": "https://ppc.land/content/images/2026/12/Figure_reaching_toward_missing_s---_28d64770.jpg"
   },
   {
    "platform": "MarTech & Automation",
@@ -2123,6 +2417,16 @@
   },
   {
    "platform": "MarTech & Automation",
+   "title": "3 predictions for brand marketing in 2027",
+   "source": "MarTech",
+   "official": false,
+   "date": "2026-12-23",
+   "url": "https://martech.org/3-predictions-for-brand-marketing-in-2027/",
+   "description": "AI-assisted buying could reshape how brands manage their reputations, measure visibility, and position themselves against competitors.",
+   "image": "https://martech.org/wp-content/uploads/2026/12/crystal-ball-with-human-800x450.webp"
+  },
+  {
+   "platform": "MarTech & Automation",
    "title": "How to run your own Hostinger API MCP server",
    "source": "Hostinger",
    "official": false,
@@ -2131,11 +2435,39 @@
   },
   {
    "platform": "MarTech & Automation",
+   "title": "Marketing Problem Or Product Problem – 5 Signals That Show Who Owns The Fix",
+   "source": "Search Engine Journal",
+   "official": false,
+   "date": "2026-12-23",
+   "url": "https://www.searchenginejournal.com/marketing-problem-or-product-problem-we-paused-ads-in-12-states-to-find-out/599679/",
+   "description": "Before buying more traffic, check five signals to see whether stalled growth comes from marketing, the product, or a gap between what customers expect."
+  },
+  {
+   "platform": "MarTech & Automation",
    "title": "Roblox Open Cloud APIs Expand",
    "source": "App Developer Magazine",
    "official": false,
    "date": "2026-12-23",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DYmQ1YUJGYzZBVVNDWEhHdkFPQi1RdEdrYUc4SXgwNXlvRFAtTUcxNl82dG1pRnlMTFBXOTVBd3dMSDd1akdheE5CTkE4SGlXX3VnWXNIYmtsdnJGUkRNNXlvNlFhLVp3d0dOcHdJYVM?oc=5&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "platform": "MarTech & Automation",
+   "title": "What marketers need to know about messaging as a media channel",
+   "source": "Digiday",
+   "official": false,
+   "date": "2026-12-23",
+   "url": "https://digiday.com/sponsored/what-marketers-need-to-know-about-messaging-as-a-media-channel/",
+   "description": "Partner insights from Snap Inc. Social media has traditionally centered on public-facing feeds, video and creator content."
+  },
+  {
+   "platform": "MarTech & Automation",
+   "title": "Where should your next marketing dollar go?",
+   "source": "MarTech",
+   "official": false,
+   "date": "2026-12-23",
+   "url": "https://martech.org/where-should-your-next-marketing-dollar-go/",
+   "description": "Look beyond historical channel performance to identify where additional marketing spending can unlock growth.",
+   "image": "https://martech.org/wp-content/uploads/2026/04/investment-chart-coins-graph-hand-with-marker-800x450.png"
   },
   {
    "platform": "MarTech & Automation",
@@ -2152,6 +2484,16 @@
    "official": false,
    "date": "2026-12-22",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMzFmaG1nQnpfd1pfd3RIX0EtLXBTZUYwX01pUnBUWWNaNW4xXzBTNUtvOW9XTzQzY09PMV8xQnVBZE1YcDh5ZktkR1JpN0dOVTZTejlVTVNtY1Bab3oxM1hlUzBRZUFQa19GUkRaOVpPNTd4emRfU2dNT2RzR01BTUphTTl2WC05T3gtOF9kTGNnNlQzd0U5a1ZEVE1nQVZDUmZCc09R?oc=5&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "platform": "MarTech & Automation",
+   "title": "6 questions to ask before setting 2027 marketing KPIs",
+   "source": "MarTech",
+   "official": false,
+   "date": "2026-12-18",
+   "url": "https://martech.org/6-questions-to-ask-before-setting-2027-marketing-kpis/",
+   "description": "Use these questions to separate success, diagnostic, and guardrail metrics that drive business outcomes.",
+   "image": "https://martech.org/wp-content/uploads/2026/12/image-3.jpeg"
   },
   {
    "platform": "MarTech & Automation",
@@ -2175,7 +2517,9 @@
    "source": "MarTech",
    "official": false,
    "date": "2026-12-17",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBra2tjM1Z6R0tQZmxSUHdPTFNsNlczNWdlUjRLVFFMUEtBMHlTSnJxTnJ5dUNPMFNFeXFzdkxDV25pX0l1eWp3bXJSOTZyRzlORm9CaU05S25iMVUzdVMxTHZzeGc5eFNOTDVHRHpxZVkwY09hWEtn?oc=5&hl=en-US&gl=US&ceid=US:en"
+   "url": "https://martech.org/the-latest-ai-powered-martech-news-and-releases/",
+   "description": "Is AI's killer app an off switch? Adobe is the latest company to add one to its offerings. Now we need OpenAI and Anthropic on board.",
+   "image": "https://martech.org/wp-content/uploads/2026/12/1797445362663.jpeg"
   },
   {
    "platform": "MarTech & Automation",
@@ -2251,6 +2595,16 @@
   },
   {
    "platform": "MarTech & Automation",
+   "title": "6 tips to stay safe online and spot modern advertising scams",
+   "source": "blog.google",
+   "official": true,
+   "date": "2026-12-02",
+   "url": "https://blog.google/products/ads-commerce/how-to-spot-scam-ads/",
+   "description": "Learn how to spot scam ads, verify advertisers’ identities, and outsmart bad actors with these online safety tips from Google.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_copy.max-600x600.format-webp.webp"
+  },
+  {
+   "platform": "MarTech & Automation",
    "title": "Securing Agentic Automation: Navigating UiPath’s Agent Gateway, Platform MCP Servers, and Deterministic RPA Architecture + Video",
    "source": "Howl.Link",
    "official": false,
@@ -2307,6 +2661,15 @@
   },
   {
    "platform": "Ecommerce",
+   "title": "Google’s New Topic Discovery Algorithm For Classifying Shopping Queries via @sejournal, @martinibuster",
+   "source": "Search Engine Journal",
+   "official": false,
+   "date": "2026-12-28",
+   "url": "https://www.searchenginejournal.com/googles-new-topic-discovery-algorithm-for-classifying-shopping-queries/603110/",
+   "description": "Google developed a new way to categorize shopping queries that offers insights into how AI search understands user intent."
+  },
+  {
+   "platform": "Ecommerce",
    "title": "Amazon rethinks AI shopping strategy, opens platform to third-party agents amid Meta and OpenAI talks",
    "source": "Storyboard18",
    "official": false,
@@ -2320,6 +2683,15 @@
    "official": false,
    "date": "2026-12-25",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQnJjdGExR2c0V2lLblRtQS13NHkxZmdjWHFYSTZBX3UtOERpRFFObVU5U05PR1BnLXVwWTRTeW9yN1h0SmZ5Nk5DUWFqazUzYlQwT21fRU5QbXdIX3ZrWnpBRXo1U3Q1Qmp0cThsUlY3aDU2dGVtN09hYXFiSFcxMXN2eXBFalY1QlVlLUhEVFE3Vm1jU2xmeFpsWkU4X1ZCQVNTZUVYWjNpQdIBsAFBVV95cUxPWlpldzhBekk3YnVVd0VrSW11cmgwUHhlNW9DVEFHZjRhY29aWnBreTBNVWJLVG5KRnRmMmhYY0lDX19wOFNGc29lR0hYY19ERHluNXhrZlRlb3pZOVJ2Tjd4N0Jkb1B1a0xKcDh5S210Y2RXRjJvamlObDZ2VjVRR0NublhqeXplMmllaUltQllMY21TTTNfTVAyWm56eGlDUVdJdWVIUGJFVTJBV0F3VA?oc=5&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "platform": "Ecommerce",
+   "title": "Fashion’s AI shopping agents need a better brief from brands",
+   "source": "Digiday",
+   "official": false,
+   "date": "2026-12-23",
+   "url": "https://digiday.com/marketing/fashions-ai-shopping-agents-need-a-better-brief-from-brands/",
+   "description": "A product page may describe a dress as an embroidered maxi, but that tells the assistant little about how formal it is."
   },
   {
    "platform": "Ecommerce",
@@ -2368,6 +2740,16 @@
    "official": false,
    "date": "2026-12-16",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUVXJTY3VhZWlhaDVvNmtQWjN2a2p1MkFPUkYyV1c1ZkladWdKYkY4bnRQOFdlLTNDZ1pzNGFrU0U4SUFLRGJ1RVZyWWpBekJadk1KdzBEUVJDTnMyS1NWdnhwbFB5SkFORGNsSVdBWEVfNGlReGg5VDF6OA?oc=5&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "platform": "Ecommerce",
+   "title": "UCP checkout expands across Google and more platforms",
+   "source": "blog.google",
+   "official": true,
+   "date": "2026-12-10",
+   "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+   "description": "Discover how the Universal Commerce Protocol (UCP) brings frictionless direct checkout to YouTube Ads, Shopify, BigCommerce, and more.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.max-600x600.format-webp.webp"
   },
   {
    "platform": "Ecommerce",

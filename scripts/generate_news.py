@@ -431,6 +431,7 @@ STORIES_PER_SECTION = 3
 STORIES_PER_SOURCE = 2
 RECENT_DAYS = 14
 MIN_QUALITY = 3
+DESCRIPTION_BONUS = 3
 CROSS_SOURCE_DAYS = 7
 
 # A headline must match its section's topic to appear there.
@@ -492,9 +493,12 @@ def story_score(item, daily_decay=0.3):
     score = 3 if item["official"] or item["source"].lower() in TRADE_PRESS else 0
     score += 3 if has_term(UPDATE_TERMS, title) else 0
     score += 2 if has_term(AD_TOPIC, title) else 0
-    score += 1 if item.get("description") else 0
     score -= 5 if re.search(NOT_NEWS, title, re.I) else 0
     return score - daily_decay * age_days(item)
+
+def story_rank(item, daily_decay=0.3):
+    """Sort order among suitable stories: a described story beats a slightly stronger bare headline."""
+    return story_score(item, daily_decay) + (DESCRIPTION_BONUS if item.get("description") else 0)
 
 def is_same_story(a, b):
     first, second = tokens(a["title"]), tokens(b["title"])
@@ -506,13 +510,17 @@ def select_stories(archive):
     used = []
     for category in CATEGORIES:
         pool = [i for i in archive if i["platform"] == category and fits_section(i)]
-        pool.sort(key=lambda i: (story_score(i), i["date"], i["title"]), reverse=True)
+        pool.sort(key=lambda i: (story_rank(i), i["date"], i["title"]), reverse=True)
         # Evergreen or opinion pieces only appear when a section has nothing better.
         recent = [i for i in pool if age_days(i) <= RECENT_DAYS and story_score(i, 0) >= MIN_QUALITY]
         # When news is quiet, quality matters more than a few days' difference in age.
-        fallback = sorted(pool, key=lambda i: story_score(i, 0.1), reverse=True)
-        for item in recent or fallback:
+        fallback = sorted(pool, key=lambda i: story_rank(i, 0.1), reverse=True)
+        candidates = recent or fallback
+        for item in candidates:
             section = chosen[category]
+            if not item.get("description"):
+                # Another publisher may have covered the same news and supplied a description.
+                item = next((i for i in candidates if i.get("description") and is_same_story(i, item)), item)
             if any(is_same_story(item, other) for other in used):
                 continue
             if sum(other["source"] == item["source"] for other in section) >= STORIES_PER_SOURCE:
@@ -652,7 +660,7 @@ def main():
     selected = select_stories(archive)
     ranked = sorted(
         (item for items in selected.values() for item in items),
-        key=lambda i: (story_score(i), i["date"], i["title"]), reverse=True,
+        key=lambda i: (story_rank(i), i["date"], i["title"]), reverse=True,
     )
     if not ranked:
         print("No suitable stories found. Preserving the existing edition.")

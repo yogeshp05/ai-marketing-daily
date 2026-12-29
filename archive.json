@@ -19,7 +19,7 @@
   },
   {
    "platform": "Google Ads",
-   "title": "Google Ads Guide: How To Set Up, Run, And Optimize Campaigns via @sejournal, @brookeosmundson",
+   "title": "Google Ads Guide: How To Set Up, Run, And Optimize Campaigns",
    "source": "Search Engine Journal",
    "official": false,
    "date": "2026-12-28",
@@ -76,7 +76,7 @@
   },
   {
    "platform": "Google Ads",
-   "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says via @sejournal, @MattGSouthern",
+   "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says",
    "source": "Search Engine Journal",
    "official": false,
    "date": "2026-12-24",
@@ -85,7 +85,7 @@
   },
   {
    "platform": "Google Ads",
-   "title": "Holiday Gift Orders Skew Google Ads Data – 5 Settings To Fix Before January via @sejournal, @gregjarboe",
+   "title": "Holiday Gift Orders Skew Google Ads Data – 5 Settings To Fix Before January",
    "source": "Search Engine Journal",
    "official": false,
    "date": "2026-12-24",
@@ -94,7 +94,7 @@
   },
   {
    "platform": "Google Ads",
-   "title": "Your Google Ads Headline Could Be A Callout You Didn’t Pick via @sejournal, @MattGSouthern",
+   "title": "Your Google Ads Headline Could Be A Callout You Didn’t Pick",
    "source": "Search Engine Journal",
    "official": false,
    "date": "2026-12-23",
@@ -386,6 +386,14 @@
    "official": false,
    "date": "2026-12-28",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWTnI4dWx5SE83OURxbFZUYUR3RjBTbXNUZlNsT09QeE0tbGFQemJRa0pQbVpBdVllZXJicEgxclpQVlFBN1poQzQzRjhlVUdseWItRTZkV2lIUjd1N1JTbVNIVjVDTTZrZDNaZGJyMm16NWlIaEE?oc=5"
+  },
+  {
+   "platform": "Meta Ads",
+   "title": "Meta’s Muse Network Is “Running Its FB Moat Playbook” on AI Agents. That’s Great News for Meta’s Ad Business",
+   "source": "TIKR.com",
+   "official": false,
+   "date": "2026-12-26",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMkExVzVidERYeWZQUTk2b1F1MVBEb2hrcFpXcUZtd0FweUVSSHZqYzBzVklUb05rZ29oWTBDb1dzYUR5dzJPaVE2Mkg0SUhiUnRUbUVEVzk2M0VnbmU0THdtWGFxMkJFN2R3cl9YX01RX0NQMUw1Wkt4NUd0TkRwMFpybEFsdDRna2dHdERnN0VYcjQxdlFUemo3SGlzTVlrT2w4eF9MU052SHViNzhHTktKczRhamJxQzFEbUxEaWdqMmF4U1c2dA?oc=5"
   },
   {
    "platform": "Meta Ads",
@@ -1311,7 +1319,7 @@
   },
   {
    "platform": "Search & SEO",
-   "title": "2027 Local Search: The New KPIs Replacing Rank Tracking via @sejournal, @hethr_campbell",
+   "title": "2027 Local Search: The New KPIs Replacing Rank Tracking",
    "source": "Search Engine Journal",
    "official": false,
    "date": "2026-12-23",
@@ -1320,7 +1328,7 @@
   },
   {
    "platform": "Search & SEO",
-   "title": "A Keyword Planner For AI Won’t Fix GEO – Customer Decisions Will via @sejournal, @billhunt",
+   "title": "A Keyword Planner For AI Won’t Fix GEO – Customer Decisions Will",
    "source": "Search Engine Journal",
    "official": false,
    "date": "2026-12-23",
@@ -1549,7 +1557,7 @@
   },
   {
    "platform": "AI & Agents",
-   "title": "Anthropic Faces Backlash After Confirming Claude Desktop Spying via @sejournal, @martinibuster",
+   "title": "Anthropic Faces Backlash After Confirming Claude Desktop Spying",
    "source": "Search Engine Journal",
    "official": false,
    "date": "2026-12-28",
@@ -1558,7 +1566,7 @@
   },
   {
    "platform": "AI & Agents",
-   "title": "How To Check ChatGPT Search Without Memory, Per OpenAI’s Help Page via @sejournal, @MattGSouthern",
+   "title": "How To Check ChatGPT Search Without Memory, Per OpenAI’s Help Page",
    "source": "Search Engine Journal",
    "official": false,
    "date": "2026-12-25",
@@ -1567,7 +1575,7 @@
   },
   {
    "platform": "AI & Agents",
-   "title": "An Agent Tried To Book A Call On My Website And Found 5 Problems No Human Would See via @sejournal, @DuaneForrester",
+   "title": "An Agent Tried To Book A Call On My Website And Found 5 Problems No Human Would See",
    "source": "Search Engine Journal",
    "official": false,
    "date": "2026-12-24",
@@ -1601,7 +1609,7 @@
   },
   {
    "platform": "AI & Agents",
-   "title": "Prompt Injection Accusation Hits Major Brand’s AI Agent File via @sejournal, @MattGSouthern",
+   "title": "Prompt Injection Accusation Hits Major Brand’s AI Agent File",
    "source": "Search Engine Journal",
    "official": false,
    "date": "2026-12-24",
@@ -2661,7 +2669,7 @@
   },
   {
    "platform": "Ecommerce",
-   "title": "Google’s New Topic Discovery Algorithm For Classifying Shopping Queries via @sejournal, @martinibuster",
+   "title": "Google’s New Topic Discovery Algorithm For Classifying Shopping Queries",
    "source": "Search Engine Journal",
    "official": false,
    "date": "2026-12-28",

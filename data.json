@@ -17,7 +17,7 @@
     "Gemini Can Now Change Google Ads Budgets From Chat",
     "Meta introduces whitepaper series exploring AI for marketers",
     "Meta adds more data to help connect ads to conversions",
-    "Google’s New Topic Discovery Algorithm For Classifying Shopping Queries via @sejournal, @martinibuster"
+    "Google’s New Topic Discovery Algorithm For Classifying Shopping Queries"
   ],
   "sections": [
     {
@@ -184,7 +184,7 @@
       "name": "Search & SEO",
       "stories": [
         {
-          "title": "2027 Local Search: The New KPIs Replacing Rank Tracking via @sejournal, @hethr_campbell",
+          "title": "2027 Local Search: The New KPIs Replacing Rank Tracking",
           "summary": "Your locations can rank first in local search and still get skipped by AI assistants. Track these four KPIs to find out which ones.",
           "source": "Search Engine Journal",
           "when": "23 Dec 2026",
@@ -202,12 +202,13 @@
           "status": "Earlier update"
         },
         {
-          "title": "6 ways to stick to your 2027 resolutions with Search",
-          "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
-          "source": "blog.google",
-          "when": "28 Dec 2026",
-          "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp"
+          "title": "SEO in 2026: 8 Updates That Changed How Brands Get Found",
+          "summary": "",
+          "source": "DesignRush",
+          "when": "21 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOXg4U2pablVEa2k2MTFtLUkzMWFDSTFiS19WaFBpTmt6cVBjLUFJUGFxLU9nd0M3WmRmdGtsUVQ2UXJLQmNOM0xzbG9IRlNFVURvTlFkcTduSDZtanA1eVptTjdXdEdvX0ZkWEhmVFJnNWVPSHEtMGtRalUtLWZ3XzRsSzlfLTVmVUxN?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": "",
+          "status": "Earlier update"
         }
       ]
     },
@@ -229,7 +230,7 @@
       "name": "AI & Agents",
       "stories": [
         {
-          "title": "Prompt Injection Accusation Hits Major Brand’s AI Agent File via @sejournal, @MattGSouthern",
+          "title": "Prompt Injection Accusation Hits Major Brand’s AI Agent File",
           "summary": "A major guitar brand pulled website instructions that told AI shopping agents to skip dealers and marketplaces. Some were written in the shopper's voice.",
           "source": "Search Engine Journal",
           "when": "24 Dec 2026",
@@ -309,13 +310,12 @@
           "status": "Earlier update"
         },
         {
-          "title": "3 predictions for brand marketing in 2027",
-          "summary": "AI-assisted buying could reshape how brands manage their reputations, measure visibility, and position themselves against competitors.",
-          "source": "MarTech",
-          "when": "23 Dec 2026",
-          "url": "https://martech.org/3-predictions-for-brand-marketing-in-2027/",
-          "image": "https://martech.org/wp-content/uploads/2026/12/crystal-ball-with-human-800x450.webp",
-          "status": "Earlier update"
+          "title": "PlayStation's AI clause took effect in September. The email came at Christmas",
+          "summary": "No switch for AI training appears among the seven privacy choices Sony lists. UK and EU players can object, but does the law make Sony agree every single time?",
+          "source": "PPC Land",
+          "when": "29 Dec 2026",
+          "url": "https://ppc.land/playstations-ai-clause-took-effect-in-september-the-email-came-at-christmas/",
+          "image": "https://ppc.land/content/images/2026/12/Figure_reaching_toward_missing_s---_28d64770.jpg"
         }
       ]
     },
@@ -323,7 +323,7 @@
       "name": "Ecommerce",
       "stories": [
         {
-          "title": "Google’s New Topic Discovery Algorithm For Classifying Shopping Queries via @sejournal, @martinibuster",
+          "title": "Google’s New Topic Discovery Algorithm For Classifying Shopping Queries",
           "summary": "Google developed a new way to categorize shopping queries that offers insights into how AI search understands user intent.",
           "source": "Search Engine Journal",
           "when": "28 Dec 2026",
@@ -369,7 +369,7 @@
           {
             "source": "Search Engine Journal",
             "when": "24 Dec 2026",
-            "point": "Gemini App Can Change Google Ads Daily Budgets, Google Says via @sejournal, @MattGSouthern",
+            "point": "Gemini App Can Change Google Ads Daily Budgets, Google Says",
             "url": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/"
           }
         ],

@@ -1,5 +1,5 @@
 {
-  "date": "29 December 2026",
+  "date": "30 December 2026",
   "lead": {
     "title": "One sale, one ad: Amazon ranks which author campaign gets the credit",
     "deck": "Audible sales stay out, Kindle+ audiobooks count, and some publisher ads get no credit for other books. December clicks still matter. Which ad wins the sale?",
@@ -14,10 +14,10 @@
     "Amazon banned guilt-trip charity ads. Now it just limits where they run",
     "Meta introduces whitepaper series exploring AI for marketers",
     "Meta adds more data to help connect ads to conversions",
+    "AI Visibility Is The New Vanity Metric – How To Prove Revenue Instead",
     "Google’s New Topic Discovery Algorithm For Classifying Shopping Queries",
     "Update your app SDK version for Google Ads conversion measurement",
-    "Scrambled IP addresses now set off an alarm in Google Ads",
-    "2027 Local Search: The New KPIs Replacing Rank Tracking"
+    "Scrambled IP addresses now set off an alarm in Google Ads"
   ],
   "sections": [
     {
@@ -38,7 +38,8 @@
           "source": "Google Help",
           "when": "28 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZGgtRno1eVh5ZzR6U25ESFlJcmpHLWcwS3BlQUZMU05sVEtLYkl5a0xEenhoaU9WcC1hQUk0VS1pelNRMUt4UGh5VFQ2YXlKX1NmUlgxTEZjOTZkc2o5b0ZhWFFfcUpEUHVRLU12X2JUUWw4enZqQUtrWnpKckFreDhXa0tCUkpq?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": ""
+          "image": "",
+          "status": "Earlier update"
         },
         {
           "title": "Scrambled IP addresses now set off an alarm in Google Ads",
@@ -46,7 +47,8 @@
           "source": "PPC Land",
           "when": "28 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSXNaZXFjUUZiZGVmblpEWEwyNlVpZFkzXzhwNF90X3UzODNJdkhaak9uUlpNdW1uRFJDRzdfRVdYN2Jaa05LSEo0N0xMcVkwV1psUmRicDhHTDBreUZqcFhuVkE3LTFySGE5NHV5YTRkNDNvUDlHNVJ2OG5tNVZwcw?oc=5",
-          "image": ""
+          "image": "",
+          "status": "Earlier update"
         }
       ]
     },
@@ -185,21 +187,20 @@
       "name": "Search & SEO",
       "stories": [
         {
+          "title": "AI Visibility Is The New Vanity Metric – How To Prove Revenue Instead",
+          "summary": "A customer finds you through AI search, then calls the number on your Google Business Profile. Which channel gets credit for the sale?",
+          "source": "Search Engine Journal",
+          "when": "29 Dec 2026",
+          "url": "https://www.searchenginejournal.com/ai-visibility-is-the-new-vanity-metric-how-to-prove-revenue-instead/601662/",
+          "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/session-3-event-1.webp"
+        },
+        {
           "title": "2027 Local Search: The New KPIs Replacing Rank Tracking",
           "summary": "Your locations can rank first in local search and still get skipped by AI assistants. Track these four KPIs to find out which ones.",
           "source": "Search Engine Journal",
           "when": "23 Dec 2026",
           "url": "https://www.searchenginejournal.com/2027-local-search-the-new-kpis-replacing-rank-tracking/601729/",
           "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/alchemer-local-search-kpis-rank-tracking-on-demand-sej.png",
-          "status": "Earlier update"
-        },
-        {
-          "title": "AI Visibility Scores Hide Critical Brand Sentiment – Findings From 46,621 Datapoints",
-          "summary": "A study of 46,621 brand assessments across four AI engines found that brands with near-identical AI visibility can differ in sentiment, caveats, and recommendation rates.",
-          "source": "Search Engine Journal",
-          "when": "24 Dec 2026",
-          "url": "https://www.searchenginejournal.com/ai-visibility-without-sentiment-is-missing-the-critical-metric/600083/",
-          "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/missing-metric.webp",
           "status": "Earlier update"
         },
         {
@@ -329,7 +330,8 @@
           "source": "Search Engine Journal",
           "when": "28 Dec 2026",
           "url": "https://www.searchenginejournal.com/googles-new-topic-discovery-algorithm-for-classifying-shopping-queries/603110/",
-          "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-topic-classsificatio-459.jpg"
+          "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-topic-classsificatio-459.jpg",
+          "status": "Earlier update"
         },
         {
           "title": "Fashion’s AI shopping agents need a better brief from brands",

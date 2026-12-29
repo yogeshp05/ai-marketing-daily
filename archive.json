@@ -11,6 +11,24 @@
   },
   {
    "platform": "Google Ads",
+   "title": "Google Ads Not A Government Website Sponsored Result Label",
+   "source": "Search Engine Roundtable",
+   "official": false,
+   "date": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR3JHNFNySnlxQnBIb19ta2xTMlc1LUVobEdwY3hkdDlwQVdxNjJyM0FZcGFWUjcxWnRENFlxMnJUcV9EdWVKNTNRNzhVa2UzX2VLN1BRcFNZcWh2a01Wa1RLQkRWdGhmanhBd2hYcW4tOGxQaXgwVnFRSGRvNGlEdGdPOUl2U3dL?oc=5"
+  },
+  {
+   "platform": "Google Ads",
+   "title": "How a 1% cap on Display became 27% of the bill in Google Ads",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2026-12-29",
+   "url": "https://ppc.land/how-a-1-cap-on-display-became-27-of-the-bill-in-google-ads/",
+   "description": "Google measures the limit against the daily budget, not the money spent. The less a campaign spends, the looser the cap gets. Who is most exposed to the gap?",
+   "image": "https://ppc.land/content/images/2026/12/Person_viewing_shelving_unit_1daf7e96.jpg"
+  },
+  {
+   "platform": "Google Ads",
    "title": "Gemini Can Now Change Google Ads Budgets From Chat",
    "source": "WeRSM",
    "official": false,
@@ -268,28 +286,12 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaHRBMTR0ZTdSbEl3dEoyT3htN21qMFplbTk1eXlsdFlGaEVIdXlQMi1RTm9KczlLaDBmcGtwZ2Z5Ujl1dDJZQnZzVzd2RExjS1JjQW10S1RGR1EyQmtUeXJONTNDYjB3Sk9jQUhCblRzbzk1Q3dsd2o5ZDhCMFU5M3dkVjlVRkNyMUduQW1KZkNJSlVPNi1NWGhpNmg5dVU?oc=5"
   },
   {
-   "platform": "Google Ads",
-   "title": "Google Ads lets new Performance Max campaigns limit Display spend at setup",
-   "source": "PPC Land",
+   "platform": "Microsoft Ads",
+   "title": "Alphabet (NASDAQ: GOOG) Burns Cash But Outgrows Microsoft (NASDAQ: MSFT) As AI Ambitions Reshape Both Tech Giants",
+   "source": "www.foreignpolicyjournal.com",
    "official": false,
-   "date": "2026-11-29",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdDJWbkhNMjI5bWtHYTdhNVdvd3I3UXFGV3FDa0JzajBZSzFjT0k0R0psYWZSOWJSM0dpRHluNjVoUzZfa25SM1JKc19od0hqT0ttVGZMSUo2ZC05TUhDTlhJUEhYQ3VMNXpLRExkdUFhU1BwOXNXX0NNRzZVOHhXZ01zby11OUx1TnpBZEUyVzhZWlYxM2hZ?oc=5&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "platform": "Google Ads",
-   "title": "Google's Ads API turns on headline overlays for new Demand Gen videos",
-   "source": "PPC Land",
-   "official": false,
-   "date": "2026-11-29",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRzNYcXpieG13WnVWU3Q3dU53bi01b2hCODBWdU83RW9tSDQ4R21ybDRWR1RlbEk1SXFDMnhYWUNZajZveTNLSl95OXJZSDNiNVVlOHlPZlFjeFY2aENXSzJhWm9Pb2RmeHZXUjdDeU8yVGhjenRKRjNsZlB4WENJUXNrSHNXSmlWdDFoTEdvYw?oc=5&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "platform": "Google Ads",
-   "title": "Google's automated campaigns break 10x more often since August, PPC lead says",
-   "source": "PPC Land",
-   "official": false,
-   "date": "2026-11-29",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObmxXc3IyY3ViSmxrQjlSZGJxQTE0Y2xac0c1THRTekNXcDQweTJvZ2I1VEIwbDBKQ1pFbGMzR1RfMEVKSHVVZHB2d3RTMzZvWFI5bTQzSkhMNUhxZzFjeDI3c2xfMWo4SElFZWZrUUZyVm1nX1NrMU5DNzlFU01ENF9HZXhzLVlhcnFveFVTS05DY3RVTElMRw?oc=5&hl=en-US&gl=US&ceid=US:en"
+   "date": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQktyNkRNVElIUERVTkRsMmo4YjVDdXVBQ0FHRDUzN2VreHEtOGRiX2VZaGViX2EtU01WQmQ1VS03Sjc3VWF2bXhCY0FBbVBUckRNVW5tX1pudGVJWU1ZUFY1b2ZtcnprNnV6MmNnVDVvdTFkeWZiaDI5dDNjM2FPTThNQldFVGNCMGQ1ZVVMWFlPTTJJYUw4dWk2YUVNWlZ2d1h4aUR4VkI5bldkWWlPOU56dVZXdkc0QWd2VDNSZ0NHdzRRcW9odnZ1bGMxQWNNVTNRWVQzN0VVUWNxd0t1N1FmdFhwVXEtcWV4bg?oc=5"
   },
   {
    "platform": "Microsoft Ads",
@@ -522,6 +524,14 @@
    "official": true,
    "date": "2026-12-17",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRkRUVzR5WUJtbHNuN1BEVkhLMmxnMDFqQnFmdjRsdXppNjltUDRoOFlVSWpMcUFKOFltOU01a2NsNHJkZlUtWWlUb01WbkJ3TVpwcFZvV1hwS2NjYUs3YV9ISjlNYXFQTVFwQ1hmbGI1OXJua0p5NERFbGdUSTgzazRTNVJ1bmdLTWZpSjU0azdFVEM5LUVWNDRkYUJjZlZCME10T1VQcw?oc=5"
+  },
+  {
+   "platform": "Meta Ads",
+   "title": "Meta Ad Revenue by Quarter, 2010 to 2026",
+   "source": "thekeyword.co",
+   "official": false,
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14ZEFqOE9tOUw0YS1sZjlSQkRwRnVxejFwcGxsX1FDakR1RVUyZDZXcXRnZVA1UllxLUpGcEsxMENEc2JuMVE2dEwtSlNZXzI1MTZJek01MVc0S3VDZkFN?oc=5"
   },
   {
    "platform": "Meta Ads",
@@ -790,14 +800,6 @@
    "official": true,
    "date": "2026-11-30",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcWNSR3U4VnU1UHpxNWdQQ3l6RGROT2FrRTc0b3U0Smw3V2h3bVRBTHJVMWhFdS1vbF9RT2JSSkY5Ymt6ZkdWLTI5U3lCY1VUWlV2Vk9WRDc4NGxDNElJUTFkQ2VHX0RPWE9NX2JOUmVic3hNcl9NejBvcDdfY0ZzUndfYmpjREljR2pZVGRLaTFmemZfZnV1QllBQXlqUEJyblhzaVdSWWkwNmRNeWxyLXdOWFlWY2VCenp4Sk9UODJFNlZjV1JHX29heDJwdWpMSHF0U1VnaFbSAd4BQVVfeXFMUDhFb2g3NmtIUkJmUXJqSlYwNGctb0poLVFGY3lGLU9xU1pkVjlNYVFyXzgycFRTMTBZMlZGUXFiemdiY01jbnhQRVhhUzFRZUJpenBCZlFwSGZFaUdsdWNOb0dLdlF6UXZ0NGVDX0ZsaGlvaFp6LUtnczU3empBMlRBa21ZUW5sZXZ2eFJpcGdWc01lemJVUDd2dVg5MzV3UEZLbzBNR1pGQzlnWnBwcl9EQlcxSzZlNGt0YXYxeXRIV1pQMTk5clpmb0lyYUU3cURvYWtHWUJRZllBYS13?oc=5&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "platform": "Meta Ads",
-   "title": "AI Ad Generators for Meta Ads: 10 Tools Agencies Use to Scale Creative",
-   "source": "RESIDENT™ | A Luxury Lifestyle Magazine",
-   "official": false,
-   "date": "2026-11-29",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSWduWDNzQnhSZEFHbjFRM2YwWFlHd2hwd0FpekU5X05JVmR3NjF4RnVFYkM0TWpJdm0yV1hfVkk1V08wcGtlY1k5eFFlRklOTS02TUxUcmFaYjJzd1lJLVF4U2FrYmowT1VRalV3aG5qbGRZMThQWTBqVzQ0VHdGRFRwYXpfM29tVGUwUldXZVRpZ0xOZC1qRGxOcl9oTFhRUm5nQ3NDaHYzMEZoZzRzTTNYWnBrTk9HcEQtWUxtMHZWeG5YSWdadFU5TDEyaG8?oc=5&hl=en-US&gl=US&ceid=US:en"
   },
   {
    "platform": "Amazon Ads",
@@ -1309,6 +1311,15 @@
   },
   {
    "platform": "Search & SEO",
+   "title": "AI Visibility Is The New Vanity Metric – How To Prove Revenue Instead",
+   "source": "Search Engine Journal",
+   "official": false,
+   "date": "2026-12-29",
+   "url": "https://www.searchenginejournal.com/ai-visibility-is-the-new-vanity-metric-how-to-prove-revenue-instead/601662/",
+   "description": "A customer finds you through AI search, then calls the number on your Google Business Profile. Which channel gets credit for the sale?"
+  },
+  {
+   "platform": "Search & SEO",
    "title": "6 ways to stick to your 2027 resolutions with Search",
    "source": "blog.google",
    "official": true,
@@ -1521,6 +1532,14 @@
   },
   {
    "platform": "Analytics",
+   "title": "‘The era of hiding behind platform ROAS is over’: The PMW panel’s big measurement predictions for 2027",
+   "source": "Performance Marketing World",
+   "official": false,
+   "date": "2026-12-08",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOWJQZWstSjNHZnlYQWQ3MGZBUUNIOURyaVhMSnd4RXlQVWdma05UbVRESldkQkJUTGQyQlVHSUVKVkZTdnJLVG1HYUNPZTZxUkwtLURIejFWdGlhQXRFS1dtS3N2RUZuLTdDazYxdVQ2WFdXNmxoNWhpSWtSNlRYRzJNaU1sWExRbDVOZV95TVpxazFIYzVBaTRWSVF3NEVDYnVkMjZEbFoyQnA3WkhnMWxFNUdDTDZhRjA0UE1USXpGUkdkSTV5eG53dXZ2dUJ4S04xUzk0UWo3UQ?oc=5"
+  },
+  {
+   "platform": "Analytics",
    "title": "BiViSee Publishes Closed-Loop Revenue Attribution Framework Connecting Lead Generation With Sales Outcomes",
    "source": "USA Today",
    "official": false,
@@ -1550,6 +1569,16 @@
    "official": true,
    "date": "2026-12-01",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByVlVtTXhHU2pNYjBvZTZGRDdyVnJxQi1ieUxDeGxqWHBJaGRVZEVSUWVUWjhodFplVkRxSXI4WjZ4YkRQNmY3NVZGbGlJQmVCWFpkd254dzgzV1FRcktYRGZ5dlRzQ0hTcXow?oc=5"
+  },
+  {
+   "platform": "AI & Agents",
+   "title": "Google had a Christmas break-in. Code for two Gemini models was copied",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2026-12-29",
+   "url": "https://ppc.land/google-had-a-christmas-break-in-code-for-two-gemini-models-was-copied/",
+   "description": "Employee credential flaw exposed Gemini 4 Carbon and Hydrogen, the model Google opened to all Search users in November. Did the trained models get out as well?",
+   "image": "https://ppc.land/content/images/2026/12/Workshop_interior_with_two_plans_674b1598.jpg"
   },
   {
    "platform": "AI & Agents",
@@ -2039,6 +2068,14 @@
   },
   {
    "platform": "AI & Agents",
+   "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+   "source": "The Guardian",
+   "official": false,
+   "date": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQX1FSZ09tVjg4ZHNFUDhuMEZTSGtUSktLLXhwNTBpTWw3Uk5iR2F3Z1paTzVJUmZNTWlsMjI4Nml5eXVJclVNT2R5ZHNoTDM0NFhoLXFrN0RDY1R3b1pKS0JRYU5Ed3NIYk5aRDJpcTNhT1F0QzhJaGYyZ29VbENYbUFZZGtiTzl4cVFTenl4N20xUDFTMTZaYW5fVmVEZlBVSWpGQ3IwSGY1dXUtYzlpdlg1ZkhhZWcwS1g4aENZc0pvYmpmc083UGM1c0ZJYUIzbmN6MU5rRHphOTUwS3c?oc=5"
+  },
+  {
+   "platform": "AI & Agents",
    "title": "Joint statement on transition to post-quantum cryptography",
    "source": "Anthropic",
    "official": true,
@@ -2432,6 +2469,16 @@
   },
   {
    "platform": "MarTech & Automation",
+   "title": "Microsoft gives employers one shot a year to cut staff email logs to 7 days",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2026-12-29",
+   "url": "https://ppc.land/microsoft-gives-employers-one-shot-a-year-to-cut-staff-email-logs-to-7-days/",
+   "description": "Italy's regulator praised the change, due January 8. It had fined a region that blamed Microsoft for 90-day logs. Ninety stays the default, so who will switch?",
+   "image": "https://ppc.land/content/images/2026/12/Paper_tapes_on_inspection_table_3978e7e0.jpg"
+  },
+  {
+   "platform": "MarTech & Automation",
    "title": "PlayStation's AI clause took effect in September. The email came at Christmas",
    "source": "PPC Land",
    "official": false,
@@ -2691,14 +2738,6 @@
    "official": false,
    "date": "2026-11-30",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSnk2djVnY0syQTctcFpLWHJCZC0zNlE3RWRPTTk2QllDa3RZdVBkWVg0Y2dsSUpvWlFmQTM5bEdsUkJLN2hFUE04ZmxDbjdGR1gxNVp1d1VKUFZKYmRNYVcyYkdqWGFLWi1iZ2JwN0tSQWJ6UFExbjFhNGhqaGs4ZjVoaXRpS1JRRnFhUFQ0WlBoeGJLalF4dTBfcUNfS05PbzlwdUNZY1NpenVpUVlqOG1JZnYzTU43SWJKWDluQTNjV2RsQ3ZMcw?oc=5&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "platform": "MarTech & Automation",
-   "title": "Canva Goes All-In on AI Agents as MCP Hits General Availability With New APIs and Canva Craft",
-   "source": "Pragativadi",
-   "official": false,
-   "date": "2026-11-29",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOGJtaG04MWNlNUt1SUZOU0RVZzFJTi1US1ZlVmRJSU5udVNRakJ3NWxoeS1peVlHcEVSSFB4MFprSXpLMVYwVDFjLTBtclZzSWY3ZFM3UW1RTEd2S2VXaVMzSW1oZTAzUU8zelFJRmJDZzJHOFllNC12RmhvUjlNeWNqZm9pWm1Zc0lNT21hU3Z3Q1dVWWFaQmFxZVpEYTVSVHlwSlV5ZGlSTDV6d1pGVVZTMmVDQWxPSkE?oc=5&hl=en-US&gl=US&ceid=US:en"
   },
   {
    "platform": "Ecommerce",

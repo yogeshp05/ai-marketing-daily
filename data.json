@@ -12,12 +12,12 @@
   "ticker": [
     "One sale, one ad: Amazon ranks which author campaign gets the credit",
     "Amazon banned guilt-trip charity ads. Now it just limits where they run",
-    "Update your app SDK version for Google Ads conversion measurement",
-    "Scrambled IP addresses now set off an alarm in Google Ads",
-    "Gemini Can Now Change Google Ads Budgets From Chat",
     "Meta introduces whitepaper series exploring AI for marketers",
     "Meta adds more data to help connect ads to conversions",
-    "Google’s New Topic Discovery Algorithm For Classifying Shopping Queries"
+    "Google’s New Topic Discovery Algorithm For Classifying Shopping Queries",
+    "Update your app SDK version for Google Ads conversion measurement",
+    "Scrambled IP addresses now set off an alarm in Google Ads",
+    "2027 Local Search: The New KPIs Replacing Rank Tracking"
   ],
   "sections": [
     {
@@ -40,12 +40,13 @@
           "image": ""
         },
         {
-          "title": "Gemini Can Now Change Google Ads Budgets From Chat",
-          "summary": "",
-          "source": "WeRSM",
-          "when": "28 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NdE9qUFZwSE90QzBULXBXbmZGcU1kQWFlM2Z5MUpTQWp1bFJPdnVzRkJnM0dXUzVsTWpUeG13bFVGUi11MWtQMUJkMzlUMkNONERtTmF2V3ZjRWRKZlptR0swR3o1eGM?oc=5",
-          "image": ""
+          "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says",
+          "summary": "Google says the Gemini app can pause Google Ads campaigns and change daily budgets in eligible accounts, after asking you to confirm the changes.",
+          "source": "Search Engine Journal",
+          "when": "24 Dec 2026",
+          "url": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/",
+          "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/gemini-google-ads-daily-budgets.jpg",
+          "status": "Earlier update"
         }
       ]
     },
@@ -202,12 +203,12 @@
           "status": "Earlier update"
         },
         {
-          "title": "SEO in 2026: 8 Updates That Changed How Brands Get Found",
-          "summary": "",
-          "source": "DesignRush",
-          "when": "21 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOXg4U2pablVEa2k2MTFtLUkzMWFDSTFiS19WaFBpTmt6cVBjLUFJUGFxLU9nd0M3WmRmdGtsUVQ2UXJLQmNOM0xzbG9IRlNFVURvTlFkcTduSDZtanA1eVptTjdXdEdvX0ZkWEhmVFJnNWVPSHEtMGtRalUtLWZ3XzRsSzlfLTVmVUxN?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
+          "title": "Google says AI overviews are eating into referral traffic",
+          "summary": "Search Engine Roundtable reported on a now-deleted blog post from the search giant that acknowledged a drop in clicks.",
+          "source": "Social Media Today",
+          "when": "23 Dec 2026",
+          "url": "https://www.socialmediatoday.com/news/google-says-ai-overviews-are-eating-into-referral-traffic/886670/",
+          "image": "https://imgproxy.divecdn.com/XzbejQDtjHfXX06NBZx7BVBHOVbpZ4FQ0OgWAPANIY8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjExOTgxOTA1LmpwZw==.webp",
           "status": "Earlier update"
         }
       ]
@@ -331,21 +332,21 @@
           "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-topic-classsificatio-459.jpg"
         },
         {
-          "title": "Amazon rethinks AI shopping strategy, opens platform to third-party agents amid Meta and OpenAI talks",
-          "summary": "",
-          "source": "Storyboard18",
-          "when": "27 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNamNrSmZNSTFkSTZMYXAzTExwOExKeFhidFJaZ3F3NjBiaUgwU3VkZUJmcUJHakpLV0pOa0xoYy1uRWhBMFFMQWxFZE10UlFhaTFoUmYtY0lXbDlGRE9udExta3I5MlhEak1hZFAtRHlld2ZXQ1ptT0JQZ1hjUF8zcXJfY2pTZTFoTDdtZWd1bTRVTFRBTDd1NlRxNmJUd0tiRVJYMXF6cDFvTHFfYjMtMGNQdnFwVEtQNi1sYy1hN2xpNFU1REh6V2dtaXJNOG9RM3k4blNCU3I1c0cxcFdFdF8tNjNrcWNf0gHuAUFVX3lxTE1Kb0QwU2YtWTJPSUtBcnRGLWlmaXZuNkRFUWdVcERiTGxaZHQ2dG95R2VzOEo5NHhkUUtrV2tjNHVCQlVqTEdoTk1sTll5eFNfSV9lLU5ycTFmU0pnUlhoS1h1NFR0aHYxZk5UNWU3NFdoUGNmajRmVDVQSE1xSkNnMUJ2bmFzN3d4OGtQREVHbWxBNkxqbk9EUWFDOEVSWVpMTHRoUE5BeEZFNTMxMkRQd1lmaHVXOW9xZE9Wd0F4d202dE04VU5Na3YtLVFESWotT2doaTg2bE5DSHQ0enMwQ0tRdmhMVTZPUzR2b2c?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
-          "status": "Earlier update"
-        },
-        {
           "title": "Fashion’s AI shopping agents need a better brief from brands",
           "summary": "A product page may describe a dress as an embroidered maxi, but that tells the assistant little about how formal it is.",
           "source": "Digiday",
           "when": "23 Dec 2026",
           "url": "https://digiday.com/marketing/fashions-ai-shopping-agents-need-a-better-brief-from-brands/",
           "image": "https://digiday.com/wp-content/uploads/sites/3/2026/06/ai-beauty-digiday.webp",
+          "status": "Earlier update"
+        },
+        {
+          "title": "Amazon rethinks AI shopping strategy, opens platform to third-party agents amid Meta and OpenAI talks",
+          "summary": "",
+          "source": "Storyboard18",
+          "when": "27 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNamNrSmZNSTFkSTZMYXAzTExwOExKeFhidFJaZ3F3NjBiaUgwU3VkZUJmcUJHakpLV0pOa0xoYy1uRWhBMFFMQWxFZE10UlFhaTFoUmYtY0lXbDlGRE9udExta3I5MlhEak1hZFAtRHlld2ZXQ1ptT0JQZ1hjUF8zcXJfY2pTZTFoTDdtZWd1bTRVTFRBTDd1NlRxNmJUd0tiRVJYMXF6cDFvTHFfYjMtMGNQdnFwVEtQNi1sYy1hN2xpNFU1REh6V2dtaXJNOG9RM3k4blNCU3I1c0cxcFdFdF8tNjNrcWNf0gHuAUFVX3lxTE1Kb0QwU2YtWTJPSUtBcnRGLWlmaXZuNkRFUWdVcERiTGxaZHQ2dG95R2VzOEo5NHhkUUtrV2tjNHVCQlVqTEdoTk1sTll5eFNfSV9lLU5ycTFmU0pnUlhoS1h1NFR0aHYxZk5UNWU3NFdoUGNmajRmVDVQSE1xSkNnMUJ2bmFzN3d4OGtQREVHbWxBNkxqbk9EUWFDOEVSWVpMTHRoUE5BeEZFNTMxMkRQd1lmaHVXOW9xZE9Wd0F4d202dE04VU5Na3YtLVFESWotT2doaTg2bE5DSHQ0enMwQ0tRdmhMVTZPUzR2b2c?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "image": "",
           "status": "Earlier update"
         }
       ]

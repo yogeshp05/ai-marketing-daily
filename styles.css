@@ -97,3 +97,6 @@
 @media(min-width:761px){
   .grid:has(> .story:only-child) > .story > .cover{grid-column:1;grid-row:1 / span 5;aspect-ratio:4/3;margin:0}
 }
+
+/* Banner under the site name. The sides are trimmed on narrow screens. */
+.banner{display:block;width:100%;height:clamp(96px,14vw,168px);object-fit:cover;margin:0 0 14px}

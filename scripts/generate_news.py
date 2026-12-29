@@ -123,6 +123,16 @@ DISCOVERY_QUERIES = {
     "Ecommerce": ['ecommerce AI agents shopping advertising update', 'agentic commerce retail AI announcement'],
 }
 
+# Extra searches that only feed the 30-day archive, one per ad platform.
+ARCHIVE_QUERIES = {
+    "Google Ads": '"Google Ads" when:30d',
+    "Microsoft Ads": '"Microsoft Advertising" when:30d',
+    "Meta Ads": 'Meta ads advertisers when:30d',
+    "Amazon Ads": '"Amazon Ads" when:30d',
+    "TikTok Ads": 'TikTok ads advertisers when:30d',
+    "LinkedIn Ads": '"LinkedIn ads" when:30d',
+}
+
 TRUSTED_DOMAINS = (
     "blog.google", "support.google.com", "developers.google.com",
     "about.ads.microsoft.com", "learn.microsoft.com", "business.linkedin.com", "linkedin.com",
@@ -262,7 +272,8 @@ PLATFORM_TERMS = {
 }
 # Reference pages, forum threads and listicles that are indexed as news but are not updates.
 ARCHIVE_NOISE = re.compile(
-    r"\b(class|interface|enum)$|: page \d+$|google ads community|\bblog$|^google ads help$|^who's suing ai|^(the )?(top )?\d+ best\b|\balternatives\b",
+    r"\b(class|interface|enum)$|: page \d+$|google ads community|\bblog$|^google ads help$|^who's suing ai|^(the )?(top )?\d+ best\b|\balternatives\b"
+    r"|\(20\d\d\)$|- google ads us$|^how much do\b",
     re.I,
 )
 
@@ -275,6 +286,11 @@ def is_archive_noise(category, title, source):
         return True
     if SOCIAL_PUBLISHERS.get(publisher, category) != category:
         return True
+    # Protocol reference pages have one- or two-word titles; month indexes are bare dates.
+    if publisher == "model context protocol" and len(title.split()) < 3:
+        return True
+    if re.fullmatch(r"[\d/\s-]+", title):
+        return True
     # Help-centre forum threads are phrased as questions or requests.
     if publisher == "google help" and re.search(r"\?$|^(plz|please)\b", title, re.I):
         return True
@@ -284,15 +300,29 @@ def is_archive_noise(category, title, source):
 
 def archive_platform(category, title, source):
     """Return the platform a story really concerns, or "" when it does not fit an ad platform."""
-    if category not in PLATFORM_TERMS:
-        return category
     def mentions(name, text):
         return re.search(r"\b(?:" + PLATFORM_TERMS[name] + r")\b", text, re.I)
+    if category not in PLATFORM_TERMS:
+        # Ad news about exactly one platform belongs with that platform.
+        named = [name for name in PLATFORM_TERMS if mentions(name, title)]
+        if len(named) == 1 and re.search(r"\bads?\b|\badvertis", title, re.I):
+            return named[0]
+        return category
     for text in (title, source):
         for name in [category] + [n for n in PLATFORM_TERMS if n != category]:
             if mentions(name, text):
                 return name
     return ""
+
+def is_official(platform, source):
+    """On an ad platform's list, only that platform's own publishers count as official."""
+    publisher = source.lower()
+    if publisher not in OFFICIAL_PUBLISHERS:
+        return False
+    if platform not in PLATFORM_TERMS:
+        return True
+    extra = {"Google Ads": r"|the keyword", "Meta Ads": r"|about\.fb\.com"}.get(platform, "")
+    return bool(re.search(PLATFORM_TERMS[platform] + extra, publisher))
 
 def archive_key(title):
     return re.sub(r"\W+", " ", title.lower()).strip()
@@ -309,11 +339,16 @@ def archive_item(category, raw):
     platform = archive_platform(category, title, source)
     if not platform:
         return None
+    # Microsoft's own feed is mostly cloud and security news, so keep only the advertising part.
+    if platform == "Microsoft Ads" and source.lower() == "microsoft" and not re.search(
+        r"\b(ads?|advertis\w*|campaigns?|bing|performance max|monetize|geo|clarity)\b", title, re.I
+    ):
+        return None
     return {
         "platform": platform,
         "title": title,
         "source": source,
-        "official": source.lower() in OFFICIAL_PUBLISHERS,
+        "official": is_official(platform, source),
         "date": raw["date"],
         "url": raw["url"],
     }
@@ -570,12 +605,15 @@ def main():
         tasks.extend((category, query, "official-domain Google News RSS discovery") for query in queries)
     for category, queries in DISCOVERY_QUERIES.items():
         tasks.extend((category, query, "broader Google News RSS discovery") for query in queries)
+    tasks.extend((category, query, "30-day archive") for category, query in ARCHIVE_QUERIES.items())
 
     # Run bounded parallel searches so the frequent refresh schedule is practical.
     with ThreadPoolExecutor(max_workers=8) as pool:
         for category, query, method, items, month in pool.map(run_research_query, tasks):
-            collected[category].extend(items)
             archive_candidates.extend((category, raw) for raw in month)
+            if method == "30-day archive":
+                continue
+            collected[category].extend(items)
             audit.append({
                 "category": category, "query": query, "method": method,
                 "candidate_count": len(items),

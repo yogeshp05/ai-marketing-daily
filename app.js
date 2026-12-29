@@ -1,85 +1,47 @@
 const dataUrl='data.json';
 const fallbackDataUrl='https://raw.githubusercontent.com/yogeshp05/ai-marketing-daily/main/data.json';
 
-// Stories without a usable source image get an illustration drawn here from the headline: oversized
-// objects, long shadows and tiny figures in a few flat colors. The same headline always gives the
-// same drawing, so nothing has to be stored or maintained.
+// Stories without a usable source image get an illustration drawn here from the headline: one paper
+// cut-out object with print dots and a hard shadow, on a flat color. The same headline always gives
+// the same drawing, so nothing has to be stored or maintained.
 const sectionColors={
-  'google ads':'#1f6b52','microsoft ads':'#1f4fa3','meta ads':'#3b3f9c','amazon ads':'#a8641a',
-  'tiktok ads':'#7a2f63','linkedin ads':'#1d5f8f','search & seo':'#58702a','analytics':'#14707a',
-  'ai & agents':'#5a3d9a','creative ai & design':'#96386b','martech & automation':'#345a7c','ecommerce':'#8a4a24'
+  'google ads':'#1c6b4c','microsoft ads':'#1d4fae','meta ads':'#4338b0','amazon ads':'#b04e12',
+  'tiktok ads':'#8a2466','linkedin ads':'#0f5f96','search & seo':'#4f6f1c','analytics':'#0d6f7c',
+  'ai & agents':'#5b2fb0','creative ai & design':'#a82a62','martech & automation':'#2f5878','ecommerce':'#96411f'
 };
-// Drawing helpers for a 320x180 canvas. Colors: m = section color, c = cream, r = red, o = ochre, k = ink,
-// sh = shaded face, hl = lit face, sd = cast shadow. Light falls from the upper left.
-const poly=(points,color)=>'<polygon class="'+color+'" points="'+points.join(' ')+'"/>';
-const dot=(x,y,r,color)=>'<circle class="'+color+'" cx="'+x+'" cy="'+y+'" r="'+r+'"/>';
-const line=(x1,y1,x2,y2,color,width)=>'<path class="ln '+color+'" style="stroke-width:'+width+'" d="M'+x1+' '+y1+'L'+x2+' '+y2+'"/>';
-const shadow=points=>poly(points,'sd');
-// A block at (x, y), its front-bottom-left corner, with depth d running back to the right.
-// Raised blocks cast no shadow of their own on the ground.
-const box=(x,y,w,h,d,color,raised=false)=>{
-  const u=d/2,sx=h*.8,sy=h*.24,top=[x,y-h,x+d,y-h-u,x+w+d,y-h-u,x+w,y-h],side=[x+w,y,x+w+d,y-u,x+w+d,y-h-u,x+w,y-h];
-  return (raised?'':shadow([x,y,x+sx,y+sy,x+w+sx,y+sy,x+w+d+sx,y-u+sy,x+w+d,y-u]))+poly([x,y,x+w,y,x+w,y-h,x,y-h],color)+
-    poly(side,color)+poly(side,'sh')+poly(top,color)+poly(top,'hl');
-};
-const person=(x,y,k,color='k')=>'<g transform="translate('+x+' '+y+') scale('+k+')">'+
-  '<path class="sd" d="M-2 0L10 4.5 13 3.2 2 0z"/><path class="'+color+'" d="M-2.3 0l.5-6-.9-.3.4-5.200Q0-13 2.3-11.500l.4 5.2-.9.3.5 6H.5L0-5-.5 0z"/>'+
-  '<circle class="'+color+'" cx="0" cy="-14" r="1.9"/></g>';
-const coins=(x,y,r,count,color)=>{
-  const h=count*7;
-  let out=shadow([x-r,y,x-r+h*.8,y+h*.24+6,x+r+h*.8,y+h*.24+6,x+r,y]);
-  for(let i=0;i<count;i++){
-    const t=y-i*7;
-    out+='<path class="'+color+'" d="M'+(x-r)+' '+(t-6)+'v6a'+r+' 7 0 0 0 '+2*r+' 0v-6z"/><path class="sh" d="M'+x+' '+(t-6)+'v13a'+r+' 7 0 0 0 '+r+' -7v-6z"/>'+
-      '<ellipse class="'+color+'" cx="'+x+'" cy="'+(t-6)+'" rx="'+r+'" ry="7"/><ellipse class="hl" cx="'+x+'" cy="'+(t-6)+'" rx="'+r+'" ry="7"/>';
-  }
-  return out;
-};
-const flag=(x,y)=>line(x,y,x,y-24,'k',2)+poly([x,y-24,x+16,y-19,x,y-13],'r');
-const wall=(x,y,w)=>poly([x,y,x+w,y-14,x+w,y-44,x,y-34],'m')+poly([x,y,x+w,y-14,x+w,y-44,x,y-34],'sh');
-const stripes=(x,y,w)=>poly([x,y,x+w,y-6,x+w,y,x,y+7],'c')+[0,2,4,6].map(i=>{
-  const s=w/8,p=x+i*s,f=n=>y-6*(n-x)/w;
-  return poly([p,f(p),p+s,f(p+s),p+s,f(p+s)+6.5,p,f(p)+6.8],'r');
-}).join('');
-const slab=(x,y,w,h,raised)=>box(x,y,w,h,7,'c',raised)+poly([x+6,y-h+7,x+w-6,y-h+7,x+w-6,y-h+16,x+6,y-h+16],'m')+
-  [0,1,2,3].map(i=>y-h+23+i*8).filter(t=>t<y-6).map((t,i)=>poly([x+6,t,x+w-(i%2?16:6),t,x+w-(i%2?16:6),t+3,x+6,t+3],'k')).join('');
-// Each scene: the headline words that call for it, and its drawing.
+// Each scene: the headline words that call for it, and its object on a 320x180 canvas.
+// Fills: b = section color, t = its tint, w = paper, k = ink, a = accent, f = second accent.
+// d1 and d2 = light and heavy print dots; the rest are line styles (see styles.css).
 const scenes={
   policy:[/\b(bans?|banned|bars?|barred|block\w*|polic\w*|rules?|privacy|fraud\w*|alarm|scrambled|unapproved|exclusions?|fines?|sues?|lawsuit|accus\w*|injection|safety|locks?|clause|constitution|watchdog)\b/i,
-    ()=>wall(40,96,240)+box(60,132,34,58,18,'m')+poly([66,88,88,88,88,106,66,106],'k')+shadow([104,134,250,134,262,140,116,140])+box(98,136,8,30,5,'r')+stripes(104,108,146)+box(212,152,34,24,16,'r')+person(150,156,1.2)],
+    '<path class="t" d="M124 84V62a36 36 0 0 1 72 0v22h-15V63a21 21 0 0 0-42 0v21z"/><path class="d2" d="M181 84V63a21 21 0 0 0-21-21V26a36 36 0 0 1 36 36v22z"/><rect class="b" x="106" y="80" width="108" height="78" rx="9"/><path class="d2" d="M160 80h45a9 9 0 0 1 9 9v60a9 9 0 0 1-9 9h-45z"/><rect class="t" x="106" y="80" width="108" height="14" rx="0"/><rect class="st" x="114" y="102" width="92" height="48" rx="4"/><circle class="a" cx="160" cy="118" r="11"/><path class="a" d="M155 122h10l4 22h-18z"/><circle class="k" cx="160" cy="118" r="4"/>'],
   budget:[/\b(budgets?|spend\w*|costs?|pric\w*|revenue|sales?|money|paid|pay|dollars?|roi|bidding|growth|deals?)\b/i,
-    ()=>coins(74,146,20,3,'o')+coins(124,140,20,6,'m')+coins(176,134,20,10,'o')+coins(230,142,20,5,'m')+flag(176,64)+person(186,63,.9)+person(44,140,1.2)],
+    '<path class="a" d="M112 30h96v60h-96z"/><rect class="st" x="118" y="36" width="84" height="48" rx="0"/><circle class="k" cx="160" cy="58" r="13"/><path class="ln" d="M160 49v18M155 53h8a3 3 0 0 1 0 5h-6a3 3 0 0 0 0 5h9"/><rect class="b" x="86" y="62" width="148" height="94" rx="9"/><path class="d1" d="M86 118h148v29a9 9 0 0 1-9 9H95a9 9 0 0 1-9-9z"/><path class="d2" d="M190 62h35a9 9 0 0 1 9 9v76a9 9 0 0 1-9 9h-35z"/><rect class="st" x="93" y="69" width="134" height="80" rx="5"/><path class="t" d="M192 94h48v32h-48a16 16 0 0 1 0-32z"/><circle class="w" cx="199" cy="110" r="6"/>'],
   video:[/\b(videos?|tv|ctv|television|streaming|youtube|film|vizio|reels?|livestreams?)\b/i,
-    ()=>box(84,132,140,86,20,'m')+poly([93,55,215,55,215,123,93,123],'k')+poly([140,70,178,89,140,108],'r')+box(98,142,14,10,8,'o')+box(196,142,14,10,8,'o')+person(56,138,1.4)+person(72,146,1.4)],
+    '<path class="an" d="M136 18l22 26 26-30"/><rect class="b" x="84" y="42" width="152" height="104" rx="12"/><rect class="d2" x="196" y="42" width="40" height="104" rx="12"/><rect class="w" x="94" y="52" width="100" height="84" rx="14"/><rect class="k" x="98" y="56" width="92" height="76" rx="11"/><path class="a" d="M130 74l38 20-38 20z"/><circle class="t" cx="215" cy="68" r="10"/><circle class="k" cx="215" cy="68" r="3"/><circle class="t" cx="215" cy="94" r="7"/><path class="ln" d="M203 112h24M203 119h24M203 126h24"/><path class="k" d="M106 146l-8 18h9l11-18zM214 146l8 18h-9l-11-18z"/>'],
   agent:[/\b(agents?|agentic|robots?|bots?|automat\w*|autonomous|muse|symphony)\b/i,
-    ()=>shadow([128,146,176,166,262,166,196,140])+box(128,146,20,30,10,'k',true)+box(164,146,20,30,10,'k',true)+box(118,118,74,46,22,'m',true)+box(128,68,54,36,18,'m',true)+dot(145,50,6,'c')+dot(167,50,6,'c')+dot(146,50,2.5,'k')+dot(168,50,2.5,'k')+line(155,32,155,20,'k',3)+dot(155,17,4.5,'r')+poly([118,80,110,80,84,110,92,116,118,94],'m')+poly([110,80,84,110,92,116,96,111],'sh')+box(70,120,22,18,12,'r',true)+person(58,146,1.4)+dot(155,95,8,'o')],
+    '<path class="k" d="M157 34V18h6v16z"/><circle class="a" cx="160" cy="15" r="7"/><rect class="t" x="108" y="32" width="104" height="76" rx="15"/><path class="d1" d="M172 32h25a15 15 0 0 1 15 15v46a15 15 0 0 1-15 15h-25z"/><rect class="b" x="96" y="56" width="12" height="28" rx="3"/><rect class="b" x="212" y="56" width="12" height="28" rx="3"/><rect class="k" x="119" y="46" width="82" height="34" rx="9"/><circle class="w" cx="140" cy="63" r="10"/><circle class="w" cx="180" cy="63" r="10"/><circle class="k" cx="142" cy="63" r="4"/><circle class="k" cx="182" cy="63" r="4"/><rect class="w" x="132" y="89" width="56" height="9" rx="2"/><path class="kn" d="M143 89v9M154 89v9M165 89v9M176 89v9"/><path class="b" d="M100 162v-22a24 24 0 0 1 24-24h72a24 24 0 0 1 24 24v22z"/><path class="d2" d="M160 116h36a24 24 0 0 1 24 24v22h-60z"/><rect class="w" x="128" y="130" width="34" height="20" rx="3"/><path class="rn" d="M134 140h6l3-6 5 11 3-5h6"/>'],
   shopping:[/\b(shop\w*|commerce|ecommerce|retail\w*|checkout|merchants?|products?|stores?|sellers?|carousels?|black friday)\b/i,
-    ()=>box(92,142,84,84,28,'r')+poly([120,142,120,112,146,112,146,142],'k')+'<path class="ln k" d="M112 66c0-40 40-40 40 0"/>'+box(208,150,40,42,16,'m')+'<path class="ln k" d="M218 114c0-20 20-20 20 0"/>'+person(133,142,1.2,'c')+person(70,146,1.3)],
+    '<path class="hd" d="M132 64V44a28 28 0 0 1 56 0v20"/><path class="b" d="M100 58h120l10 106H90z"/><path class="d2" d="M190 58h30l10 106h-46z"/><path class="d1" d="M100 58h120l1.5 14H98.500z"/><path class="st" d="M108 80h104l6 74H102z"/><path class="a" d="M150 92l30-8 20 14-8 30-30 8z"/><circle class="k" cx="188" cy="96" r="4"/><path class="kn" d="M160 108l20-6M163 118l18-5"/>'],
   data:[/\b(analytics|data|measur\w*|reports?|reporting|attribution|conversions?|insights?|kpis?|tracking|trends?|study|studies|scores?|findings|count|credit|ranks?)\b/i,
-    ()=>box(66,146,34,26,16,'o')+box(110,142,34,50,16,'m')+box(154,138,34,72,16,'o')+box(198,134,34,92,16,'m')+flag(224,37)+person(90,117,1)+person(212,40,.9)],
+    '<path class="w" d="M98 26h116l10 10v124H98z"/><path class="t" d="M214 26v10h10z"/><rect class="b" x="130" y="18" width="60" height="16" rx="4"/><circle class="k" cx="160" cy="20" r="5"/><rect class="k" x="108" y="46" width="64" height="7" rx="0"/><path class="gr" d="M108 128h106M108 108h106M108 88h106M108 68h106"/><rect class="b" x="114" y="98" width="17" height="30" rx="0"/><rect class="d2" x="123" y="98" width="8" height="30" rx="0"/><rect class="t" x="140" y="82" width="17" height="46" rx="0"/><rect class="d2" x="149" y="82" width="8" height="46" rx="0"/><rect class="b" x="166" y="90" width="17" height="38" rx="0"/><rect class="d2" x="175" y="90" width="8" height="38" rx="0"/><rect class="t" x="192" y="66" width="17" height="62" rx="0"/><rect class="d2" x="201" y="66" width="8" height="62" rx="0"/><path class="rn" d="M118 90l28-20 26 9 32-28"/><circle class="a" cx="204" cy="51" r="5"/><rect class="t" x="108" y="138" width="86" height="5" rx="0"/><rect class="t" x="108" y="147" width="54" height="5" rx="0"/>'],
   search:[/\b(search|seo|geo|ai overviews?|rankings?|visibility|queries|crawl\w*|index\w*|websites?|bing|traffic)\b/i,
-    ()=>slab(66,134,46,66)+slab(118,128,46,66)+shadow([176,146,262,170,276,166,200,136])+'<path class="ln k" style="stroke-width:9" d="M206 98l38 48"/>'+dot(184,72,36,'r')+dot(184,72,27,'lens')+'<path class="hl" d="M166 72a20 20 0 0 1 18-19l3 7a14 14 0 0 0-14 13z"/>'+person(100,160,1.4)],
+    '<path class="b" d="M176 108l14-13 48 50a10 10 0 0 1-14 14z"/><path class="d2" d="M184 101l6-6 48 50a10 10 0 0 1 0 14z"/><circle class="t" cx="142" cy="76" r="56"/><path class="d2" d="M142 20a56 56 0 0 1 0 112z"/><circle class="w" cx="142" cy="76" r="43"/><rect class="k" x="112" y="56" width="60" height="9" rx="4"/><rect class="a" x="112" y="74" width="44" height="6" rx="0"/><rect class="b" x="112" y="85" width="56" height="4" rx="0"/><rect class="b" x="112" y="94" width="38" height="4" rx="0"/><path class="ln" d="M108 62a38 38 0 0 1 22-22"/>'],
   creative:[/\b(image\w*|creatives?|design\w*|visuals?|studio|art|photos?|animat\w*|worlds?)\b/i,
-    ()=>shadow([88,138,196,138,268,164,140,164])+line(110,130,94,150,'k',4)+line(196,130,210,150,'k',4)+box(88,132,128,96,10,'c',true)+poly([96,44,208,44,208,124,96,124],'m')+dot(182,66,11,'o')+poly([96,124,132,78,156,104,172,88,208,124],'k')+poly([132,78,146,124,96,124],'sh')+shadow([236,150,286,164,290,160,246,146])+poly([238,54,250,58,240,138,232,150,228,136],'r')+poly([250,58,240,138,234,137,244,56],'sh')+poly([228,136,240,138,232,150],'c')+person(70,146,1.4)],
+    '<path class="t" d="M158 34c46 0 78 26 78 60 0 24-20 26-38 24-14-2-20 8-14 20 4 10-6 18-26 18-42 0-74-26-74-61s32-61 74-61z"/><path class="d1" d="M84 95c0 35 32 61 74 61 20 0 30-8 26-18-4-8-2-14 3-17-50 4-90-10-103-26z"/><circle class="b" cx="118" cy="76" r="12"/><circle class="a" cx="150" cy="58" r="12"/><circle class="w" cx="188" cy="62" r="12"/><circle class="k" cx="212" cy="88" r="10"/><circle class="k" cx="114" cy="112" r="12"/><circle class="f" cx="156" cy="128" r="9"/><path class="b" d="M226 14l10 7-62 86-10-7z"/><path class="d2" d="M231 17l5 4-62 86-5-4z"/><path class="w" d="M164 100l10 7c-2 12-14 18-26 16 8-4 8-16 16-23z"/>'],
   code:[/\b(apis?|sdk|mcp|developers?|integrations?|connect\w*|code|javascript|version|algorithm|open source)\b/i,
-    ()=>box(52,142,60,74,22,'m')+box(206,142,56,74,22,'o')+shadow([134,150,206,150,226,158,150,158])+box(112,104,94,9,22,'r',true)+'<path class="ln c" d="M76 88l-10 13 10 13M90 88l10 13-10 13"/>'+poly([220,86,246,86,246,94,220,94],'k')+poly([220,102,246,102,246,110,220,110],'k')+person(160,97,1.2)+person(150,164,1.3)],
+    '<rect class="t" x="92" y="22" width="136" height="102" rx="9"/><path class="d2" d="M196 22h23a9 9 0 0 1 9 9v84a9 9 0 0 1-9 9h-23z"/><rect class="w" x="103" y="33" width="114" height="72" rx="9"/><rect class="k" x="107" y="37" width="106" height="64" rx="7"/><path class="wn" d="M140 54l-15 15 15 15M180 54l15 15-15 15"/><path class="rn" d="M166 50l-12 38"/><rect class="k" x="110" y="111" width="22" height="5" rx="0"/><circle class="a" cx="206" cy="114" r="3"/><rect class="b" x="136" y="124" width="48" height="10" rx="0"/><path class="b" d="M90 134h140l12 28H78z"/><path class="d1" d="M90 134h140l12 28H78z"/><path class="ds" d="M98 141h124M94 148h132M92 155h136"/>'],
   message:[/\b(emails?|newsletters?|whatsapp|messag\w*|inbox|sms)\b/i,
-    ()=>box(84,140,136,82,24,'c')+poly([84,58,152,108,220,58],'m')+poly([152,108,220,58,220,63,152,114,84,63,84,58],'sh')+dot(152,104,11,'r')+line(84,140,132,96,'m',2)+line(220,140,172,96,'m',2)+person(64,146,1.4)+box(250,160,14,14,8,'r')],
+    '<path class="w" d="M104 28h112v80H104z"/><rect class="k" x="116" y="40" width="56" height="8" rx="0"/><rect class="t" x="116" y="54" width="88" height="4" rx="0"/><rect class="t" x="116" y="63" width="80" height="4" rx="0"/><rect class="t" x="116" y="72" width="88" height="4" rx="0"/><rect class="a" x="186" y="34" width="20" height="16" rx="0"/><path class="b" d="M82 70l78 52 78-52v84a6 6 0 0 1-6 6H88a6 6 0 0 1-6-6z"/><path class="d2" d="M160 122l78-52v84a6 6 0 0 1-6 6h-72z"/><path class="ln" d="M84 158l58-48M236 158l-58-48"/><circle class="a" cx="160" cy="126" r="13"/><path class="kn" d="M154 126l5 5 8-10"/>'],
   chat:[/\b(chat\w*|gemini|claude|gpt\S*|openai|assistants?|copilot|ai models?|llms?|voice|prompt\w*)\b/i,
-    ()=>shadow([92,134,170,134,196,146,120,146])+box(62,104,108,64,16,'m',true)+poly([84,104,108,104,84,128],'m')+dot(94,72,6,'c')+dot(116,72,6,'c')+dot(138,72,6,'c')+box(176,138,78,46,14,'r')+poly([226,138,240,138,240,156],'r')+poly([188,104,240,104,240,110,188,110],'c')+poly([188,118,224,118,224,124,188,124],'c')+person(146,160,1.4)],
+    '<path class="b" d="M84 26h112a10 10 0 0 1 10 10v58a10 10 0 0 1-10 10h-66l-24 24v-24H84a10 10 0 0 1-10-10V36a10 10 0 0 1 10-10z"/><path class="d2" d="M170 26h26a10 10 0 0 1 10 10v58a10 10 0 0 1-10 10h-26z"/><circle class="w" cx="108" cy="66" r="8"/><circle class="w" cx="140" cy="66" r="8"/><circle class="w" cx="172" cy="66" r="8"/><path class="a" d="M142 86h94a9 9 0 0 1 9 9v36a9 9 0 0 1-9 9h-8v22l-22-22h-64a9 9 0 0 1-9-9V95a9 9 0 0 1 9-9z"/><path class="d1" d="M142 86h94a9 9 0 0 1 9 9v10H133V95a9 9 0 0 1 9-9z"/><rect class="k" x="148" y="102" width="74" height="6" rx="0"/><rect class="k" x="148" y="115" width="52" height="6" rx="0"/>'],
   people:[/\b(creators?|brands?|audiences?|people|customers?|influencers?|b2b|agenc\w*|buyers?|users?|teens|consumers?|community)\b/i,
-    ()=>[[70,120],[104,112],[142,118],[182,110],[222,118],[250,130]].map(p=>person(p[0],p[1],2.2)).join('')+person(88,152,3)+person(206,154,3)+person(148,160,4,'r')],
+    '<circle class="t" cx="108" cy="74" r="21"/><path class="t" d="M70 160c0-40 14-58 38-58s38 18 38 58z"/><path class="d1" d="M108 102c24 0 38 18 38 58h-38zM108 53a21 21 0 0 1 0 42z"/><circle class="t" cx="212" cy="74" r="21"/><path class="t" d="M174 160c0-40 14-58 38-58s38 18 38 58z"/><path class="d2" d="M212 102c24 0 38 18 38 58h-38zM212 53a21 21 0 0 1 0 42z"/><circle class="b" cx="160" cy="54" r="27"/><path class="b" d="M112 162c0-54 18-74 48-74s48 20 48 74z"/><path class="d2" d="M160 88c30 0 48 20 48 74h-48zM160 27a27 27 0 0 1 0 54z"/><path class="a" d="M152 90h16l-3 12 6 36-11 12-11-12 6-36z"/>'],
   billboard:[/\b(ads?|advertis\w*|campaigns?|sponsored|marketing|marketers?|media|promot\w*)\b/i,
-    ()=>line(110,100,110,148,'k',6)+line(206,100,206,142,'k',6)+shadow([106,148,206,142,272,160,170,168])+box(78,112,150,76,14,'m',true)+poly([86,44,220,44,220,104,86,104],'c')+poly([108,66,124,66,152,50,152,98,124,82,108,82],'r')+poly([108,74,152,74,152,98,124,82,108,82],'sh')+'<path class="ln k" style="stroke-width:4" d="M164 62c8 7 8 17 0 24M176 54c14 12 14 28 0 40"/>'+line(240,150,228,82,'o',3)+line(248,150,236,82,'o',3)+[0,1,2,3,4,5].map(i=>line(238-i*1.9,140-i*11,247-i*1.9,140-i*11,'o',2)).join('')+person(238,108,1.1)+person(74,146,1.3)],
+    '<path class="t" d="M84 70h34v44H84a12 12 0 0 1-12-12V82a12 12 0 0 1 12-12z"/><path class="d1" d="M72 94h46v20H84a12 12 0 0 1-12-12z"/><path class="k" d="M96 112h22l12 44a5 5 0 0 1-5 6h-14a5 5 0 0 1-5-4z"/><path class="b" d="M118 70l84-44v132l-84-44z"/><path class="d2" d="M118 92h84v66l-84-44z"/><path class="ln" d="M118 74l84-44M118 110l84 44"/><ellipse class="w" cx="202" cy="92" rx="17" ry="66"/><ellipse class="k" cx="203" cy="92" rx="11" ry="55"/><ellipse class="a" cx="201" cy="92" rx="6" ry="16"/><path class="an" d="M230 60l22-14M234 92h26M230 124l22 14"/>'],
   news:[/$^/,
-    ()=>box(92,144,120,20,34,'m')+box(98,124,112,14,32,'c',true)+box(90,110,122,16,34,'o',true)+box(100,94,110,14,32,'c',true)+poly([152,76,216,76,226,71,206,71],'sd')+slab(148,76,54,50,true)+person(130,76,1.2)+person(70,146,1.4)]
+    '<path class="w" d="M92 26h118v136H104a12 12 0 0 1-12-12z"/><path class="t" d="M210 50h26v98a13 13 0 0 1-26 0z"/><path class="d2" d="M210 50h26v98a13 13 0 0 1-26 0z"/><rect class="k" x="104" y="38" width="94" height="17" rx="0"/><path class="ds" d="M112 46.500h78"/><rect class="b" x="104" y="63" width="50" height="42" rx="0"/><path class="w" d="M104 105l18-26 14 14 8-8 10 20z"/><circle class="a" cx="143" cy="74" r="5"/><path class="gk" d="M162 66h36M162 75h36M162 84h30M162 93h36M162 102h28M104 116h94M104 125h94M104 134h80M104 143h94M104 152h60"/>']
 };
-const backdrops=[
-  '<path class="sky1" d="M0 0h320v98L0 112z"/>',
-  '<path class="sky2" d="M0 0h320v110L0 92z"/>',
-  '<path class="sky1" d="M0 0h320v104H0z"/><circle class="o" cx="262" cy="36" r="17"/>',
-  '<path class="sky2" d="M0 0h320v96L0 110z"/><path class="m" opacity=".3" d="M0 70l70-7v41L0 110zM250 58l70-10v48l-70 3z"/>'
-];
 const hash=text=>[...String(text)].reduce((h,c)=>Math.imul(h^c.charCodeAt(0),16777619)>>>0,2166136261);
 // Prefers a scene that the section has not used yet, so that neighbors look different.
 const pickScene=(title,used)=>{
@@ -91,10 +53,12 @@ const pickScene=(title,used)=>{
 const cover=(title,section,used=new Set(),hidden=false)=>{
   const h=hash(title);
   const color=sectionColors[String(section||'').toLowerCase()]||'#3f3b35';
-  const name=pickScene(String(title||''),used);
-  const flip=name!=='video'&&(h>>>7)%2;
-  return '<div class="cover" style="--cover:'+color+'" aria-hidden="true"'+(hidden?' hidden':'')+'>'+
-    '<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">'+'<g'+(flip?' transform="matrix(-1 0 0 1 320 0)"':'')+'>'+backdrops[(h>>>4)%4]+scenes[name][1]()+'</g></svg>'+
+  const art=scenes[pickScene(String(title||''),used)][1];
+  // Backgrounds rotate through a section, so that neighbors differ.
+  const ground=(hash(section)+used.size)%4;
+  const tilt=[-6,-3,3,6][(h>>>7)%4];
+  return '<div class="cover ground'+ground+'" style="--cover:'+color+'" aria-hidden="true"'+(hidden?' hidden':'')+'>'+
+    '<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice"><g transform="rotate('+tilt+' 160 92)">'+art+'</g></svg>'+
     '<span class="cover-label">Illustration</span></div>';
 };
 // A source image that fails to load is swapped for the illustration that follows it.

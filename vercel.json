@@ -2,6 +2,6 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "installCommand": "",
-  "buildCommand": "mkdir -p dist && cp index.html app.js month.js styles.css favicon.svg data.json archive.json dist/",
+  "buildCommand": "mkdir -p dist && cp index.html app.js month.js styles.css favicon.svg banner.svg data.json archive.json dist/",
   "outputDirectory": "dist"
 }

@@ -73,7 +73,7 @@ function story(s){
   const why=s.why||'';
   const use=s.use_case||'';
   const status=s.status||'';
-  return '<article class="story">'+storyArt(s.image,s.title,s.section,s.source)+'<div class="meta">'+safeText(status?status+' · ':'')+safeText(s.source||'Adzette')+' · '+safeText(s.when||'')+'</div><h4><a href="'+(s.url||'#')+'" target="_blank" rel="noopener">'+safeText(s.title||'Untitled story')+'</a></h4><p><strong>What happened:</strong> '+safeText(body)+'</p>'+(why?'<p><strong>Why it matters:</strong> '+safeText(why)+'</p>':'')+(use?'<p><strong>Practical use case:</strong> '+safeText(use)+'</p>':'')+'</article>';
+  return '<article class="story">'+storyArt(s.image,s.title,s.section,s.source)+'<div class="meta">'+safeText(status?status+' · ':'')+safeText(s.source||'Adzette')+' · '+safeText(s.when||'')+'</div><h4><a href="'+(s.url||'#')+'" target="_blank" rel="noopener">'+safeText(s.title||'Untitled story')+'</a></h4>'+(body?'<p>'+safeText(body)+'</p>':'')+(why?'<p><strong>Why it matters:</strong> '+safeText(why)+'</p>':'')+(use?'<p><strong>Practical use case:</strong> '+safeText(use)+'</p>':'')+'</article>';
 }
 function slug(s){return s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/(^-|-$)/g,'')}
 init().catch(error=>{

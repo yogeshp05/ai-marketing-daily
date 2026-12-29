@@ -2,7 +2,7 @@ import json
 import re
 import html
 import ssl
-from urllib.parse import urljoin, quote_plus
+from urllib.parse import parse_qsl, quote_plus, urlencode, urljoin, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
@@ -132,6 +132,25 @@ ARCHIVE_QUERIES = {
     "LinkedIn Ads": '"LinkedIn ads" when:30d',
 }
 
+# Publishers' own feeds supply direct article links, descriptions and photos, which Google News does not.
+# Only add feeds that the publisher's robots.txt allows automated readers to fetch.
+PUBLISHER_FEEDS = {
+    "PPC Land": "https://ppc.land/rss/",
+    "Search Engine Land": "https://searchengineland.com/feed",
+    "Search Engine Journal": "https://www.searchenginejournal.com/feed/",
+    "Search Engine Roundtable": "https://feeds.seroundtable.com/SearchEngineRoundtable1",
+    "Social Media Today": "https://www.socialmediatoday.com/feeds/news/",
+    "MarTech": "https://martech.org/feed/",
+    "Digiday": "https://digiday.com/feed/",
+    "AdExchanger": "https://www.adexchanger.com/feed/",
+    "blog.google": "https://blog.google/products/ads-commerce/rss/",
+    "Meta Newsroom": "https://about.fb.com/news/feed/",
+    "OpenAI": "https://openai.com/news/rss.xml",
+}
+# These cover far more than marketing, so they only add details to stories found by the searches.
+DETAIL_ONLY_FEEDS = {"Meta Newsroom", "OpenAI"}
+DESCRIPTION_LIMIT = 220
+
 def clean_url(value):
     value = html.unescape((value or "").strip())
     if not re.match(r"^https?://", value):
@@ -179,6 +198,69 @@ def fetch_feed_items(query):
         })
     return items
 
+def plain_text(value):
+    # Some feeds escape their HTML twice.
+    text = html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(value or "")))
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", text)).strip()
+
+def short_description(value, title):
+    """A short excerpt of the publisher's own description, or "" when it adds nothing to the headline."""
+    text = re.sub(r"\s*The post .{0,300} appeared first on .*$", "", plain_text(value))
+    text = re.sub(r"\s*(\[?(…|\.\.\.)\]?|\(?(Read|Continue reading)( the full| more)?\b.{0,60})\s*$", "…", text).strip()
+    if len(text) < 40 or archive_key(text) == archive_key(title):
+        return ""
+    if len(text) <= DESCRIPTION_LIMIT:
+        return text
+    head = text[:DESCRIPTION_LIMIT]
+    sentence = re.match(r"(.{80,}[.!?])\s", head)
+    return sentence.group(1) if sentence else head.rsplit(" ", 1)[0].rstrip(" ,;:–—-") + "…"
+
+def without_tracking(url):
+    parts = urlsplit(clean_url(url))
+    query = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True) if not k.lower().startswith("utm_")]
+    return urlunsplit(parts._replace(query=urlencode(query)))
+
+def feed_image(node):
+    media = "{http://search.yahoo.com/mrss/}"
+    for tag in (media + "content", media + "thumbnail", "enclosure"):
+        for found in node.iter(tag):
+            kind = found.get("medium") or found.get("type") or "image"
+            if kind.startswith("image") and (found.get("url") or "").startswith("https://"):
+                return found.get("url")
+    text = " ".join(node.findtext(tag) or "" for tag in ("description", "{http://purl.org/rss/1.0/modules/content/}encoded"))
+    match = re.search(r"""<img[^>]+src=["'](https://[^"']+)["']""", html.unescape(text))
+    return html.unescape(match.group(1)) if match else ""
+
+def read_publisher_feed(url):
+    request = Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; Adzette/1.0; +https://adzette.vercel.app)"})
+    with urlopen(request, timeout=20, context=ssl.create_default_context()) as response:
+        return response.read(5_000_000)
+
+def fetch_publisher_items(feed):
+    source, feed_url = feed
+    try:
+        root = ET.fromstring(read_publisher_feed(feed_url))
+    except Exception as error:
+        print(f"[publisher feed] {source}: unavailable ({type(error).__name__})")
+        return []
+    items = []
+    for node in root.findall(".//item"):
+        title = plain_text(node.findtext("title"))
+        url = without_tracking(node.findtext("link"))
+        published = parse_date(node.findtext("pubDate") or "")
+        if not title or not url or not published or published < ARCHIVE_WINDOW:
+            continue
+        items.append({
+            "title": title,
+            "url": url,
+            "source": source,
+            "date": published.astimezone(IST).strftime("%Y-%m-%d"),
+            "description": short_description(node.findtext("description"), title),
+            "image": feed_image(node),
+        })
+    print(f"[publisher feed] {source}: {len(items)} items")
+    return items
+
 # Publisher names, as Google News reports them, that belong to the platforms themselves.
 OFFICIAL_PUBLISHERS = {
     "google", "google help", "blog.google", "google blog", "google for developers", "the keyword",
@@ -213,6 +295,9 @@ def is_archive_noise(category, title, source):
     if SOCIAL_PUBLISHERS.get(publisher, category) != category:
         return True
     # Protocol reference pages have one- or two-word titles; month indexes are bare dates.
+    # PPC Land publishes glossary entries in the same feed as its news.
+    if publisher == "ppc land" and len(title.split()) < 6:
+        return True
     if publisher == "model context protocol" and len(title.split()) < 3:
         return True
     if re.fullmatch(r"[\d/\s-]+", title):
@@ -270,7 +355,7 @@ def archive_item(category, raw):
         r"\b(ads?|advertis\w*|campaigns?|bing|performance max|monetize|geo|clarity)\b", title, re.I
     ):
         return None
-    return {
+    item = {
         "platform": platform,
         "title": title,
         "source": source,
@@ -278,6 +363,19 @@ def archive_item(category, raw):
         "date": raw["date"],
         "url": raw["url"],
     }
+    item.update({key: raw[key] for key in ("description", "image") if raw.get(key)})
+    return item
+
+def add_publisher_details(item, raw):
+    """Swap a Google News redirect for the publisher's own link, and fill in missing details."""
+    if is_google_redirect(item["url"]):
+        item["url"] = raw["url"]
+    for key in ("description", "image"):
+        if raw.get(key) and not item.get(key):
+            item[key] = raw[key]
+
+def is_google_redirect(url):
+    return urlsplit(url).netloc == "news.google.com"
 
 def load_archive():
     try:
@@ -285,8 +383,11 @@ def load_archive():
     except FileNotFoundError:
         return []
 
-def update_archive(candidates):
-    """Merge (category, raw item) pairs into archive.json and drop anything past the window."""
+def update_archive(candidates, publisher_items=()):
+    """Merge new stories into archive.json and drop anything past the window.
+
+    candidates are (category, raw item) pairs from the searches; publisher_items come from PUBLISHER_FEEDS.
+    """
     cutoff = ARCHIVE_WINDOW.astimezone(IST).strftime("%Y-%m-%d")
     merged = {archive_key(item["title"]): item for item in load_archive()}
     for category, raw in candidates:
@@ -294,6 +395,15 @@ def update_archive(candidates):
         if item:
             # Existing entries win so that repeated runs do not rewrite the file.
             merged.setdefault(archive_key(item["title"]), item)
+    for raw in publisher_items:
+        existing = merged.get(archive_key(raw["title"]))
+        if existing:
+            add_publisher_details(existing, raw)
+        elif raw["source"] not in DETAIL_ONLY_FEEDS:
+            category = feed_category(raw["title"])
+            item = archive_item(category, raw) if category else None
+            if item and fits_section(item):
+                merged[archive_key(item["title"])] = item
     recent = sorted((i for i in merged.values() if i["date"] >= cutoff), key=lambda i: i["title"])
     recent.sort(key=lambda i: i["date"], reverse=True)
     items = []
@@ -357,6 +467,17 @@ def fits_section(item):
         return False
     return has_term(SECTION_TOPICS[item["platform"]], title)
 
+def feed_category(title):
+    """Section for a story from a general feed: the platform its ad news concerns, or the first topic it names."""
+    def first_match(patterns):
+        found = [(match.start(), name) for name, pattern in patterns.items()
+                 if (match := re.search(r"\b(?:" + pattern + r")(?!\w)", title, re.I))]
+        return min(found)[1] if found else ""
+    platform = first_match(PLATFORM_TERMS)
+    if platform and has_term(AD_TOPIC, title):
+        return platform
+    return first_match(SECTION_TOPICS)
+
 def age_days(item):
     return max(0, (NOW_IST.date() - datetime.strptime(item["date"], "%Y-%m-%d").date()).days)
 
@@ -366,6 +487,7 @@ def story_score(item, daily_decay=0.3):
     score = 3 if item["official"] or item["source"].lower() in TRADE_PRESS else 0
     score += 3 if has_term(UPDATE_TERMS, title) else 0
     score += 2 if has_term(AD_TOPIC, title) else 0
+    score += 1 if item.get("description") else 0
     score -= 5 if re.search(NOT_NEWS, title, re.I) else 0
     return score - daily_decay * age_days(item)
 
@@ -396,30 +518,17 @@ def select_stories(archive):
                 break
     return chosen
 
-def marketing_impact(category):
-    if category in ("Google Ads", "Microsoft Ads", "Meta Ads", "TikTok Ads"):
-        return "For marketers, the practical impact is how this changes campaign setup, automation, measurement, creative control or optimization workflows."
-    if category == "Search & SEO":
-        return "For search teams, the key implication is how this changes visibility, query behavior, content strategy, or measurement in AI-driven search."
-    if category == "Analytics":
-        return "For performance teams, the important question is how this changes attribution, conversion quality, reporting or optimization signals."
-    if category == "Ecommerce":
-        return "For ecommerce teams, this can affect discovery, product feeds, agentic shopping, conversion paths or advertising efficiency."
-    return "For marketers, the useful angle is whether this creates a practical new capability, workflow, integration or automation opportunity."
-
 def display_date(item):
     return datetime.strptime(item["date"], "%Y-%m-%d").strftime("%-d %b %Y")
 
-def make_story(item, category):
-    summary = item["title"]
-    if not summary.endswith((".", "!", "?")):
-        summary += "."
+def make_story(item):
     story = {
         "title": item["title"],
-        "summary": (summary + " " + marketing_impact(category))[:900],
+        "summary": item.get("description", ""),
         "source": item["source"],
         "when": display_date(item),
         "url": item["url"],
+        "image": item.get("image", ""),
     }
     if age_days(item) > 1:
         story["status"] = "Earlier update"
@@ -479,40 +588,19 @@ def fetch_og_image(url):
         pass
     return ""
 
-def fetch_relevant_image(title, source=""):
-    try:
-        query = f"{title} {source}".strip()
-        api = ("https://commons.wikimedia.org/w/api.php?action=query&generator=search"
-               f"&gsrsearch={quote_plus(query)}&gsrnamespace=6&gsrlimit=5"
-               "&prop=imageinfo&iiprop=url&iiurlwidth=1200&format=json&origin=*")
-        request = Request(api, headers={"User-Agent": "AI-Marketing-Daily/1.0"})
-        with urlopen(request, timeout=12, context=ssl.create_default_context()) as response:
-            data = json.loads(response.read(1000000).decode("utf-8", errors="ignore"))
-        for page in data.get("query", {}).get("pages", {}).values():
-            info = (page.get("imageinfo") or [{}])[0]
-            image = info.get("thumburl") or info.get("url")
-            if image and re.match(r"^https?://", image):
-                return image
-    except Exception:
-        pass
-    return ""
-
 def add_images(payload):
-    # Keep frequent refreshes fast: fetch article artwork for the lead and top story per section.
-    # The frontend already has a graceful generated fallback for stories without an image.
-    items = [payload["lead"]]
-    for section in payload["sections"]:
-        stories = section.get("stories", [])
-        for idx, story in enumerate(stories):
-            story["image"] = ""
-            if idx == 0:
-                items.append(story)
-    cache = {}
-    for item in items:
-        url = clean_url(item.get("url"))
-        if url not in cache:
-            cache[url] = fetch_og_image(url) if url else ""
-        item["image"] = cache[url]
+    """Look up a photo on the article page when the feed had none. Google News links lead to no article page."""
+    try:
+        previous = json.loads(DATA_PATH.read_text(encoding="utf-8"))
+        known = {s["url"]: s.get("image") for section in previous["sections"] for s in section["stories"]}
+    except (OSError, ValueError, KeyError):
+        known = {}
+    stories = [story for section in payload["sections"] for story in section["stories"]]
+    missing = [s for s in stories if not s["image"] and not is_google_redirect(s["url"])]
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        for story, image in zip(missing, pool.map(lambda s: known.get(s["url"]) or fetch_og_image(s["url"]), missing)):
+            story["image"] = image
+    payload["lead"]["image"] = next((s["image"] for s in stories if s["url"] == payload["lead"]["url"]), "")
     return payload
 
 def validate(payload):
@@ -552,9 +640,10 @@ def main():
         for category, query, method, items in pool.map(run_research_query, tasks):
             candidates.extend((category, raw) for raw in items)
             audit.append((category, query, method, len(items)))
+        publisher_items = [item for items in pool.map(fetch_publisher_items, PUBLISHER_FEEDS.items()) for item in items]
 
     # The archive survives failed searches, so the edition can always be rebuilt from it.
-    archive = update_archive(candidates)
+    archive = update_archive(candidates, publisher_items)
     selected = select_stories(archive)
     ranked = sorted(
         (item for items in selected.values() for item in items),
@@ -565,12 +654,12 @@ def main():
         return
 
     lead_item = ranked[0]
-    lead = make_story(lead_item, lead_item["platform"])
+    lead = make_story(lead_item)
     payload = {
         "date": NOW_IST.strftime("%-d %B %Y"),
         "lead": {
             "title": lead["title"],
-            "deck": lead["summary"],
+            "deck": lead["summary"] or f"Reported by {lead['source']} on {lead['when']}.",
             "url": lead["url"],
             "source": lead["source"],
             "when": lead["when"],
@@ -578,13 +667,13 @@ def main():
         "note": "Each section shows the strongest updates from the past two weeks, or the best one from the past month when news was quiet. Search indexing can delay or miss very recent announcements, so coverage is not exhaustive.",
         "ticker": [item["title"] for item in ranked[:8]],
         "sections": [
-            {"name": category, "stories": [make_story(item, category) for item in selected[category]]}
+            {"name": category, "stories": [make_story(item) for item in selected[category]]}
             for category in CATEGORIES
         ],
         "summary": build_cross_source_summary(archive),
         "engine": {
             "model": "none",
-            "research": "official-domain Google News RSS searches first, then broader news discovery and source-page metadata",
+            "research": "official-domain and broader Google News RSS searches, plus publishers' own feeds",
             "window": f"best of the past {RECENT_DAYS} days per section, falling back to {ARCHIVE_DAYS} days",
             "refresh_target": "every 5 minutes; scheduled runs and search indexing may be delayed",
             "api_credits_required": False,

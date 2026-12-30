@@ -31,6 +31,14 @@
   },
   {
    "platform": "Google Ads",
+   "title": "Gemini gains access to campaign management in Google Ads",
+   "source": "MarkHub24",
+   "official": false,
+   "date": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMGNoUFFVNWhPU3NNZFkzamZ4ZFppUUlsdkNJLS1ZbUhpRTJ2NU00eTlrcjdQOFdER2JlNzVyODh1dENaM19CZE5MN2o3VTkxak1EdzhZRlJrVWNnRDVoSnptUjkwVy1qdFRta1F6TXlhRFpCQ1YtS3F5Y2o1VGg4aDNmLUtvZUlJcnJ5NTZqSXE?oc=5"
+  },
+  {
+   "platform": "Google Ads",
    "title": "Google Ads Not A Government Website Sponsored Result Label",
    "source": "Search Engine Roundtable",
    "official": false,
@@ -676,6 +684,14 @@
    "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
    "description": "Muse for Small Business launches in Australia today bringing connected business tools and Meta activity together to help owners get work done.",
    "image": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?fit=1920%2C1080"
+  },
+  {
+   "platform": "Meta Ads",
+   "title": "Meta Loses EU Court Fight Over Facebook, Instagram Ad Data",
+   "source": "Bloomberg",
+   "official": false,
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMzN1WjNGOUh3Rko0M1VLVG52R3ZCWExYNjNnTEJMeHFYYmh2R21ZeFB3NmFGSkFFSXdqRXNQZkx2TU5qRmE5WWJ4NlhaWlBjV3NQQlEzaGZOd0lvazNPTnFYZVNDVUl5RVhCRHN2UmlxWlJabGlZRVdFMWN6Qm9BSEJ4dlpIZ0pXYTJLcnVOXzNyNlJ1YTMwYk5hTHFyZl9HR2pMcmlUVzc3TDM0?oc=5"
   },
   {
    "platform": "Meta Ads",
@@ -1331,11 +1347,28 @@
   },
   {
    "platform": "LinkedIn Ads",
+   "title": "List of 27 Acquisitions by LinkedIn (Dec 2026)",
+   "source": "Tracxn",
+   "official": false,
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZWdWNXFkMDFNZ25nWGtVRUhXMkxhS1lqbjRwc1VNNXJ6NURKeXBqQ25vTmgzaEwzSzBHQm4tekhDV2YwNHNtbUNDMGM5bThHaXBqQmZoV1BnR2RkUEpabTdQSHVzcGFFb0MyQlNabWt2MTJGZlhXbGFqTHF5TmExblowd2Z5cjVGN0RBanVxeHkxQ0JDUlZBZDFvZzZCZ2tENUpmVlhjdw?oc=5"
+  },
+  {
+   "platform": "LinkedIn Ads",
    "title": "LinkedIn Marketing Strategies for Financial Advisors",
    "source": "SmartAsset.com",
    "official": false,
    "date": "2026-11-30",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMjJoTXMyV2dzNURoRDQ0WElsS0NYSXY2ek5aTnBhM3h3R29vaVZYcW9QYlRNeXRJRElFTjdBbGlpcUo2cFNqQUt1Rk9iSTZKeDZVVlNqMnpmS1JZTGhNdkJfVGlzMjlRVkxxbXpGcGltS3Q4SFAwS1B2Yi1oV2llalBZaXYyZ01oV0E?oc=5"
+  },
+  {
+   "platform": "Search & SEO",
+   "title": "OpenAI and Google’s AI visibility tools cloud GEO cottage industry’s future",
+   "source": "Digiday",
+   "official": false,
+   "date": "2026-12-30",
+   "url": "https://digiday.com/media-buying/openai-and-googles-ai-visibility-tools-cloud-geo-cottage-industrys-future/",
+   "description": "Companies like Profound enjoyed rapid growth as marketers sought answers to zero-click performance. Can they remain necessary?"
   },
   {
    "platform": "Search & SEO",
@@ -1480,6 +1513,16 @@
    "official": true,
    "date": "2026-12-01",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS1JDZk12OTdvVTNmV2poMGlyemVPR01OZnVZVzJ0Z3hlSHlmU1ZYTHJWamtONEJ6cGJNdVFNMVlhSW05VDNqSlRpS194bTc0OHRLYXR2R2hNSDJlZ0J5LUg3bFFuS0FHWGk4UmFUODI1a1dkZFRDVDhhQVlkc2hjazVheEUxUQ?oc=5"
+  },
+  {
+   "platform": "Analytics",
+   "title": "Naadam and KEEN sued for tracking shoppers who said no to cookies",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2026-12-30",
+   "url": "https://ppc.land/naadam-and-keen-sued-for-tracking-shoppers-who-said-no-to-cookies/",
+   "description": "Google, Meta, MNTN, Microsoft and X allegedly still received page addresses after shoppers opted out. Is a search for a sweater private enough to win in court?",
+   "image": "https://ppc.land/content/images/2026/12/Figure_standing_on_courthouse_steps_929092bf.jpg"
   },
   {
    "platform": "Analytics",
@@ -2788,6 +2831,14 @@
   },
   {
    "platform": "Ecommerce",
+   "title": "AI Agents Could Soon Buy Your Groceries: Who Will Control Online Shopping?",
+   "source": "Coinpaper",
+   "official": false,
+   "date": "2026-12-30",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQkV4YTdqYS1WUGxiT0t1dU1yZmNsbnhvb3NEZVJwWWpVc1F4WDRfUW9uSERNVl94OHdsUUlpUEItaURwZGxXSUphcGc0NXhZcnk2ekVsdHYxZFJQeV9YS3lhT0w0ZnkwRnpvOTRyd21qZ1hXWTlLb25PNkZTNmEzbWpoak9sT0VYZGc4RVBIY1JJdXptRjNUTk0zWUhDNFBlRkE?oc=5"
+  },
+  {
+   "platform": "Ecommerce",
    "title": "Google’s New Topic Discovery Algorithm For Classifying Shopping Queries",
    "source": "Search Engine Journal",
    "official": false,
@@ -2859,6 +2910,14 @@
    "official": false,
    "date": "2026-12-17",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMENaWjRKUnI4RmNZMGxOUXRXVXFTYWFSYzRKUjJJOGlqcXBabEx3OUtnc2dnQlhrN2x2aE5fZHZ0NVViZmdNVWNfZ2cxcERPdmxNUE4yVTdyTllreUlyRkFDMFp1WE92RW5YVS1tbk9LbEVCQ2tRdm0ySFNXb3JQZURRU3RhRDRUb0QzQ2R0Wk5ZRWxUWWNnMHoyNlpuUWhfemlDQkpZNU9jcDRBSjFId04ybXJoMGd6UVhtU2NiMVM0NHRPLTZacG5Md1pRTUhPZzdUTU1KbnlKaTFlZDRad0xNZk5uRkVI?oc=5&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "platform": "Ecommerce",
+   "title": "Adobe Unveils New Tools to Help Brands Win Customers as Personal AI Agents Rapidly Reshape Shopping",
+   "source": "Adobe Newsroom",
+   "official": false,
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GQWhia2dKLVJoUnVXRHlEZTBKSW91UUZYN0h3U1VKTUF0N3JVX2d3TlZhNHVucjFWWXlBNjludkY5d0dFa1JoREs4VFd0ODBYSHlEMXN6VE16a0x2cng4TmVYSVVrY080T3VJ?oc=5"
   },
   {
    "platform": "Ecommerce",

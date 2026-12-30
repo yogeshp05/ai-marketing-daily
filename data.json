@@ -16,13 +16,29 @@
     "Meta adds more data to help connect ads to conversions",
     "AI Visibility Is The New Vanity Metric – How To Prove Revenue Instead",
     "Google’s New Topic Discovery Algorithm For Classifying Shopping Queries",
-    "Update your app SDK version for Google Ads conversion measurement",
-    "Scrambled IP addresses now set off an alarm in Google Ads"
+    "Half of YouTube's TV ads play to an empty room, says the rival with the meter",
+    "Google lists 60 big moments of 2026. Not one headline mentions ads"
   ],
   "sections": [
     {
       "name": "Google Ads",
       "stories": [
+        {
+          "title": "Half of YouTube's TV ads play to an empty room, says the rival with the meter",
+          "summary": "Only 24% of YouTube ad time on TV sets had eyes on the screen, against 32% for paid streaming. Viant published the figures and owns the firm that counted them.",
+          "source": "PPC Land",
+          "when": "30 Dec 2026",
+          "url": "https://ppc.land/half-of-youtubes-tv-ads-play-to-an-empty-room-says-the-rival-with-the-meter/",
+          "image": "https://ppc.land/content/images/2026/12/Person_surveying_building_with_i---_2deefd82.jpg"
+        },
+        {
+          "title": "Google lists 60 big moments of 2026. Not one headline mentions ads",
+          "summary": "YouTube goes unnamed too, while 27 of the 60 are about new AI models. Ads brought Google about $241bn in nine months. What else did the year in review skip?",
+          "source": "PPC Land",
+          "when": "30 Dec 2026",
+          "url": "https://ppc.land/google-lists-60-big-moments-of-2026-not-one-headline-mentions-ads/",
+          "image": "https://ppc.land/content/images/2026/12/Figure_viewing_mechanisms_in_wor---_23b75620.jpg"
+        },
         {
           "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says",
           "summary": "Google says the Gemini app can pause Google Ads campaigns and change daily budgets in eligible accounts, after asking you to confirm the changes.",
@@ -30,24 +46,6 @@
           "when": "24 Dec 2026",
           "url": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/",
           "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/gemini-google-ads-daily-budgets.jpg",
-          "status": "Earlier update"
-        },
-        {
-          "title": "Update your app SDK version for Google Ads conversion measurement",
-          "summary": "",
-          "source": "Google Help",
-          "when": "28 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZGgtRno1eVh5ZzR6U25ESFlJcmpHLWcwS3BlQUZMU05sVEtLYkl5a0xEenhoaU9WcC1hQUk0VS1pelNRMUt4UGh5VFQ2YXlKX1NmUlgxTEZjOTZkc2o5b0ZhWFFfcUpEUHVRLU12X2JUUWw4enZqQUtrWnpKckFreDhXa0tCUkpq?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
-          "status": "Earlier update"
-        },
-        {
-          "title": "Scrambled IP addresses now set off an alarm in Google Ads",
-          "summary": "",
-          "source": "PPC Land",
-          "when": "28 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSXNaZXFjUUZiZGVmblpEWEwyNlVpZFkzXzhwNF90X3UzODNJdkhaak9uUlpNdW1uRFJDRzdfRVdYN2Jaa05LSEo0N0xMcVkwV1psUmRicDhHTDBreUZqcFhuVkE3LTFySGE5NHV5YTRkNDNvUDlHNVJ2OG5tNVZwcw?oc=5",
-          "image": "",
           "status": "Earlier update"
         }
       ]
@@ -241,20 +239,20 @@
           "status": "Earlier update"
         },
         {
+          "title": "Google Confirms Gemini Code Theft And Anti-Distillation Sampling",
+          "summary": "Google confirms the theft of AI model code and describes measures it takes to prevent the unauthorized replication of its AI capabilities.",
+          "source": "Search Engine Journal",
+          "when": "30 Dec 2026",
+          "url": "https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/",
+          "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-code-theft-702.jpg"
+        },
+        {
           "title": "JavaScript hid one of Google's own websites from AI models",
           "summary": "AI training bots skip the scripts many sites need to show any text, Paul Kinlan found. WebMCP is meant to give agents a better way in. Is anybody using it yet?",
           "source": "PPC Land",
           "when": "29 Dec 2026",
           "url": "https://ppc.land/javascript-hid-one-of-googles-own-websites-from-ai-models/",
           "image": "https://ppc.land/content/images/2026/12/Figure_standing_inside_archive_hut_dfe8b0cd.jpg"
-        },
-        {
-          "title": "Google tells Gemini not to pick the internet's locks. The rule comes later",
-          "summary": "Carbon and Neon now carry filters against code-breaking, yet the usage policy due January 5 never mentions cryptography. Who will be turned away by mistake?",
-          "source": "PPC Land",
-          "when": "29 Dec 2026",
-          "url": "https://ppc.land/google-tells-gemini-not-to-pick-the-internets-locks-the-rule-comes-later/",
-          "image": "https://ppc.land/content/images/2026/12/Queue_of_keys_waiting_at_4d41e38a.jpg"
         }
       ]
     },
@@ -294,6 +292,14 @@
       "name": "MarTech & Automation",
       "stories": [
         {
+          "title": "Elon Musk's way to advertise: tell an AI, skip the clicking",
+          "summary": "Claude, ChatGPT and Grok can now run X ad accounts with over 100 tools, up from 23 in August. New campaigns wait for a yes. What about the ones already running?",
+          "source": "PPC Land",
+          "when": "30 Dec 2026",
+          "url": "https://ppc.land/elon-musks-way-to-advertise-tell-an-ai-skip-the-clicking/",
+          "image": "https://ppc.land/content/images/2026/12/Person_reaching_for_red_pin_7b0c0b10.jpg"
+        },
+        {
           "title": "Google Will Bar Unapproved AI Agents From DV360 in January",
           "summary": "",
           "source": "thekeyword.co",
@@ -310,14 +316,6 @@
           "url": "https://www.searchenginejournal.com/marketing-problem-or-product-problem-we-paused-ads-in-12-states-to-find-out/599679/",
           "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/marketing-problem.webp",
           "status": "Earlier update"
-        },
-        {
-          "title": "PlayStation's AI clause took effect in September. The email came at Christmas",
-          "summary": "No switch for AI training appears among the seven privacy choices Sony lists. UK and EU players can object, but does the law make Sony agree every single time?",
-          "source": "PPC Land",
-          "when": "29 Dec 2026",
-          "url": "https://ppc.land/playstations-ai-clause-took-effect-in-september-the-email-came-at-christmas/",
-          "image": "https://ppc.land/content/images/2026/12/Figure_reaching_toward_missing_s---_28d64770.jpg"
         }
       ]
     },

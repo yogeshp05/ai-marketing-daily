@@ -3,6 +3,26 @@
  "items": [
   {
    "platform": "Google Ads",
+   "title": "Google lists 60 big moments of 2026. Not one headline mentions ads",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2026-12-30",
+   "url": "https://ppc.land/google-lists-60-big-moments-of-2026-not-one-headline-mentions-ads/",
+   "description": "YouTube goes unnamed too, while 27 of the 60 are about new AI models. Ads brought Google about $241bn in nine months. What else did the year in review skip?",
+   "image": "https://ppc.land/content/images/2026/12/Figure_viewing_mechanisms_in_wor---_23b75620.jpg"
+  },
+  {
+   "platform": "Google Ads",
+   "title": "Half of YouTube's TV ads play to an empty room, says the rival with the meter",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2026-12-30",
+   "url": "https://ppc.land/half-of-youtubes-tv-ads-play-to-an-empty-room-says-the-rival-with-the-meter/",
+   "description": "Only 24% of YouTube ad time on TV sets had eyes on the screen, against 32% for paid streaming. Viant published the figures and owns the firm that counted them.",
+   "image": "https://ppc.land/content/images/2026/12/Person_surveying_building_with_i---_2deefd82.jpg"
+  },
+  {
+   "platform": "Google Ads",
    "title": "Gemini Can Now Pause Google Ads Campaigns and Edit Budgets",
    "source": "thekeyword.co",
    "official": false,
@@ -268,6 +288,14 @@
    "official": false,
    "date": "2026-12-01",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53U0VwRUZkejhLSnQyVmJ2MVVlek14bHJqUGFhc2RTOVRFS3AwNGpiZmRCSkdQTFpGOEFRWkE5V2dja3JPbXB1UlRRSHdUSUVkWlhnLUY1b1VRNkNmV3lFRTFn?oc=5"
+  },
+  {
+   "platform": "Google Ads",
+   "title": "Advertising Platforms Besides Google (2026): Search, Social Media, Video, and Marketplace Options - Shopify Nigeria",
+   "source": "Shopify",
+   "official": false,
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02VW5nN21QRlhqcnlpMWx5b3gtZnRFZkNYT0pIeE9HRVNEWGlMR3lKdV9LY0xYcmFvaEYzU2NHaVpqU0htX21YOEZPcGx2Q1BsZXFsQnNaNldwc0lFSDdxTXhzM0p3Zw?oc=5"
   },
   {
    "platform": "Google Ads",
@@ -1572,6 +1600,15 @@
   },
   {
    "platform": "AI & Agents",
+   "title": "Google Confirms Gemini Code Theft And Anti-Distillation Sampling",
+   "source": "Search Engine Journal",
+   "official": false,
+   "date": "2026-12-30",
+   "url": "https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/",
+   "description": "Google confirms the theft of AI model code and describes measures it takes to prevent the unauthorized replication of its AI capabilities."
+  },
+  {
+   "platform": "AI & Agents",
    "title": "Google had a Christmas break-in. Code for two Gemini models was copied",
    "source": "PPC Land",
    "official": false,
@@ -2466,6 +2503,16 @@
    "date": "2026-11-30",
    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
    "description": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
+  },
+  {
+   "platform": "MarTech & Automation",
+   "title": "Elon Musk's way to advertise: tell an AI, skip the clicking",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2026-12-30",
+   "url": "https://ppc.land/elon-musks-way-to-advertise-tell-an-ai-skip-the-clicking/",
+   "description": "Claude, ChatGPT and Grok can now run X ad accounts with over 100 tools, up from 23 in August. New campaigns wait for a yes. What about the ones already running?",
+   "image": "https://ppc.land/content/images/2026/12/Person_reaching_for_red_pin_7b0c0b10.jpg"
   },
   {
    "platform": "MarTech & Automation",

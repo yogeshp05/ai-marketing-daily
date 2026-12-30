@@ -1,28 +1,36 @@
 {
-  "date": "30 December 2026",
+  "date": "31 December 2026",
   "lead": {
-    "title": "One sale, one ad: Amazon ranks which author campaign gets the credit",
-    "deck": "Audible sales stay out, Kindle+ audiobooks count, and some publisher ads get no credit for other books. December clicks still matter. Which ad wins the sale?",
-    "url": "https://ppc.land/one-sale-one-ad-amazon-ranks-which-author-campaign-gets-the-credit/",
-    "source": "PPC Land",
-    "when": "29 Dec 2026",
-    "image": "https://ppc.land/content/images/2026/12/Amazon_author_ads_credit_order_0bda2c63.jpg"
+    "title": "Google Ads Expands Account Pauses For Missing Certification",
+    "deck": "Google Ads is expanding its account pausing policy in January 2027. Learn which advertisers are affected and how to avoid an account pause.",
+    "url": "https://www.searchenginejournal.com/google-ads-expands-account-pausing-certification/603175/",
+    "source": "Search Engine Journal",
+    "when": "31 Dec 2026",
+    "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/shutterstock_2425586877_1600x840-1-202.png"
   },
   "note": "Each section shows the strongest updates from the past two weeks, or the best one from the past month when news was quiet. Search indexing can delay or miss very recent announcements, so coverage is not exhaustive.",
   "ticker": [
+    "Google Ads Expands Account Pauses For Missing Certification",
+    "Ecuador puts brain data off limits to direct marketing",
     "One sale, one ad: Amazon ranks which author campaign gets the credit",
     "Amazon banned guilt-trip charity ads. Now it just limits where they run",
     "Rival AI bots get WhatsApp for free in Turkey. Ordinary shops get a meter",
     "New York City asks whose side AI shopping agents are on",
     "Britain got 3m illegal gambling links off search. 586 sites stayed open",
-    "Meta introduces whitepaper series exploring AI for marketers",
-    "Meta adds more data to help connect ads to conversions",
-    "AI Visibility Is The New Vanity Metric – How To Prove Revenue Instead"
+    "Meta introduces whitepaper series exploring AI for marketers"
   ],
   "sections": [
     {
       "name": "Google Ads",
       "stories": [
+        {
+          "title": "Google Ads Expands Account Pauses For Missing Certification",
+          "summary": "Google Ads is expanding its account pausing policy in January 2027. Learn which advertisers are affected and how to avoid an account pause.",
+          "source": "Search Engine Journal",
+          "when": "31 Dec 2026",
+          "url": "https://www.searchenginejournal.com/google-ads-expands-account-pausing-certification/603175/",
+          "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/shutterstock_2425586877_1600x840-1-202.png"
+        },
         {
           "title": "PSA: Gemini Was Able To Connect To Google Ads For Months",
           "summary": "",
@@ -38,14 +46,6 @@
           "when": "30 Dec 2026",
           "url": "https://ppc.land/half-of-youtubes-tv-ads-play-to-an-empty-room-says-the-rival-with-the-meter/",
           "image": "https://ppc.land/content/images/2026/12/Person_surveying_building_with_i---_2deefd82.jpg"
-        },
-        {
-          "title": "Google lists 60 big moments of 2026. Not one headline mentions ads",
-          "summary": "YouTube goes unnamed too, while 27 of the 60 are about new AI models. Ads brought Google about $241bn in nine months. What else did the year in review skip?",
-          "source": "PPC Land",
-          "when": "30 Dec 2026",
-          "url": "https://ppc.land/google-lists-60-big-moments-of-2026-not-one-headline-mentions-ads/",
-          "image": "https://ppc.land/content/images/2026/12/Figure_viewing_mechanisms_in_wor---_23b75620.jpg"
         }
       ]
     },
@@ -85,13 +85,12 @@
           "status": "Earlier update"
         },
         {
-          "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
-          "summary": "Connectors and Website Experiences Available At Launch.",
-          "source": "Facebook",
-          "when": "16 Dec 2026",
-          "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
-          "image": "https://about.fb.com/wp-content/uploads/2026/11/Meta-logo.png?fit=2174%2C1216",
-          "status": "Earlier update"
+          "title": "Google and Meta redraw digital advertising as AI takes over search, social and commerce",
+          "summary": "",
+          "source": "Storyboard18",
+          "when": "30 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRlMtVnQ1ZzBvUGRPWEJmYlJYSGZlYjktWFhLM2lrV2o2ZHgybEdNQXVTMG1BdXVqTk13M3dnMnY1V2xZS2VGR01wNlBSNDcyMVEzZGJSRHRvX2Y5Wkttc1ZtcThteTMxTlRVSmVpSjRqZjBiTnNjbV9qcmxxQVl3YUNBajZ2YW5wd2M3SlhFakIwNWFPVHIxbVE5UkZ2a1oyekZVVDd5QkkxejFNVHfSAbMBQVVfeXFMUFkxeWtNVElPbU9OZUYzaGdNNXVZem4wNTRmQWJIQmstTTFHMldCQkxqNVFQWkdGUmRVdVlmYm9WbWd5aHZVT3dSRTByZ2QxMTRMZkNjMllNdXFuaWJZUXhtbGhXZWVIS2Q5dWNxZDd3dGpNV21yWHk5d1VTODQyLTBwS0JETkhPMGZjdXdxczdkMHdvb09UX0Y5c1B3S1YzX20yQjA5TGlKbFRuT2ZIVE1SUk0?oc=5",
+          "image": ""
         }
       ]
     },
@@ -104,7 +103,8 @@
           "source": "PPC Land",
           "when": "29 Dec 2026",
           "url": "https://ppc.land/one-sale-one-ad-amazon-ranks-which-author-campaign-gets-the-credit/",
-          "image": "https://ppc.land/content/images/2026/12/Amazon_author_ads_credit_order_0bda2c63.jpg"
+          "image": "https://ppc.land/content/images/2026/12/Amazon_author_ads_credit_order_0bda2c63.jpg",
+          "status": "Earlier update"
         },
         {
           "title": "Amazon banned guilt-trip charity ads. Now it just limits where they run",
@@ -112,7 +112,8 @@
           "source": "PPC Land",
           "when": "29 Dec 2026",
           "url": "https://ppc.land/amazon-banned-guilt-trip-charity-ads-now-it-just-limits-where-they-run/",
-          "image": "https://ppc.land/content/images/2026/12/Person_standing_behind_collectio---_a42731f6.jpg"
+          "image": "https://ppc.land/content/images/2026/12/Person_standing_behind_collectio---_a42731f6.jpg",
+          "status": "Earlier update"
         },
         {
           "title": "As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027",
@@ -143,15 +144,6 @@
           "source": "The Courier-Journal",
           "when": "18 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaEhkM3Jrd1B4OUFzbFd4NnM5cnBid0NnZnlBamttQ3BtTGVzaDBoU21MVno2RlBydjhUaURGTG5ZZExvcWExVDNwYVltOUYwMEhfNnY2SC1BYy10YzY5YVNlLUo1eXNMQ3l5cl9IVExVNkxqbGlKMmpLaGhEZXBQVzRxbTl2VGNnUl9DMktrV2UyNVBraUlpUFYya3NXQVdlbl8wMWxveW5KUmd4VTYzTy1FNDBHdGk3WFpDY1VpcEh3a1VvMG5rWFNRNXctdw?oc=5",
-          "image": "",
-          "status": "Earlier update"
-        },
-        {
-          "title": "TikTok Releases Campaign Assistant For Advertisers, Creators 12/16/2026",
-          "summary": "",
-          "source": "MediaPost",
-          "when": "16 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ3l4emZQX3F4YjAxbm4xbjVZUE5zTmJZN3hEOHNPdC1kWmVDX21mSkZNMTNqTjE3Z1MwS21CdGdUSThTMThqMi01aFlvNUtMMl9aXzNoZFkxX1NqSEFwYmstalpzRXhMaHliUk0tZ21BRXVQcVpCc0xKemZNcGF2RWlZU3JwNHFIaktDQ2hTSml1SVhSekM3b1dad2syek1KVkpWd3RuYmh0WHpsanc?oc=5",
           "image": "",
           "status": "Earlier update"
         }
@@ -197,7 +189,8 @@
           "source": "Search Engine Journal",
           "when": "29 Dec 2026",
           "url": "https://www.searchenginejournal.com/ai-visibility-is-the-new-vanity-metric-how-to-prove-revenue-instead/601662/",
-          "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/session-3-event-1.webp"
+          "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/session-3-event-1.webp",
+          "status": "Earlier update"
         },
         {
           "title": "2027 Local Search: The New KPIs Replacing Rank Tracking",
@@ -306,20 +299,20 @@
       "name": "MarTech & Automation",
       "stories": [
         {
+          "title": "Ecuador puts brain data off limits to direct marketing",
+          "summary": "Health apps need a legal basis for behavioral ads, and companies must delete a customer's data once it moves to a rival. What can the company left behind keep?",
+          "source": "PPC Land",
+          "when": "31 Dec 2026",
+          "url": "https://ppc.land/ecuador-puts-brain-data-off-limits-to-direct-marketing/",
+          "image": "https://ppc.land/content/images/2026/12/Objects_on_customs_inspection_table_aafdbc57.jpg"
+        },
+        {
           "title": "Rival AI bots get WhatsApp for free in Turkey. Ordinary shops get a meter",
           "summary": "Meta met an interim order, Turkey's competition board found. AI firms pay nothing per reply; other businesses pay after 1,000 a month. How long will that last?",
           "source": "PPC Land",
           "when": "30 Dec 2026",
           "url": "https://ppc.land/rival-ai-bots-get-whatsapp-for-free-in-turkey-ordinary-shops-get-a-meter/",
           "image": "https://ppc.land/content/images/2026/12/Parcels_moving_through_gatehouse---_54bd866f.jpg"
-        },
-        {
-          "title": "Elon Musk's way to advertise: tell an AI, skip the clicking",
-          "summary": "Claude, ChatGPT and Grok can now run X ad accounts with over 100 tools, up from 23 in August. New campaigns wait for a yes. What about the ones already running?",
-          "source": "PPC Land",
-          "when": "30 Dec 2026",
-          "url": "https://ppc.land/elon-musks-way-to-advertise-tell-an-ai-skip-the-clicking/",
-          "image": "https://ppc.land/content/images/2026/12/Person_reaching_for_red_pin_7b0c0b10.jpg"
         },
         {
           "title": "Google Will Bar Unapproved AI Agents From DV360 in January",

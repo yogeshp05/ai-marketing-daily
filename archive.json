@@ -3,6 +3,24 @@
  "items": [
   {
    "platform": "Google Ads",
+   "title": "Google Ads Expands Account Pauses For Missing Certification",
+   "source": "Search Engine Journal",
+   "official": false,
+   "date": "2026-12-31",
+   "url": "https://www.searchenginejournal.com/google-ads-expands-account-pausing-certification/603175/",
+   "description": "Google Ads is expanding its account pausing policy in January 2027. Learn which advertisers are affected and how to avoid an account pause."
+  },
+  {
+   "platform": "Google Ads",
+   "title": "Catch Google Ads Automation Drift Before It Wastes Your Budget",
+   "source": "Search Engine Journal",
+   "official": false,
+   "date": "2026-12-30",
+   "url": "https://www.searchenginejournal.com/catch-google-ads-automation-drift-before-it-wastes-your-budget/598638/",
+   "description": "Catch automation drift before you raise your Google Ads budget by checking whether reported returns line up with what customers actually buy."
+  },
+  {
+   "platform": "Google Ads",
    "title": "Google Ads AI-Qualified Call Leads In The Wild",
    "source": "Search Engine Roundtable",
    "official": false,
@@ -159,6 +177,14 @@
    "official": false,
    "date": "2026-12-25",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iRGFvUll0ZkwybFVTWmRBR2tCb3BoSzhHb0tsa0FVRl9tU0JoeEdjYjRacGNrZk55dFZvTGhLNGduQUoxNUI2aDBuOTdBMWhxbjRnWUM4cUZDNkJWNWF3MUxfQzZPaHc?oc=5&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "platform": "Google Ads",
+   "title": "Changes to target based bid strategies",
+   "source": "Google Help",
+   "official": true,
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iaG9UZnBtQkdFUF8tZ2FqWjEtaFh6RjJYQ1J5R3Itd3dxWDdPa1c1bzR0NnNYMW14ZGFQeVU5VE9YaEJqUGhpV3VBVHFmUVdaQjVUc3dKeURuRzFmM3NaLWZPand5V1M1b25zU2FOcDk?oc=5"
   },
   {
    "platform": "Google Ads",
@@ -344,14 +370,6 @@
    "official": false,
    "date": "2026-12-01",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SQkU4R0FFdlRBRnFyeWtsSGtSanJGWkN2Y3BNQmdDWFA2SHdOOGs2Z0JkUVBQRUJYZ181LWMtSk1MU3lieWp4blJPcWtCRkp1MnhYbmZCZ1RRM2RZd0NPVjNaZ2ZlX19STmhneWpB?oc=5&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "platform": "Google Ads",
-   "title": "Google Ads introduces $5 daily minimum for Demand Gen campaigns",
-   "source": "Search Engine Land",
-   "official": false,
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaHRBMTR0ZTdSbEl3dEoyT3htN21qMFplbTk1eXlsdFlGaEVIdXlQMi1RTm9KczlLaDBmcGtwZ2Z5Ujl1dDJZQnZzVzd2RExjS1JjQW10S1RGR1EyQmtUeXJONTNDYjB3Sk9jQUhCblRzbzk1Q3dsd2o5ZDhCMFU5M3dkVjlVRkNyMUduQW1KZkNJSlVPNi1NWGhpNmg5dVU?oc=5"
   },
   {
    "platform": "Microsoft Ads",
@@ -878,14 +896,6 @@
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmaGNqeFJvaWg1aEpmM3dIZlZueThKN05oM0Z0NEtLb1N4VzJBQWppMHhMa2plWjItM3pHNDZNc3M3VHdRQTNQRGFMRVMyM3ZHNVBkZEpXZS1NNVBpUHc?oc=5"
   },
   {
-   "platform": "Meta Ads",
-   "title": "‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release",
-   "source": "Facebook",
-   "official": true,
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcWNSR3U4VnU1UHpxNWdQQ3l6RGROT2FrRTc0b3U0Smw3V2h3bVRBTHJVMWhFdS1vbF9RT2JSSkY5Ymt6ZkdWLTI5U3lCY1VUWlV2Vk9WRDc4NGxDNElJUTFkQ2VHX0RPWE9NX2JOUmVic3hNcl9NejBvcDdfY0ZzUndfYmpjREljR2pZVGRLaTFmemZfZnV1QllBQXlqUEJyblhzaVdSWWkwNmRNeWxyLXdOWFlWY2VCenp4Sk9UODJFNlZjV1JHX29heDJwdWpMSHF0U1VnaFbSAd4BQVVfeXFMUDhFb2g3NmtIUkJmUXJqSlYwNGctb0poLVFGY3lGLU9xU1pkVjlNYVFyXzgycFRTMTBZMlZGUXFiemdiY01jbnhQRVhhUzFRZUJpenBCZlFwSGZFaUdsdWNOb0dLdlF6UXZ0NGVDX0ZsaGlvaFp6LUtnczU3empBMlRBa21ZUW5sZXZ2eFJpcGdWc01lemJVUDd2dVg5MzV3UEZLbzBNR1pGQzlnWnBwcl9EQlcxSzZlNGt0YXYxeXRIV1pQMTk5clpmb0lyYUU3cURvYWtHWUJRZllBYS13?oc=5&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
    "platform": "Amazon Ads",
    "title": "Amazon banned guilt-trip charity ads. Now it just limits where they run",
    "source": "PPC Land",
@@ -1209,30 +1219,6 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONEhjSTA1ZXZiVldRc3dSSjZrQmh4TXIwUXZ0a25LSnVVUURiZkN6M01oQlZhWW54bTB6ZW5Nb3dPTzFLRk5SR2Y5NWtoRnFLeHhLRU1PY25ocGtZME53ejhhQlhydmxpZVQtYjJKUnZvRnlrYnlXM0tlQldoQmNxbndOMA?oc=5&hl=en-US&gl=US&ceid=US:en"
   },
   {
-   "platform": "Amazon Ads",
-   "title": "Amazon Now Sells More Ads Than YouTube, But AI Agents Don't Look At Ads (NASDAQ:AMZN)",
-   "source": "Seeking Alpha",
-   "official": false,
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSVlPN3c3QnAzZ0trWUxuXzkxVWxUTkdzN1RaT0Riem9LS05SeXozblNJbC0wMnJ0MnhWckhBYmJaakM5V1E4MnVOeGZwcXNMY3JxUVZscDJUYnJUY241QW5KY2FzLWdOV1JJT2tTanNKcnR2X29DNVhIUmMzNHJvVnUzTEREUzJRNHNzY1BGVkYtV1VKaGxQZy1XVnNGZ2FrZlJwbXRUMUNFMGxjZm8w?oc=5"
-  },
-  {
-   "platform": "Amazon Ads",
-   "title": "Brand+ & Performance+ make it easier to implement your strategy",
-   "source": "Amazon Ads",
-   "official": true,
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTFNoMG9nZFpoQ3dLUWk2LUZLMVlxYWRoS21YSm4xbW9JaXFXRTRLd3VuYmdhc3E2bkt0NGU0bUl1R2phQlRfLVppZDNpVjMzcXBONHhXcWxEakpGOVFHSFJ0MWhuV3ZMdzYtMzZtR1l3X3doTmxoWWg2cHNJQThCV2V5cEFNc05nN0NJdmNxOFBtbjFvdXZ1Y2tuTWtEZmVlWkNyc3JlajRrWXdnRE1COWFqZV9QeXM?oc=5"
-  },
-  {
-   "platform": "Amazon Ads",
-   "title": "WOZOYO Wins 'New Rising Star' Award at Amazon Ads Global Peak Season Ads Summit 2026",
-   "source": "Yahoo Finance",
-   "official": false,
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN3ZRR3NzZUtDZlFWanprMGo3M2o1UU1fR1lTbmFYSjNtMEhsT3B2dTRITFl5NmlDNzZWYzFoRXhJUzB1aUJZSGl0cFVQaHgxeXBVeU9QMzQyNEhvUnVMczRaUXNvT043NmJPNUtJSjhnR0RyYU50WjE0VGJpNVFFTldyZ1dLRmFSa3hvQ043NmVUNy02eWliTk5LQmlzUQ?oc=5"
-  },
-  {
    "platform": "TikTok Ads",
    "title": "TikTok Shop looks back on 2026 and sees creators everywhere",
    "source": "Digiday",
@@ -1408,14 +1394,6 @@
    "official": false,
    "date": "2026-12-01",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZWdWNXFkMDFNZ25nWGtVRUhXMkxhS1lqbjRwc1VNNXJ6NURKeXBqQ25vTmgzaEwzSzBHQm4tekhDV2YwNHNtbUNDMGM5bThHaXBqQmZoV1BnR2RkUEpabTdQSHVzcGFFb0MyQlNabWt2MTJGZlhXbGFqTHF5TmExblowd2Z5cjVGN0RBanVxeHkxQ0JDUlZBZDFvZzZCZ2tENUpmVlhjdw?oc=5"
-  },
-  {
-   "platform": "LinkedIn Ads",
-   "title": "LinkedIn Marketing Strategies for Financial Advisors",
-   "source": "SmartAsset.com",
-   "official": false,
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMjJoTXMyV2dzNURoRDQ0WElsS0NYSXY2ek5aTnBhM3h3R29vaVZYcW9QYlRNeXRJRElFTjdBbGlpcUo2cFNqQUt1Rk9iSTZKeDZVVlNqMnpmS1JZTGhNdkJfVGlzMjlRVkxxbXpGcGltS3Q4SFAwS1B2Yi1oV2llalBZaXYyZ01oV0E?oc=5"
   },
   {
    "platform": "Search & SEO",
@@ -2284,14 +2262,6 @@
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS3FCQWxjZmRSNlFtTGhlWW9uaV80VkI2U1d1TE1GUlhlOXZKbTMwSW1XSzhpTUxjSDA1ZXB3M2lUYnFNamF1VFdzbHpnT2VWdUFycE5NT2hvb0xQTTg5MHY4SU5mRF9Dc2JjM3NVYmZELUowazZLLWFmWVhUZ1Z1cHR2Y3JXaUJKbUNwc2RGVGcyRHBkZVAwc3dVcE9NSnhDTXRxQg?oc=5&hl=en-US&gl=US&ceid=US:en"
   },
   {
-   "platform": "AI & Agents",
-   "title": "npm batch approval releases for staged packages",
-   "source": "The GitHub Blog",
-   "official": true,
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbEMtWVZOdWYzZEFKT1A2Y1F5c2hxSGd3ZUNuX0NRQzlBNktpQjlMekZiOVpMSVZXNlVocGpMUWFpMFhIR0tQeFB5SENwQUpSXzc1YzJSUzFiQXFhclZyNXc3VWZnVnNkUGJlMTdMaWw4MkY2cDctbFl1MWdSX0ZSLWJKOC1IMUFsZmhYbVRaMWlCOWc?oc=5&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
    "platform": "Creative AI & Design",
    "title": "Animating worlds",
    "source": "OpenAI",
@@ -2619,29 +2589,14 @@
    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNdWRCemVDRnB1VU1kQ2FrRTVqY3JhNWZmTzNqSXdXY0FVOUVnOTFobGFaMXN6T2YzZlppbkVrd3RnUnFEYTVjSUlaOXVYY2tXQmNkTi1ZWnpkQzIzSkdNemQxTmI4T2Y0LU1oRTh1Vm5CMFNDTUR2Y0VZUjNWaTdhTkpCbjBfYU1pX0hRRERjMU14eU1qeFEyYV9zQW5HYVZfem8xcHYtbUgxa0RRN0RxcE5aS2lBMnJ5aHRVazlrQ2tEaG9EMlAwRERpS2JKMV95WGtCU1JONkZ5ZTFGYmZybDc5R0x4cDcyaVJDaGpkcms3cnlteUNubFllMA?oc=5&hl=en-US&gl=US&ceid=US:en"
   },
   {
-   "platform": "Creative AI & Design",
-   "title": "ChatGPT's optical illusion ads give the wrong message about AI",
-   "source": "Creative Bloq",
+   "platform": "MarTech & Automation",
+   "title": "Ecuador puts brain data off limits to direct marketing",
+   "source": "PPC Land",
    "official": false,
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbjRjaHEtRHE4cEE3VTd0cVVfQUFEakY5RVV3M29TbHp5TVIzbHZ2SzZMTWhENnNrSWo1UXZ0eWxZVnFVUFVpckRRZFctVXY5cEhDSHV6UGtTQS13a3hOcFVQczI5ckFLdkhTOEhjbzFQeUNDcGFQUzhGUjlEZmhLeV9vUGx3dGd1NnBVY3VOajU3T2ZFNEMzTXJTRQ?oc=5"
-  },
-  {
-   "platform": "Creative AI & Design",
-   "title": "Edimakor V5.4.0 Update Expands AI Video Creation with Cinematic Video Mode, AI Swap, New Text, and Ad Templates",
-   "source": "Send2Press",
-   "official": false,
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWmdRTS14eDlTbkFFc05qeVFuNVo5Um5sck9aSEwyZ1FMZ1pYVjZ5SVJyTTFTOXRTR19pa0cxVkRGYUN5T2ZfQXNnRHJINnNMNDFNa21OUTV4UFBNMV8xOVZCVnVwNnhGcGVkQWFDdmR4a2E5dlpzR3JBVlF4eU13WWQ0S254emRxSllZUUlnZndhcGQxNkl5bFZubGNXSHRhc19kR2ZCSzJid3pTeFdIU3NYaDRLbFdsRUlLV1Jwa1g5UERsUlNtaTRXYXREaDNWb29nYUhJZjA?oc=5&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "platform": "Creative AI & Design",
-   "title": "People must remain in control of the future",
-   "source": "OpenAI",
-   "official": true,
-   "date": "2026-11-30",
-   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-   "description": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
+   "date": "2026-12-31",
+   "url": "https://ppc.land/ecuador-puts-brain-data-off-limits-to-direct-marketing/",
+   "description": "Health apps need a legal basis for behavioral ads, and companies must delete a customer's data once it moves to a rival. What can the company left behind keep?",
+   "image": "https://ppc.land/content/images/2026/12/Objects_on_customs_inspection_table_aafdbc57.jpg"
   },
   {
    "platform": "MarTech & Automation",
@@ -2769,6 +2724,14 @@
    "official": false,
    "date": "2026-12-22",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU1IyM0c1OFZScm1NNmhiQVp6VXZoallIdElfci1EX2l3U25qeklfbEUydzlMTXVqTW9la2hNVzk5SzlNYUM1NHpFTzBYRnUtYzRlYnN1X1BwUzFwNEZwNERJejlHemZ1TDA5Q0VUT3hXTGdkeWRUQ2N6eEJXWmhHNF9pOHpVOGt6bkhwZi1fX29wX1dOUy1JeVBWSURvVWVxQ0E?oc=5&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "platform": "MarTech & Automation",
+   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+   "source": "The Hacker News",
+   "official": false,
+   "date": "2026-12-22",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa0VtZmZvQWNGMlZ0TDBrMjZQSFJSNXRqbGZwN25EX09LbUxWZzIzQWdqYlpsOHdiQWlqRjd1X3VyTEdqY3lOem04WnJnYzZROG9xOFB5UVlVcGotT0dQZTdOTEl4RXk5bVFvNENlUmxobEs1V0lJbGdqTUhVb3NtUW9sMEY?oc=5"
   },
   {
    "platform": "MarTech & Automation",
@@ -2919,30 +2882,6 @@
    "official": false,
    "date": "2026-12-01",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaEh2QXVpbTBzcGJIdDkzUTh1MEtKbUZUNURUWnhYaHI5OHFsY2ZoazZlN2pLVlZHN3JOVDVoUEI1TkFVZ050b0QxNWNNZE5DZGJrQWxoSG9GeVFKZmVwLXFaTDBLcEhyOUp5MlhNWlp4d0V2MUxFV0hsRU1sX3laeW1pTGZYeGgtbnliMVdUemxoZS1LWDRKalk2bw?oc=5&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "platform": "MarTech & Automation",
-   "title": "Blastra Expands MCP Distribution Across 50+ Directories as Autonomous Agents Face Metadata Drift and Accountability Gaps + Video",
-   "source": "Howl.Link",
-   "official": false,
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4ybXE1dzNseHJDN3U2VGV3dFVJbzRTNW9WZ0l3anZKQzlsWW54MFdyM3pOczNLN3JZU2Fz?oc=5&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "platform": "MarTech & Automation",
-   "title": "Google Is Changing The Rules For AI Agents Accessing Gmail And Drive",
-   "source": "Forbes",
-   "official": false,
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRjAyT3hoNFREX01uVmFOSHRST0lmOHBqcWlyRGdmaS1fOE4yd2pTdC1SM1VnVm1tY3FlY3VjZXZ3d1dFVTJjS3ZjTDk3aWU3UGNGbmZzdlk5cWVmNmF5UFY4NlBKZmYxY1ByMURaNzNoMXM0RGZueU9GXzgtMnpNeU9fVWlCeERTaFQ3RGl6V0h5akhvWC1hVGlDT0w1OEFTajM0V0hTYzY0OWx1RHFCV2N1NHM0Vkk?oc=5&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "platform": "MarTech & Automation",
-   "title": "NiceNIC Expands AI Domain MCP, Zero-Deposit API, and Global ccTLD Registration at Year 20",
-   "source": "EIN News",
-   "official": false,
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSnk2djVnY0syQTctcFpLWHJCZC0zNlE3RWRPTTk2QllDa3RZdVBkWVg0Y2dsSUpvWlFmQTM5bEdsUkJLN2hFUE04ZmxDbjdGR1gxNVp1d1VKUFZKYmRNYVcyYkdqWGFLWi1iZ2JwN0tSQWJ6UFExbjFhNGhqaGs4ZjVoaXRpS1JRRnFhUFQ0WlBoeGJLalF4dTBfcUNfS05PbzlwdUNZY1NpenVpUVlqOG1JZnYzTU43SWJKWDluQTNjV2RsQ3ZMcw?oc=5&hl=en-US&gl=US&ceid=US:en"
   },
   {
    "platform": "Ecommerce",
@@ -3119,30 +3058,6 @@
    "official": false,
    "date": "2026-12-01",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PWTNmYkZLQVJRRUlkZlN2bG40Rm13ZTM0cDhqSmxMbFhUdHI2WEJUQmRXeWFsNVhtdnkzU0YwUlhKVldWRVFEaE5PbFotTFZFa0k3Nm5QWXp0OXVaeWtSYk52bWl2Y3dFUGNBWk1xeHl0ZHFOY3c1WEVB?oc=5&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "platform": "Ecommerce",
-   "title": "AI could kill Amazon and other shopping giants — and become an even more powerful middleman",
-   "source": "Business Insider",
-   "official": false,
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMFZscUV2TENkZnFWcF9SeS1nY0NjMDhzV0RScmNTaTRyOTMtQjNJMWJxb3ZzZnFsQlJVZ1RCeWlrdU0yTF8yc0RpeVNjMEJSdFJscDVwb3F4dHUwdGtIZnFYQ0V1N3BRZE9NNE9BYnlmU0NpRlhNa3ltMHlPbTR3VndR?oc=5&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "platform": "Ecommerce",
-   "title": "Adobe Finds AI Traffic Doubled on Black Friday: 3 Ecommerce Fixes",
-   "source": "DesignRush",
-   "official": false,
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVUpnc2tmdWZOa3RuUFdXLWdtUmNEdUY2N2VJRnJjMEN4QTBFZTNxdGdqQ2ZocUFJRll0UzhxN2xicFEzMkhwbzhvTHNiRVEzeE4zNVMyTE1MMG84anhFQjR2UmpvWF9NejV1WnBMVV92ZmVYbGdNbWswR21sVnltVThpOFd4UUE?oc=5&hl=en-US&gl=US&ceid=US:en"
-  },
-  {
-   "platform": "Ecommerce",
-   "title": "Meta's AI Shopping Ambitions Could Get a Major Boost From an Unlikely Partner",
-   "source": "TradingView",
-   "official": false,
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbm83VXFNYVFKa0FkbXlLbURHQ0tNNHpEdG5wMGM1cnVjc1ZDZ2F5QTdmTGZxbFhKTWFuN253SkpBWmtLM1dGNmRqcjRCOEFscW0wTHJBbHFXX0M5UVBMcVdpbHJsamtsWlVVWHpScFd1VDA4T2pWTFlDbUVKZ3g4WlJFWFVGRVI2MEx2VXVCb0hETmcyVDRrZE44SWFKQW9BLXloX3N3YWZpUXJmaFExNmFMR1YxWGVpMHdtMHctOWI2eVRlYm9EcFRQY2ZKY2V4ZUl6dg?oc=5&hl=en-US&gl=US&ceid=US:en"
   }
  ]
 }

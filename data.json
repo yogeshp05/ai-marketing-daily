@@ -12,17 +12,25 @@
   "ticker": [
     "One sale, one ad: Amazon ranks which author campaign gets the credit",
     "Amazon banned guilt-trip charity ads. Now it just limits where they run",
+    "Rival AI bots get WhatsApp for free in Turkey. Ordinary shops get a meter",
+    "New York City asks whose side AI shopping agents are on",
+    "Britain got 3m illegal gambling links off search. 586 sites stayed open",
     "Meta introduces whitepaper series exploring AI for marketers",
     "Meta adds more data to help connect ads to conversions",
-    "AI Visibility Is The New Vanity Metric – How To Prove Revenue Instead",
-    "Google’s New Topic Discovery Algorithm For Classifying Shopping Queries",
-    "Half of YouTube's TV ads play to an empty room, says the rival with the meter",
-    "Google lists 60 big moments of 2026. Not one headline mentions ads"
+    "AI Visibility Is The New Vanity Metric – How To Prove Revenue Instead"
   ],
   "sections": [
     {
       "name": "Google Ads",
       "stories": [
+        {
+          "title": "PSA: Gemini Was Able To Connect To Google Ads For Months",
+          "summary": "",
+          "source": "Search Engine Roundtable",
+          "when": "30 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YTkI1MEw5WE1Ud1VGRzZlM1VWTk9XR0FkRnN6THdhVkhzY2VsdDNDdE5ma1J6T3lSY09VcFhUN1h4U0ZvbWR3T29vd0QwalpPblcydk1CMGd5d25McmNBeEpFWjdsQ0x6ZXJkVjVCN2ZybGxERkFv?oc=5",
+          "image": ""
+        },
         {
           "title": "Half of YouTube's TV ads play to an empty room, says the rival with the meter",
           "summary": "Only 24% of YouTube ad time on TV sets had eyes on the screen, against 32% for paid streaming. Viant published the figures and owns the firm that counted them.",
@@ -38,15 +46,6 @@
           "when": "30 Dec 2026",
           "url": "https://ppc.land/google-lists-60-big-moments-of-2026-not-one-headline-mentions-ads/",
           "image": "https://ppc.land/content/images/2026/12/Figure_viewing_mechanisms_in_wor---_23b75620.jpg"
-        },
-        {
-          "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says",
-          "summary": "Google says the Gemini app can pause Google Ads campaigns and change daily budgets in eligible accounts, after asking you to confirm the changes.",
-          "source": "Search Engine Journal",
-          "when": "24 Dec 2026",
-          "url": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/",
-          "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/gemini-google-ads-daily-budgets.jpg",
-          "status": "Earlier update"
         }
       ]
     },
@@ -185,6 +184,14 @@
       "name": "Search & SEO",
       "stories": [
         {
+          "title": "Britain got 3m illegal gambling links off search. 586 sites stayed open",
+          "summary": "Of 7.8m links reported from April to September, 98% came in one quarter. The regulator now turns to ads and payments, but will that reach the sites themselves?",
+          "source": "PPC Land",
+          "when": "30 Dec 2026",
+          "url": "https://ppc.land/britain-got-3m-illegal-gambling-links-off-search-586-sites-stayed-open/",
+          "image": "https://ppc.land/content/images/2026/12/Figure_holding_saw_near_signposts_9d1fdb0a.jpg"
+        },
+        {
           "title": "AI Visibility Is The New Vanity Metric – How To Prove Revenue Instead",
           "summary": "A customer finds you through AI search, then calls the number on your Google Business Profile. Which channel gets credit for the sale?",
           "source": "Search Engine Journal",
@@ -200,14 +207,6 @@
           "url": "https://www.searchenginejournal.com/2027-local-search-the-new-kpis-replacing-rank-tracking/601729/",
           "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/alchemer-local-search-kpis-rank-tracking-on-demand-sej.png",
           "status": "Earlier update"
-        },
-        {
-          "title": "OpenAI and Google’s AI visibility tools cloud GEO cottage industry’s future",
-          "summary": "Companies like Profound enjoyed rapid growth as marketers sought answers to zero-click performance. Can they remain necessary?",
-          "source": "Digiday",
-          "when": "30 Dec 2026",
-          "url": "https://digiday.com/media-buying/openai-and-googles-ai-visibility-tools-cloud-geo-cottage-industrys-future/",
-          "image": "https://digiday.com/wp-content/uploads/sites/3/2025/11/zero-click-trap-digiday.gif"
         }
       ]
     },
@@ -222,6 +221,14 @@
           "url": "https://www.socialmediatoday.com/news/google-analytics-gets-expanded-search-trend-data/886531/",
           "image": "",
           "status": "Earlier update"
+        },
+        {
+          "title": "Silence is not a yes. Sicuritalia is fined €2m for tracking its guards",
+          "summary": "Phones logged armed guards' positions every two minutes for almost nine years. Italy's regulator named the missing step in 2018. So what counts as permission?",
+          "source": "PPC Land",
+          "when": "30 Dec 2026",
+          "url": "https://ppc.land/silence-is-not-a-yes-sicuritalia-is-fined-eur2m-for-tracking-its-guards/",
+          "image": "https://ppc.land/content/images/2026/12/Person_tracking_map_with_red_90128cd3.jpg"
         },
         {
           "title": "Naadam and KEEN sued for tracking shoppers who said no to cookies",
@@ -254,12 +261,12 @@
           "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-code-theft-702.jpg"
         },
         {
-          "title": "JavaScript hid one of Google's own websites from AI models",
-          "summary": "AI training bots skip the scripts many sites need to show any text, Paul Kinlan found. WebMCP is meant to give agents a better way in. Is anybody using it yet?",
+          "title": "Gemini code was copied from Google at Christmas. The key: a staff credential",
+          "summary": "Google says an attacker copied code from two Gemini models on December 24 and 25 via a staff credential. A rival says half of YouTube's TV ads play to no one.",
           "source": "PPC Land",
-          "when": "29 Dec 2026",
-          "url": "https://ppc.land/javascript-hid-one-of-googles-own-websites-from-ai-models/",
-          "image": "https://ppc.land/content/images/2026/12/Figure_standing_inside_archive_hut_dfe8b0cd.jpg"
+          "when": "30 Dec 2026",
+          "url": "https://ppc.land/gemini-code-was-copied-from-google-at-christmas-the-key-a-staff-credential/",
+          "image": "https://ppc.land/content/images/2026/12/copied-staff-badge-christmas-tree.jpeg"
         }
       ]
     },
@@ -299,6 +306,14 @@
       "name": "MarTech & Automation",
       "stories": [
         {
+          "title": "Rival AI bots get WhatsApp for free in Turkey. Ordinary shops get a meter",
+          "summary": "Meta met an interim order, Turkey's competition board found. AI firms pay nothing per reply; other businesses pay after 1,000 a month. How long will that last?",
+          "source": "PPC Land",
+          "when": "30 Dec 2026",
+          "url": "https://ppc.land/rival-ai-bots-get-whatsapp-for-free-in-turkey-ordinary-shops-get-a-meter/",
+          "image": "https://ppc.land/content/images/2026/12/Parcels_moving_through_gatehouse---_54bd866f.jpg"
+        },
+        {
           "title": "Elon Musk's way to advertise: tell an AI, skip the clicking",
           "summary": "Claude, ChatGPT and Grok can now run X ad accounts with over 100 tools, up from 23 in August. New campaigns wait for a yes. What about the ones already running?",
           "source": "PPC Land",
@@ -314,21 +329,20 @@
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ib0FCQ1Z1UU5wZF9vNUd5UllDVF82Nk16RWc5SnZFN1QxRm1RTEI5U2lHd0s5ZHp1WGZMbEQ2NjVUcG9zMWR3X1dmLTVxTjlfOEk4dDRjSnhkbmVTbWZPb1FvZ2phWlZx?oc=5&hl=en-US&gl=US&ceid=US:en",
           "image": "",
           "status": "Earlier update"
-        },
-        {
-          "title": "Marketing Problem Or Product Problem – 5 Signals That Show Who Owns The Fix",
-          "summary": "Before buying more traffic, check five signals to see whether stalled growth comes from marketing, the product, or a gap between what customers expect.",
-          "source": "Search Engine Journal",
-          "when": "23 Dec 2026",
-          "url": "https://www.searchenginejournal.com/marketing-problem-or-product-problem-we-paused-ads-in-12-states-to-find-out/599679/",
-          "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/marketing-problem.webp",
-          "status": "Earlier update"
         }
       ]
     },
     {
       "name": "Ecommerce",
       "stories": [
+        {
+          "title": "New York City asks whose side AI shopping agents are on",
+          "summary": "Proposals for a February 19 workshop close on January 8, and the city says firms stay liable when AI buys. Could a bot favor the store that pays for placement?",
+          "source": "PPC Land",
+          "when": "30 Dec 2026",
+          "url": "https://ppc.land/new-york-city-asks-whose-side-ai-shopping-agents-are-on/",
+          "image": "https://ppc.land/content/images/2026/12/Machine_sorting_paper_with_red_05490082.jpg"
+        },
         {
           "title": "Google’s New Topic Discovery Algorithm For Classifying Shopping Queries",
           "summary": "Google developed a new way to categorize shopping queries that offers insights into how AI search understands user intent.",
@@ -339,22 +353,12 @@
           "status": "Earlier update"
         },
         {
-          "title": "Fashion’s AI shopping agents need a better brief from brands",
-          "summary": "A product page may describe a dress as an embroidered maxi, but that tells the assistant little about how formal it is.",
-          "source": "Digiday",
-          "when": "23 Dec 2026",
-          "url": "https://digiday.com/marketing/fashions-ai-shopping-agents-need-a-better-brief-from-brands/",
-          "image": "https://digiday.com/wp-content/uploads/sites/3/2026/06/ai-beauty-digiday.webp",
-          "status": "Earlier update"
-        },
-        {
-          "title": "Amazon rethinks AI shopping strategy, opens platform to third-party agents amid Meta and OpenAI talks",
-          "summary": "",
-          "source": "Storyboard18",
-          "when": "27 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNamNrSmZNSTFkSTZMYXAzTExwOExKeFhidFJaZ3F3NjBiaUgwU3VkZUJmcUJHakpLV0pOa0xoYy1uRWhBMFFMQWxFZE10UlFhaTFoUmYtY0lXbDlGRE9udExta3I5MlhEak1hZFAtRHlld2ZXQ1ptT0JQZ1hjUF8zcXJfY2pTZTFoTDdtZWd1bTRVTFRBTDd1NlRxNmJUd0tiRVJYMXF6cDFvTHFfYjMtMGNQdnFwVEtQNi1sYy1hN2xpNFU1REh6V2dtaXJNOG9RM3k4blNCU3I1c0cxcFdFdF8tNjNrcWNf0gHuAUFVX3lxTE1Kb0QwU2YtWTJPSUtBcnRGLWlmaXZuNkRFUWdVcERiTGxaZHQ2dG95R2VzOEo5NHhkUUtrV2tjNHVCQlVqTEdoTk1sTll5eFNfSV9lLU5ycTFmU0pnUlhoS1h1NFR0aHYxZk5UNWU3NFdoUGNmajRmVDVQSE1xSkNnMUJ2bmFzN3d4OGtQREVHbWxBNkxqbk9EUWFDOEVSWVpMTHRoUE5BeEZFNTMxMkRQd1lmaHVXOW9xZE9Wd0F4d202dE04VU5Na3YtLVFESWotT2doaTg2bE5DSHQ0enMwQ0tRdmhMVTZPUzR2b2c?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "image": "",
-          "status": "Earlier update"
+          "title": "Juice Plus+ showed shoppers a quarter of the price. Poland wants PLN 1.8m",
+          "summary": "Paying in four was pre-selected and added PLN 47 to a PLN 847 order, while capsules reordered themselves. The redesign changed one default and kept the other.",
+          "source": "PPC Land",
+          "when": "30 Dec 2026",
+          "url": "https://ppc.land/juice-plus-showed-shoppers-a-quarter-of-the-price-poland-wants-pln-1-8m/",
+          "image": "https://ppc.land/content/images/2026/12/Cobalt_toll_booth_on_bridge_0affb36c.jpg"
         }
       ]
     }

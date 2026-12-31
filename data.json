@@ -1,28 +1,36 @@
 {
   "date": "31 December 2026",
   "lead": {
-    "title": "Google Ads Expands Account Pauses For Missing Certification",
-    "deck": "Google Ads is expanding its account pausing policy in January 2027. Learn which advertisers are affected and how to avoid an account pause.",
-    "url": "https://www.searchenginejournal.com/google-ads-expands-account-pausing-certification/603175/",
+    "title": "Top Google Ads Updates Of 2026 You Need To Revisit For 2027",
+    "deck": "Google Ads changed how live campaigns bid, spend, and match in 2026. Revisit the updates that matter most, and new controls to review before 2027.",
+    "url": "https://www.searchenginejournal.com/top-google-ads-updates-of-2026-you-need-to-revisit-for-2027/602039/",
     "source": "Search Engine Journal",
     "when": "31 Dec 2026",
-    "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/shutterstock_2425586877_1600x840-1-202.png"
+    "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-update.webp"
   },
   "note": "Each section shows the strongest updates from the past two weeks, or the best one from the past month when news was quiet. Search indexing can delay or miss very recent announcements, so coverage is not exhaustive.",
   "ticker": [
+    "Top Google Ads Updates Of 2026 You Need To Revisit For 2027",
+    "New billing address? Amazon wants a credit check before the next campaign",
     "Google Ads Expands Account Pauses For Missing Certification",
     "Ecuador puts brain data off limits to direct marketing",
     "One sale, one ad: Amazon ranks which author campaign gets the credit",
-    "Amazon banned guilt-trip charity ads. Now it just limits where they run",
     "Businesses can now rename themselves in ChatGPT. Once every 60 days",
     "Rival AI bots get WhatsApp for free in Turkey. Ordinary shops get a meter",
-    "New York City asks whose side AI shopping agents are on",
-    "Britain got 3m illegal gambling links off search. 586 sites stayed open"
+    "New York City asks whose side AI shopping agents are on"
   ],
   "sections": [
     {
       "name": "Google Ads",
       "stories": [
+        {
+          "title": "Top Google Ads Updates Of 2026 You Need To Revisit For 2027",
+          "summary": "Google Ads changed how live campaigns bid, spend, and match in 2026. Revisit the updates that matter most, and new controls to review before 2027.",
+          "source": "Search Engine Journal",
+          "when": "31 Dec 2026",
+          "url": "https://www.searchenginejournal.com/top-google-ads-updates-of-2026-you-need-to-revisit-for-2027/602039/",
+          "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-update.webp"
+        },
         {
           "title": "Google Ads Expands Account Pauses For Missing Certification",
           "summary": "Google Ads is expanding its account pausing policy in January 2027. Learn which advertisers are affected and how to avoid an account pause.",
@@ -32,19 +40,11 @@
           "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/shutterstock_2425586877_1600x840-1-202.png"
         },
         {
-          "title": "Google Ads To Pause Accounts Running Restricted Ads Without Required Certification",
+          "title": "Google Ads To Pause Restricted Ads Accounts Without Certification",
           "summary": "",
           "source": "Search Engine Roundtable",
           "when": "31 Dec 2026",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xLVp5aWJHQXA4N1VHTmxtMExUOWZrNkczTlBsb2EtdDdsSUc1UWlGTXc1RU9waFdXZlpkUHc2SklQand6V0FZMkFXNjhTdDZyckZMdXJRcDZOOTgxeDhPTnZ3cHBYbUZGbmxmYzJlTDA4Ui1sMlEzbg?oc=5",
-          "image": ""
-        },
-        {
-          "title": "PSA: Gemini Was Able To Connect To Google Ads For Months",
-          "summary": "",
-          "source": "Search Engine Roundtable",
-          "when": "30 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YTkI1MEw5WE1Ud1VGRzZlM1VWTk9XR0FkRnN6THdhVkhzY2VsdDNDdE5ma1J6T3lSY09VcFhUN1h4U0ZvbWR3T29vd0QwalpPblcydk1CMGd5d25McmNBeEpFWjdsQ0x6ZXJkVjVCN2ZybGxERkFv?oc=5",
           "image": ""
         }
       ]
@@ -98,21 +98,20 @@
       "name": "Amazon Ads",
       "stories": [
         {
+          "title": "New billing address? Amazon wants a credit check before the next campaign",
+          "summary": "German advertisers now have the rule in their own language: until two automatic checks clear, no ads can launch. What else moved across 12 Amazon help topics?",
+          "source": "PPC Land",
+          "when": "31 Dec 2026",
+          "url": "https://ppc.land/new-billing-address-amazon-wants-a-credit-check-before-the-next-campaign/",
+          "image": "https://ppc.land/content/images/2026/12/Parcel_inspection_on_table_01c6f5d4.jpg"
+        },
+        {
           "title": "One sale, one ad: Amazon ranks which author campaign gets the credit",
           "summary": "Audible sales stay out, Kindle+ audiobooks count, and some publisher ads get no credit for other books. December clicks still matter. Which ad wins the sale?",
           "source": "PPC Land",
           "when": "29 Dec 2026",
           "url": "https://ppc.land/one-sale-one-ad-amazon-ranks-which-author-campaign-gets-the-credit/",
           "image": "https://ppc.land/content/images/2026/12/Amazon_author_ads_credit_order_0bda2c63.jpg",
-          "status": "Earlier update"
-        },
-        {
-          "title": "Amazon banned guilt-trip charity ads. Now it just limits where they run",
-          "summary": "US charities on Amazon's streaming TV also lose a 7 PM to 6 AM route around rules on family-rated shows. Which placements still accept emotional donation pleas?",
-          "source": "PPC Land",
-          "when": "29 Dec 2026",
-          "url": "https://ppc.land/amazon-banned-guilt-trip-charity-ads-now-it-just-limits-where-they-run/",
-          "image": "https://ppc.land/content/images/2026/12/Person_standing_behind_collectio---_a42731f6.jpg",
           "status": "Earlier update"
         },
         {

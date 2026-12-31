@@ -30,6 +30,40 @@
   },
   {
    "platform": "Google Ads",
+   "title": "Google Ads To Pause Restricted Ads Accounts Without Certification",
+   "source": "Search Engine Roundtable",
+   "official": false,
+   "date": "2026-12-31",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xLVp5aWJHQXA4N1VHTmxtMExUOWZrNkczTlBsb2EtdDdsSUc1UWlGTXc1RU9waFdXZlpkUHc2SklQand6V0FZMkFXNjhTdDZyckZMdXJRcDZOOTgxeDhPTnZ3cHBYbUZGbmxmYzJlTDA4Ui1sMlEzbg?oc=5"
+  },
+  {
+   "platform": "Google Ads",
+   "title": "Google Ads Updates Demand Gen Targeting on Gmail and Discover",
+   "source": "Affiverse",
+   "official": false,
+   "date": "2026-12-31",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRnE5MXdKQi1hRm1fTUtzbDg3MHNSZF92dVd4MG9VZDJEbzRxWEQxYUV3NlI1elp1X21abXRVWU5HbTB0U3VYcEIwN211VFpxdTFtVTg1ejRXZGM4dTB2YmtmYXVaMlcwTTM5dlZSOHZHclBxd0ttU25ZWkFNdHh5WFJmWHc?oc=5"
+  },
+  {
+   "platform": "Google Ads",
+   "title": "Top Google Ads Updates Of 2026 You Need To Revisit For 2027",
+   "source": "Search Engine Journal",
+   "official": false,
+   "date": "2026-12-31",
+   "url": "https://www.searchenginejournal.com/top-google-ads-updates-of-2026-you-need-to-revisit-for-2027/602039/",
+   "description": "Google Ads changed how live campaigns bid, spend, and match in 2026. Revisit the updates that matter most, and new controls to review before 2027."
+  },
+  {
+   "platform": "Google Ads",
+   "title": "4 Weekly Google Ads Checks – Catch Automation Drift Before It Wastes Budget",
+   "source": "Search Engine Journal",
+   "official": false,
+   "date": "2026-12-30",
+   "url": "https://www.searchenginejournal.com/catch-google-ads-automation-drift-before-it-wastes-your-budget/598638/",
+   "description": "Catch automation drift before you raise your Google Ads budget by checking whether reported returns line up with what customers actually buy."
+  },
+  {
+   "platform": "Google Ads",
    "title": "Catch Google Ads Automation Drift Before It Wastes Your Budget",
    "source": "Search Engine Journal",
    "official": false,
@@ -187,6 +221,14 @@
    "official": false,
    "date": "2026-12-26",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MSUQwZl9fbnpWMTVXX3lONHYtZ1IxSzVGMUpUZEp0RU1WSEVqblRtLTFsNnhUTElNYlRHOTlGQVFITG51Nkt1NVJhWXZnQlNpc1R3Vl9nb2w0UXNYQ0RLLThRQmRScXl2bVJJeTBIR0kwd1hyeEtr?oc=5&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "platform": "Google Ads",
+   "title": "Google Tests AI-Written Ad Summaries Inside AI Overviews",
+   "source": "thekeyword.co",
+   "official": false,
+   "date": "2026-12-25",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aLXdUeUFoTEhabkUxOG51TjVoa2NieXRvbHZaNkJIN2VERzh0V2RidE9zLWhJaERTVS0yQjRVQ0ZKbVVxT3Y2UUlxanZrVlNyQU9va0k2REc5YkNSaHZIUElPN0JXaEZrbll6QjVzVnA?oc=5"
   },
   {
    "platform": "Google Ads",
@@ -500,6 +542,14 @@
    "official": false,
    "date": "2026-12-03",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRHhrX2Q4c0RHNFJQSHAxb2RBOWNJY0pwUU1BTkhPYS1zT3AtRmFkWVA0TEtYOXhmQzRYeXFpa1NQTDJXU3ZHMnl6VjhiVTZiUV83Y0VxcTdpN21sZVN1ZUtmUG5QblB3ZkZWbWhYc2dhTFI3bV9sWkNVQzFWSTkzZVZyWkpIZUs0eUF1dUJwUWNCRlBid2JsemlLNA?oc=5&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "platform": "Meta Ads",
+   "title": "ChatGPT Ads Bars Landing Pages That Link to Instagram",
+   "source": "thekeyword.co",
+   "official": false,
+   "date": "2026-12-30",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yVnlSejdXb1ktLV9MZ2VpVkNuQ21xSTJsWFE4Z3ZMVG9RZldZNnBBb09zUGFVMkZkWklEQmFnZXhnTDlwSTNJNU9RQWNTbEhpQmd2cE9TckxaRWM2VFZ6Z3dSam1hYkt1SWc?oc=5"
   },
   {
    "platform": "Meta Ads",
@@ -971,6 +1021,46 @@
   },
   {
    "platform": "Amazon Ads",
+   "title": "Amazon drops 13 ad pacing metrics from its API, with no replacement",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2026-12-31",
+   "url": "https://ppc.land/amazon-drops-13-ad-pacing-metrics-from-its-api-with-no-replacement/",
+   "description": "Automated reports return blanks for these fields from December 17 and fail outright from January 15, 2027. Who tells an agency that a campaign is underspending?",
+   "image": "https://ppc.land/content/images/2026/12/Figure_walking_toward_compound_gate_9e387de0.jpg"
+  },
+  {
+   "platform": "Amazon Ads",
+   "title": "Amazon's rule on repeat ads took 41 days to learn German",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2026-12-31",
+   "url": "https://ppc.land/amazons-rule-on-repeat-ads-took-41-days-to-learn-german/",
+   "description": "Private auctions and preferred deals stop at the cap, buyers in Germany now read. Netflix guaranteed deals do not. What does the page say about Fire tablets?",
+   "image": "https://ppc.land/content/images/2026/12/Notice_boards_outside_walled_com---_992c13e5.jpg"
+  },
+  {
+   "platform": "Amazon Ads",
+   "title": "For Amazon, a healthy ad campaign is one that spends 98% of its budget",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2026-12-31",
+   "url": "https://ppc.land/for-amazon-a-healthy-ad-campaign-is-one-that-spends-98-of-its-budget/",
+   "description": "DVA+ advanced buyers see a forecast before launch, but live figures take two days. Why can a campaign that is on schedule still be told its money is at risk?",
+   "image": "https://ppc.land/content/images/2026/12/Person_looking_at_red_gauge_8da7ab72.jpg"
+  },
+  {
+   "platform": "Amazon Ads",
+   "title": "New billing address? Amazon wants a credit check before the next campaign",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2026-12-31",
+   "url": "https://ppc.land/new-billing-address-amazon-wants-a-credit-check-before-the-next-campaign/",
+   "description": "German advertisers now have the rule in their own language: until two automatic checks clear, no ads can launch. What else moved across 12 Amazon help topics?",
+   "image": "https://ppc.land/content/images/2026/12/Parcel_inspection_on_table_01c6f5d4.jpg"
+  },
+  {
+   "platform": "Amazon Ads",
    "title": "Amazon banned guilt-trip charity ads. Now it just limits where they run",
    "source": "PPC Land",
    "official": false,
@@ -1166,6 +1256,14 @@
   },
   {
    "platform": "Amazon Ads",
+   "title": "AI Levels Up Advertising For Aussie SMEs: Amazon Ads Research — LBB",
+   "source": "LBB - Little Black Book",
+   "official": false,
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GdDRyYUtTaFFzRWl5ZkNWYWgzaEFJd0Y4S0VkNHZLd3BsSVAtWkg1WXdhLWFveWtpQkZaMFphUzZfbjFuYk5rYzA1alJkdXZLdUllWXh6Z0cxTkV4OTBWaFhZcFI?oc=5"
+  },
+  {
+   "platform": "Amazon Ads",
    "title": "Amazon Ads Expands Podcast Brand Safety With Triton Deal.",
    "source": "Insideradio.com",
    "official": false,
@@ -1327,6 +1425,14 @@
   },
   {
    "platform": "TikTok Ads",
+   "title": "Kochava's MCP in TikTok's Agentic Hub has 19 tools that let AI change data",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcUNQS2ZISExtUm9uNVZmVkRiX3djWHZvUGZzNk1YWXRvcVlCb210VXZuZmdPRFY1a0RFeGMzRmd5WlAyMEx4U3dUX0J4NGlMMV9SMS1YYWdUdnNXejRoTFVJbnpZSG9YU1JzNUJQLTI2V3ZBRGU0VHZyTzdWc2M1WHppVEdZamN6REtQY1lyMHhyM2du?oc=5"
+  },
+  {
+   "platform": "TikTok Ads",
    "title": "TikTok Releases Campaign Assistant For Advertisers, Creators 12/16/2026",
    "source": "MediaPost",
    "official": false,
@@ -1484,6 +1590,15 @@
    "official": false,
    "date": "2026-12-01",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZWdWNXFkMDFNZ25nWGtVRUhXMkxhS1lqbjRwc1VNNXJ6NURKeXBqQ25vTmgzaEwzSzBHQm4tekhDV2YwNHNtbUNDMGM5bThHaXBqQmZoV1BnR2RkUEpabTdQSHVzcGFFb0MyQlNabWt2MTJGZlhXbGFqTHF5TmExblowd2Z5cjVGN0RBanVxeHkxQ0JDUlZBZDFvZzZCZ2tENUpmVlhjdw?oc=5"
+  },
+  {
+   "platform": "Search & SEO",
+   "title": "21 SEO Articles From 2026 Worth Reading Again – My Picks As Managing Editor",
+   "source": "Search Engine Journal",
+   "official": false,
+   "date": "2026-12-31",
+   "url": "https://www.searchenginejournal.com/top-reads-of-2026-you-should-read-again/601842/",
+   "description": "Shelley Walsh explains why she picked these 21 articles from 2026 and what you can take from each one into 2027."
   },
   {
    "platform": "Search & SEO",
@@ -2261,6 +2376,14 @@
   },
   {
    "platform": "AI & Agents",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "source": "Anthropic",
+   "official": true,
+   "date": "2026-12-05",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5"
+  },
+  {
+   "platform": "AI & Agents",
    "title": "Salesforce and OpenAI bring CRM workflows to ChatGPT: Can AI agents transform enterprise operations?",
    "source": "ET Edge Insights",
    "official": false,
@@ -2724,6 +2847,16 @@
    "url": "https://ppc.land/ecuador-puts-brain-data-off-limits-to-direct-marketing/",
    "description": "Health apps need a legal basis for behavioral ads, and companies must delete a customer's data once it moves to a rival. What can the company left behind keep?",
    "image": "https://ppc.land/content/images/2026/12/Objects_on_customs_inspection_table_aafdbc57.jpg"
+  },
+  {
+   "platform": "MarTech & Automation",
+   "title": "Philippine stores can look at a discount ID. Marketing can't have it",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2026-12-31",
+   "url": "https://ppc.land/philippine-stores-can-look-at-a-discount-id-marketing-cant-have-it/",
+   "description": "Seniors, students and people with disabilities prove who they are to pay less. Copying the card is out, and loyalty programs stay. So what can a store keep?",
+   "image": "https://ppc.land/content/images/2026/12/Figure_stands_at_customs_checkpoint_bd828a6f.jpg"
   },
   {
    "platform": "MarTech & Automation",

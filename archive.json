@@ -3,12 +3,30 @@
  "items": [
   {
    "platform": "Google Ads",
+   "title": "A $1.99 YouTube tip on an iPhone pays the creator 98 cents, lawsuit says",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2026-12-31",
+   "url": "https://ppc.land/a-1-99-youtube-tip-on-an-iphone-pays-the-creator-98-cents-lawsuit-says/",
+   "description": "Liam Murray sent creators about $15 and says 51% of it went to Apple and YouTube. YouTube's help pages do explain the split. Must the payment screen do so too?",
+   "image": "https://ppc.land/content/images/2026/12/Cart_crossing_bridge_with_coins_0cbb2a38.jpg"
+  },
+  {
+   "platform": "Google Ads",
    "title": "Google Ads Expands Account Pauses For Missing Certification",
    "source": "Search Engine Journal",
    "official": false,
    "date": "2026-12-31",
    "url": "https://www.searchenginejournal.com/google-ads-expands-account-pausing-certification/603175/",
    "description": "Google Ads is expanding its account pausing policy in January 2027. Learn which advertisers are affected and how to avoid an account pause."
+  },
+  {
+   "platform": "Google Ads",
+   "title": "Google Ads To Pause Accounts Running Restricted Ads Without Required Certification",
+   "source": "Search Engine Roundtable",
+   "official": false,
+   "date": "2026-12-31",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xLVp5aWJHQXA4N1VHTmxtMExUOWZrNkczTlBsb2EtdDdsSUc1UWlGTXc1RU9waFdXZlpkUHc2SklQand6V0FZMkFXNjhTdDZyckZMdXJRcDZOOTgxeDhPTnZ3cHBYbUZGbmxmYzJlTDA4Ui1sMlEzbg?oc=5"
   },
   {
    "platform": "Google Ads",
@@ -381,6 +399,14 @@
   },
   {
    "platform": "Microsoft Ads",
+   "title": "Microsoft Advertising: Why Do You Want To See Copilot Ads Metrics Broken Out",
+   "source": "Search Engine Roundtable",
+   "official": false,
+   "date": "2026-12-15",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdS1pdnJvOXBqRDVZemNNY2hpX2RKMXI5elNEVGxsWGkyU01xdkV2Uk1tc3FmaG1ORFJTWlFCcDVBb3gyRXZuc09weUUxcGQ3ZkxyTEU3d1VOX3VEeDdyN1pDSlV3UWRWSDRXX1pneWZ4Q29HQldkN0lQY0JIUjVWSUFsN2Izd3hFVWF4ZA?oc=5"
+  },
+  {
+   "platform": "Microsoft Ads",
    "title": "Nielsen One to measure Microsoft Advertising inventory",
    "source": "TheDesk.net",
    "official": false,
@@ -629,6 +655,14 @@
   },
   {
    "platform": "Meta Ads",
+   "title": "Meta Makes Bold AI Move Beyond Its Advertising Empire",
+   "source": "Yahoo Finance",
+   "official": false,
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcjFFWmpXRlFrTGlkaFZma1dyMG5uMlZ3M3NsczMtRnFGR0R3MUZJOUdtWkFqN1laQkZ5UklTNVQ4YmR0bUpSZ3k5X1hNVkk1a0t4WjhBWDdGQWp6eDIxSnhxbEhvbFRzX1ZLbHZRUXB5WVJiSDRaNFVjWHR3c1h0SF9xWVM4ekNZcUdDMU15QzY?oc=5"
+  },
+  {
+   "platform": "Meta Ads",
    "title": "Meta’s Muse Drives Conversions Advertisers Cannot Measure",
    "source": "thekeyword.co",
    "official": false,
@@ -722,6 +756,14 @@
    "official": false,
    "date": "2026-12-14",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOHdPWWMwTmJLQ2RtYjV4WDk0dlB6QWxteWgwRnMyb2hzb3JrZXQ1Z0tkcGRpYnpHRlZnWGJhQUJta0tOczVRLUNJemdOTmlyajNVVXplRnFLVUZGalJYdllGTnpFbFVDZkh5RWtpNTY3dU80Sm5lcHlVbTJyR3JSOHZ1UnlBU21qQ0lWMExad3lqNzZWdVE?oc=5"
+  },
+  {
+   "platform": "Meta Ads",
+   "title": "Michigan AG sues Meta, alleges company profited from scam ads",
+   "source": "9and10News.com",
+   "official": false,
+   "date": "2026-12-14",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTmNCZUJPYXNSM3VLWDN3Zk91dHY0UG1VMzQtaEp1MUJ1RHVjb3ZUVmRvZ1YtdzhxZFp5eWFDeUxhNjUyWlZqTkp1V19UYkhSSEw5ZFpjenBSUlB3cU9ZSDFDdkdOMHRfN0hIb0xmUGlWcFVYSHAwZkdQZ01ZUVRqZC1kaXAtTEZmbUtPWVRtSXBvVWxTbzRGdFRxc2NiUTB1?oc=5"
   },
   {
    "platform": "Meta Ads",
@@ -1389,11 +1431,28 @@
   },
   {
    "platform": "LinkedIn Ads",
+   "title": "LinkedIn Conversation Ads: How to Use Them",
+   "source": "Shopify",
+   "official": false,
+   "date": "2026-12-05",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rMHNCM0RINnZNaG42S2FZOFVSZlhQekxjb0RyY05BdVZRQ2ktd2JmN2hmcC10WG1PM1ltRE9SWDd1U2t3YlVnUTVMM2UwQktWOHk5Zk44Zy13MkV6anB4QlAyV2I3X24w?oc=5"
+  },
+  {
+   "platform": "LinkedIn Ads",
    "title": "List of 27 Acquisitions by LinkedIn (Dec 2026)",
    "source": "Tracxn",
    "official": false,
    "date": "2026-12-01",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZWdWNXFkMDFNZ25nWGtVRUhXMkxhS1lqbjRwc1VNNXJ6NURKeXBqQ25vTmgzaEwzSzBHQm4tekhDV2YwNHNtbUNDMGM5bThHaXBqQmZoV1BnR2RkUEpabTdQSHVzcGFFb0MyQlNabWt2MTJGZlhXbGFqTHF5TmExblowd2Z5cjVGN0RBanVxeHkxQ0JDUlZBZDFvZzZCZ2tENUpmVlhjdw?oc=5"
+  },
+  {
+   "platform": "Search & SEO",
+   "title": "Google Explains Two Factors That Can Help Boost SEO",
+   "source": "Search Engine Journal",
+   "official": false,
+   "date": "2026-12-31",
+   "url": "https://www.searchenginejournal.com/google-explains-two-factors-that-can-help-boost-seo/603222/",
+   "description": "Google's response to an SEO question offers insights into what it takes to compete for competitive keyword phrases."
   },
   {
    "platform": "Search & SEO",
@@ -1707,6 +1766,26 @@
   },
   {
    "platform": "AI & Agents",
+   "title": "Businesses can now rename themselves in ChatGPT. Once every 60 days",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2026-12-31",
+   "url": "https://ppc.land/businesses-can-now-rename-themselves-in-chatgpt-once-every-60-days/",
+   "description": "Until December, owners stuck with a typo in their ChatGPT profile could change only its capital letters. How close to the old name must a new one stay to pass?",
+   "image": "https://ppc.land/content/images/2026/12/Figure_looking_at_red_pointer_b0a26661.jpg"
+  },
+  {
+   "platform": "AI & Agents",
+   "title": "Who's calling, please? South Korea's public staff may hang up on AI agents",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2026-12-31",
+   "url": "https://ppc.land/whos-calling-please-south-koreas-public-staff-may-hang-up-on-ai-agents/",
+   "description": "Tax refunds and complaint updates stay off limits, even when the bot offers a name and birth date. From January, what must software say to get an answer at all?",
+   "image": "https://ppc.land/content/images/2026/12/Red_telephone_at_border_checkpoint_78e2a9ef.jpg"
+  },
+  {
+   "platform": "AI & Agents",
    "title": "Gemini code was copied from Google at Christmas. The key: a staff credential",
    "source": "PPC Land",
    "official": false,
@@ -1723,6 +1802,14 @@
    "date": "2026-12-30",
    "url": "https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/",
    "description": "Google confirms the theft of AI model code and describes measures it takes to prevent the unauthorized replication of its AI capabilities."
+  },
+  {
+   "platform": "AI & Agents",
+   "title": "Google Gemini Code Leak, Meta AI Chief's Controversial Remarks… Four Global AI Giants Hit by Simultaneous Setbacks at Year-End",
+   "source": "BigGo Finance",
+   "official": false,
+   "date": "2026-12-30",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PR2ozSmlvZDN2dEFVby1zdlp2TzdRNVJhY1JnVzJUZ0RMemNwdUtDWmJ4cXZTVDdlUE1SR0dNT2NMeHNMVTFlWHRfOUpCR0UybWs4dmJOYmc2YmpYdk9FekRNcWxheFV4VnhDNDd3dUJvU0liNVE?oc=5"
   },
   {
    "platform": "AI & Agents",

@@ -3,6 +3,14 @@
  "items": [
   {
    "platform": "Google Ads",
+   "title": "Google Ads Can Now Separate New and Repeat Brand Searches",
+   "source": "thekeyword.co",
+   "official": false,
+   "date": "2027-01-01",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hTWdZSkp4aWpPaVZTX2FtSEVsRTJ0TTdhME9WMVdoRUJjdlFUekxLbEJzeWNxYXhWaUt0aC0ya3VmajhXYkRRMWFxVlpORzFhSzBWX2o1bVdUSkJNUGJyOW9jTEZmM2l2Tm9WeUFRYw?oc=5"
+  },
+  {
+   "platform": "Google Ads",
    "title": "Google Ads certification rules and account pauses",
    "source": "ContentGrip",
    "official": false,
@@ -561,6 +569,14 @@
   },
   {
    "platform": "Meta Ads",
+   "title": "Singapore Wants Your ID Before You Run a Facebook Ad",
+   "source": "Agency Reporter",
+   "official": false,
+   "date": "2027-01-01",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vSmJJLTBnNzhEQk9qSDhJazdHVkpkUHRkXzNQSmVkYjV0NEpvNXVjOGdMeW4td0x6b0xxTXFTSUhtR0R0NmltUkRrOHNoVWRtNUM2b0JUZndoMkFYTmloMnlvOVRac01uU3EwNzdWT2FxbkNseHAxbGhJbEIzZw?oc=5"
+  },
+  {
+   "platform": "Meta Ads",
    "title": "ChatGPT Ads Bars Landing Pages That Link to Instagram",
    "source": "thekeyword.co",
    "official": false,
@@ -718,6 +734,14 @@
    "official": false,
    "date": "2026-12-19",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5obmlJT1NlZTFDcUJ0MDA5Ny1mU0k5Rl95d3dLUnpmd2ZjTXRlLVR2T3Q1WllEVm9HN1cwcDEzbUpHc01lQWdpaENadmhJWmpHT19mMzZQN1NzdWxIVC1DazhrSzE?oc=5"
+  },
+  {
+   "platform": "Meta Ads",
+   "title": "Thirty seconds, sound included: Meta's new video model heads for ad tools",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2026-12-19",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZWZyM1Zkbzdpb2tFOF9mMEN5RV83YkFRLVpRVW9JclpKbzJPNzhyWVNiVmo0dkxsWVlSRGV6Uk9HRHl0cHBvbWt6ZVBmVjlUMXNhUmp1YVplY09WOTFrdVA0VHVtZzUyazloYjVwRUpaNHBESTB4NGFaUjhXdmdEaWhxSTdVVXZfUEpUUElGcjFudw?oc=5"
   },
   {
    "platform": "Meta Ads",
@@ -1026,6 +1050,14 @@
    "official": false,
    "date": "2026-12-02",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmaGNqeFJvaWg1aEpmM3dIZlZueThKN05oM0Z0NEtLb1N4VzJBQWppMHhMa2plWjItM3pHNDZNc3M3VHdRQTNQRGFMRVMyM3ZHNVBkZEpXZS1NNVBpUHc?oc=5"
+  },
+  {
+   "platform": "Amazon Ads",
+   "title": "Amazon Is Removing Ad Pacing Data From Its Reporting API",
+   "source": "thekeyword.co",
+   "official": false,
+   "date": "2027-01-01",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0teW9PdGFRNm5oWERlVkFjQ0pXNzhVeGdDUFdtS2VUMUpWZGUzT0JRdzlqT1RTVkRlRFpCdXROWnNTWV94MU00SkFaZl9XeVpJci1UTW9LME5ibndma2NFSXpxbElFZHI2VXBxeg?oc=5"
   },
   {
    "platform": "Amazon Ads",
@@ -1553,6 +1585,14 @@
   },
   {
    "platform": "LinkedIn Ads",
+   "title": "GrowthMasters - LinkedIn Content and Growth",
+   "source": "yespress.io",
+   "official": false,
+   "date": "2027-01-01",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1JXzVMN2lpNE9rQmRJdWJKY0RUMXhQWEViVVA4OGZSZEZZNVVPNUEtb2hLNGE1V2dERWRHTlBlT2t0c3loMHE4RQ?oc=5"
+  },
+  {
+   "platform": "LinkedIn Ads",
    "title": "B2B software companies are paying LinkedIn to reach people who will never buy",
    "source": "Techli",
    "official": false,
@@ -1622,6 +1662,15 @@
    "official": false,
    "date": "2026-12-05",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rMHNCM0RINnZNaG42S2FZOFVSZlhQekxjb0RyY05BdVZRQ2ktd2JmN2hmcC10WG1PM1ltRE9SWDd1U2t3YlVnUTVMM2UwQktWOHk5Zk44Zy13MkV6anB4QlAyV2I3X24w?oc=5"
+  },
+  {
+   "platform": "Search & SEO",
+   "title": "5 SEO Highlights & 5 Lowlights To Remember From 2026",
+   "source": "Search Engine Journal",
+   "official": false,
+   "date": "2027-01-01",
+   "url": "https://www.searchenginejournal.com/seo-highlights-and-lowlights-2026/602276/",
+   "description": "From AI citations for instruction manuals to a steakhouse in a rank tracker, here are our five SEO highlights and five lowlights of 2026."
   },
   {
    "platform": "Search & SEO",
@@ -1943,6 +1992,22 @@
    "date": "2027-01-01",
    "url": "https://digiday.com/media/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-calls/",
    "description": "C-suite execs at WSJ, USA Today, Time, The Economist, The Guardian and more give their bold calls for 2027."
+  },
+  {
+   "platform": "AI & Agents",
+   "title": "New York State’s RAISE Act goes into effect today: What it means for OpenAI, Anthropic, Google, Meta and",
+   "source": "The Times of India",
+   "official": false,
+   "date": "2027-01-01",
+   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNekFEcHdGLTh6eVZyR0FXMWNCWWxpSXhQWE8zNWtzSnNrYndfZVNORWVoWEk0SHVNM2ZKbV9xdFoyTmhOV3Fnck9MV25BWTdoQmpSMndEaVVEVHZjcnZ1eTNqaWQ4VmEzZmhJTEdyZTZnQi0xTUxZTk5WVU53eVhaTEhILTNObUNfZzdfdlphUHVwUGZTcDlyNzNoVWhJbXhJT3dXRUFxZUl2bG1fZEJfYUZ2Z1hPVGpLOG5DODMwemdvaWJBS1llSkF0T0UwM2FRVjljY1NQckxvYkowb2lwWkZhLUp0dGZSV3N6clV3UVhVYXVuUkFRZTdZdzhKbHMwb0JkRDY5RUFrME5QMkQ0TloxRGxOZGJNVDU4WjNoQktLTW9rN2pnYtIBrgJBVV95cUxOa1RJNjUtWjg0SU8wZVcyTXlZeTVDbWR3OGpQdHd5c2ZneE56eFBCNWdOYkYzMU1HSWhDS0JuVTRjTk5zOVJtdDdkNzlVejBDRkpHSlA0MWJRQ2lJUFVWQ2hqR2h2S3BVV0RSTGI1dVZ3RDJvanQ2c2VlSFlsRHdmQ016RVNQUGN4QV9GUUQ5VTY0Rl9qTXB3ZXdYc3VocW5xMFQ0cFdmMUtydmxPUTdiOUYwb1hjaTg1ZS1VamxubjVLRklDVXVpMVEzaEVfLXhfWm5CbThCaUVPYm94UTlsWFVBN3ZON0pnNnR0LXJyeGxzT08zMnZCSzlTZklXMjFjOElZT2Fjd3BnU3JlLTA2Q0xCanp2ZzYtMWdTZDl1Zm1BZ051M3ZKbXVtMnBoQQ?oc=5"
+  },
+  {
+   "platform": "AI & Agents",
+   "title": "OpenAI, Anthropic, Google And Meta Must Report AI Incidents In 72 Hrs Or Pay $3 Million Starting Today: Here's",
+   "source": "Times Now",
+   "official": false,
+   "date": "2027-01-01",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOdVZ2UUVNOWY5YmZYOWc0NG1vTGhTZ2hQZG96VXpYOTFEQm5SdER6OGRNWndmUnNVVjdCUDNTQXN0VEtNQWtqMGswMWVxdDVKVDlBaEtxR2pSME1KSGRoaFV5SjRqWG5LYk81WUNzb0ctYVZSZzMxcFhMX0h4UGw0XzNsSHktWmowbTZsbzBObDJnSXRBSDU3WjgwTnJaLXFhSGVxOXluVl9ydVp0NkN1bVRjUEdjMndfNVowa0l2MkJJeDhxQXBPWEJCNThzOXZjbWIwSlljNnNrVVFBMjdlcTg0em9NRWdzT25rRi01ck1DdGdlbk0zSjk0TlJMNEpERC05LTJ30gGLAkFVX3lxTE5uYTJIM3cxUWFjcy1zYzJWQ1dKWEpXV3FLM3JFazFXWFpuTWsyS296OU9jNXQ2UU9NeGF6TTEwamd4b0V0Q0VVN1RnaUMwbVpZNkxMaUFmOU5qaWk1ZjhBVjRPWWpWRGktVVc3MVR6cTJOdWRieEtTWHVOcWd4WjRIQm9qOXZFNzBCbWE3WXlNdXM4ZFhIOGxLNGhQRnF5akRuS05VbExjN1ZIT1BaN2pQdVpDb05iM2lMcXQzV1liYWRlTVlIdTlDTml5UnNzVGRpS3ZqcFcxOTVORHg2dDdidnhITEMxNnVFQnFXbjJSWUVFUkY0eV9KZ3padTNNM2JpdmlDSFdSbmxqQQ?oc=5"
   },
   {
    "platform": "AI & Agents",

@@ -1,20 +1,20 @@
 {
   "date": "1 January 2027",
   "lead": {
-    "title": "Top Google Ads Updates Of 2026 You Need To Revisit For 2027",
-    "deck": "Google Ads changed how live campaigns bid, spend, and match in 2026. Revisit the updates that matter most, and new controls to review before 2027.",
-    "url": "https://www.searchenginejournal.com/top-google-ads-updates-of-2026-you-need-to-revisit-for-2027/602039/",
-    "source": "Search Engine Journal",
-    "when": "31 Dec 2026",
-    "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-update.webp"
+    "title": "No grade, no sponsored ad: Amazon's new junk food rule for the UAE",
+    "deck": "Food graded C, D or E loses sponsored ads in the UAE from today, and so do ads showing only a brand. Prime Video stays open. Why do UK rules run the other way?",
+    "url": "https://ppc.land/no-grade-no-sponsored-ad-amazons-new-junk-food-rule-for-the-uae/",
+    "source": "PPC Land",
+    "when": "1 Jan 2027",
+    "image": "https://ppc.land/content/images/2027/01/Customs_barrier_with_parcel_tags_817d203f.jpg"
   },
   "note": "Each section shows the strongest updates from the past two weeks, or the best one from the past month when news was quiet. Search indexing can delay or miss very recent announcements, so coverage is not exhaustive.",
   "ticker": [
+    "No grade, no sponsored ad: Amazon's new junk food rule for the UAE",
     "Top Google Ads Updates Of 2026 You Need To Revisit For 2027",
     "New billing address? Amazon wants a credit check before the next campaign",
     "Google Ads Expands Account Pauses For Missing Certification",
     "Ecuador puts brain data off limits to direct marketing",
-    "One sale, one ad: Amazon ranks which author campaign gets the credit",
     "Businesses can now rename themselves in ChatGPT. Once every 60 days",
     "Rival AI bots get WhatsApp for free in Turkey. Ordinary shops get a meter",
     "New York City asks whose side AI shopping agents are on"
@@ -99,21 +99,20 @@
       "name": "Amazon Ads",
       "stories": [
         {
+          "title": "No grade, no sponsored ad: Amazon's new junk food rule for the UAE",
+          "summary": "Food graded C, D or E loses sponsored ads in the UAE from today, and so do ads showing only a brand. Prime Video stays open. Why do UK rules run the other way?",
+          "source": "PPC Land",
+          "when": "1 Jan 2027",
+          "url": "https://ppc.land/no-grade-no-sponsored-ad-amazons-new-junk-food-rule-for-the-uae/",
+          "image": "https://ppc.land/content/images/2027/01/Customs_barrier_with_parcel_tags_817d203f.jpg"
+        },
+        {
           "title": "New billing address? Amazon wants a credit check before the next campaign",
           "summary": "German advertisers now have the rule in their own language: until two automatic checks clear, no ads can launch. What else moved across 12 Amazon help topics?",
           "source": "PPC Land",
           "when": "31 Dec 2026",
           "url": "https://ppc.land/new-billing-address-amazon-wants-a-credit-check-before-the-next-campaign/",
           "image": "https://ppc.land/content/images/2026/12/Parcel_inspection_on_table_01c6f5d4.jpg"
-        },
-        {
-          "title": "One sale, one ad: Amazon ranks which author campaign gets the credit",
-          "summary": "Audible sales stay out, Kindle+ audiobooks count, and some publisher ads get no credit for other books. December clicks still matter. Which ad wins the sale?",
-          "source": "PPC Land",
-          "when": "29 Dec 2026",
-          "url": "https://ppc.land/one-sale-one-ad-amazon-ranks-which-author-campaign-gets-the-credit/",
-          "image": "https://ppc.land/content/images/2026/12/Amazon_author_ads_credit_order_0bda2c63.jpg",
-          "status": "Earlier update"
         },
         {
           "title": "As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027",
@@ -248,21 +247,20 @@
           "image": "https://ppc.land/content/images/2026/12/Figure_looking_at_red_pointer_b0a26661.jpg"
         },
         {
+          "title": "From agent ads to human loyalty: Publishers make their 2027 bold calls",
+          "summary": "C-suite execs at WSJ, USA Today, Time, The Economist, The Guardian and more give their bold calls for 2027.",
+          "source": "Digiday",
+          "when": "1 Jan 2027",
+          "url": "https://digiday.com/media/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-calls/",
+          "image": "https://digiday.com/wp-content/uploads/sites/3/2026/01/split-audiences-digiday.jpg"
+        },
+        {
           "title": "Prompt Injection Accusation Hits Major Brand’s AI Agent File",
           "summary": "A major guitar brand pulled website instructions that told AI shopping agents to skip dealers and marketplaces. Some were written in the shopper's voice.",
           "source": "Search Engine Journal",
           "when": "24 Dec 2026",
           "url": "https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877/",
           "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/fender-guitar-headstock.jpg",
-          "status": "Earlier update"
-        },
-        {
-          "title": "Google Confirms Gemini Code Theft And Anti-Distillation Sampling",
-          "summary": "Google confirms the theft of AI model code and describes measures it takes to prevent the unauthorized replication of its AI capabilities.",
-          "source": "Search Engine Journal",
-          "when": "30 Dec 2026",
-          "url": "https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/",
-          "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-code-theft-702.jpg",
           "status": "Earlier update"
         }
       ]
@@ -367,6 +365,26 @@
     "title": "Summary — What’s Actually New",
     "intro": "Developments from the past week that more than one publisher covered.",
     "topics": [
+      {
+        "topic": "Google Ads certification rules and account pauses",
+        "status": "Cross-source coverage",
+        "common_context": "2 publishers covered this development.",
+        "unique_points": [
+          {
+            "source": "ContentGrip",
+            "when": "1 Jan 2027",
+            "point": "Google Ads certification rules and account pauses",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nSnlFS3d5aExEbEI3Nm8tOG9KOHdFMXVIZk9uVzVLNV9mY3JHQjVBZXFUdk1zNzNZN0Zoc2Z4MEpQaXhEaHZHMHc2Rm12SC1FT2tLTnZxNVgwUVJENUU0WFBjc3F3dy05OUJSUEx4VnlpQWpuc0diOA?oc=5"
+          },
+          {
+            "source": "Search Engine Journal",
+            "when": "31 Dec 2026",
+            "point": "Google Ads Expands Account Pauses For Missing Certification",
+            "url": "https://www.searchenginejournal.com/google-ads-expands-account-pausing-certification/603175/"
+          }
+        ],
+        "bottom_line": "Compare the sources before acting, because each may report different details."
+      },
       {
         "topic": "Gemini Can Now Pause Google Ads Campaigns and Edit Budgets",
         "status": "Cross-source coverage",

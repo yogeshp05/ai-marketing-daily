@@ -3,6 +3,14 @@
  "items": [
   {
    "platform": "Google Ads",
+   "title": "Google Ads certification rules and account pauses",
+   "source": "ContentGrip",
+   "official": false,
+   "date": "2027-01-01",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nSnlFS3d5aExEbEI3Nm8tOG9KOHdFMXVIZk9uVzVLNV9mY3JHQjVBZXFUdk1zNzNZN0Zoc2Z4MEpQaXhEaHZHMHc2Rm12SC1FT2tLTnZxNVgwUVJENUU0WFBjc3F3dy05OUJSUEx4VnlpQWpuc0diOA?oc=5"
+  },
+  {
+   "platform": "Google Ads",
    "title": "A $1.99 YouTube tip on an iPhone pays the creator 98 cents, lawsuit says",
    "source": "PPC Land",
    "official": false,
@@ -317,6 +325,14 @@
   },
   {
    "platform": "Google Ads",
+   "title": "Google Ads offers credits to advertisers launching their first Demand Gen campaign",
+   "source": "Search Engine Land",
+   "official": false,
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX09rNDFZWF9fUzREb3VhY2ozUlNwbEQ2REgyQTBxd3pieGM4aVdoZzZKN1lfWDJVbTVqT283d0JOUmlaZkQ1SmRvdWN0ZG5CNjN5YnlhdndtVE01ZFI4S3czd3JsLVppWjcya2lNUWpTdDVFNFpoWXBpRUxRQW16M0VTMTRTMUhlaWY3TFh2cXNYcjRtZVRSWGVLNW9SZTBfbTV1eXpCdElQSzE2VE1HWHpOOUVJZ2JRaUE?oc=5"
+  },
+  {
+   "platform": "Google Ads",
    "title": "About the Search insights report",
    "source": "Google Help",
    "official": true,
@@ -391,6 +407,14 @@
   },
   {
    "platform": "Google Ads",
+   "title": "Google Ads Highlights of 2026 - Accelerate with Google US",
+   "source": "Google Business Profile",
+   "official": false,
+   "date": "2026-12-06",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObURRR05QS3VrR21wbC1tX2dMYlFJSUlHTTBUVDZTMDVrWDZKOWZ6Z3YtUW5nSm9tYVBxSXBVOEVPWXlSUkNteVREZUlMNnlwbENpSFhKUnlRVUQwS1RtaUNFendUS2RyX0VmbEE4aXpheDloNGp5dFhPelBvOHdObm45cVJLTlpmeWZOOXhFaw?oc=5"
+  },
+  {
+   "platform": "Google Ads",
    "title": "Stay ahead of culture with YouTube Insights.",
    "source": "blog.google",
    "official": true,
@@ -430,6 +454,14 @@
    "official": false,
    "date": "2026-12-29",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQktyNkRNVElIUERVTkRsMmo4YjVDdXVBQ0FHRDUzN2VreHEtOGRiX2VZaGViX2EtU01WQmQ1VS03Sjc3VWF2bXhCY0FBbVBUckRNVW5tX1pudGVJWU1ZUFY1b2ZtcnprNnV6MmNnVDVvdTFkeWZiaDI5dDNjM2FPTThNQldFVGNCMGQ1ZVVMWFlPTTJJYUw4dWk2YUVNWlZ2d1h4aUR4VkI5bldkWWlPOU56dVZXdkc0QWd2VDNSZ0NHdzRRcW9odnZ1bGMxQWNNVTNRWVQzN0VVUWNxd0t1N1FmdFhwVXEtcWV4bg?oc=5"
+  },
+  {
+   "platform": "Microsoft Ads",
+   "title": "Advertisers Push Microsoft for Copilot Ad Spend Data as AI Placements Blend Into Campaigns",
+   "source": "Windows Forum",
+   "official": false,
+   "date": "2026-12-15",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR0t0WmY3SlduNE1XR2VMcXhfY0U2UWZFaVpEUFF4QWtZaVdINVJoMDRpN2FPVzZ2LWJFTXdxZl9oZkRaNG42Zmw2OENuQzhMMF91aW1QVHpUbEdmdVl5eXZQUzZaRFVhaFV6QjQ4VVJmMm1OM1lqUllrSDliVWxUcjVkUk5jMTIzdzJUcmNYWmNNc3Rxb3RiRllVbUtQTVpGY1IweWdOdXB1RzFoRW16TnhiZUV0Um9BSW8zVVVkOUstVm54dWdv?oc=5"
   },
   {
    "platform": "Microsoft Ads",
@@ -997,6 +1029,46 @@
   },
   {
    "platform": "Amazon Ads",
+   "title": "Amazon sets campaign health at 98% of budget spent, and keeps the gauge",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2027-01-01",
+   "url": "https://ppc.land/amazon-sets-campaign-health-at-98-of-budget-spent-and-keeps-the-gauge/",
+   "description": "Amazon Ads counts a flight as delivered in full at 98% of budget spent, while 13 pacing metrics leave its Reporting API. Request errors begin January 15, 2027.",
+   "image": "https://ppc.land/content/images/2027/01/amazon-campaign-health-98-percent-red-gauge-inside-cobalt-walls-tripod.jpg"
+  },
+  {
+   "platform": "Amazon Ads",
+   "title": "Amazon won't count a display ad on its store until half is on screen",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2027-01-01",
+   "url": "https://ppc.land/amazon-wont-count-a-display-ad-on-its-store-until-half-is-on-screen/",
+   "description": "Large desktop ads need just 30% in view, and a fraction of a second is enough. Amazon's wording takes the rule into its audited count. What else did it rewrite?",
+   "image": "https://ppc.land/content/images/2027/01/Red_panel_in_survey_hut_36dbcd73.jpg"
+  },
+  {
+   "platform": "Amazon Ads",
+   "title": "No grade, no sponsored ad: Amazon's new junk food rule for the UAE",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2027-01-01",
+   "url": "https://ppc.land/no-grade-no-sponsored-ad-amazons-new-junk-food-rule-for-the-uae/",
+   "description": "Food graded C, D or E loses sponsored ads in the UAE from today, and so do ads showing only a brand. Prime Video stays open. Why do UK rules run the other way?",
+   "image": "https://ppc.land/content/images/2027/01/Customs_barrier_with_parcel_tags_817d203f.jpg"
+  },
+  {
+   "platform": "Amazon Ads",
+   "title": "Some clicks on Amazon ads come too early to count. Nobody pays for them",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2027-01-01",
+   "url": "https://ppc.land/some-clicks-on-amazon-ads-come-too-early-to-count-nobody-pays-for-them/",
+   "description": "Half of a Sponsored Products ad must be on screen before a click can count in certain Amazon placements. Which placements, and how many clicks, is left unsaid.",
+   "image": "https://ppc.land/content/images/2027/01/Measuring_rod_on_hill_b2bbaad6.jpg"
+  },
+  {
+   "platform": "Amazon Ads",
    "title": "Amazon Report Card 2026: The store that shut out everyone’s bots but its own",
    "source": "Exchange4Media",
    "official": false,
@@ -1422,6 +1494,14 @@
    "official": false,
    "date": "2026-12-16",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS2tVeHR6VEs0QVl0XzlGMjZRRXp2U0E2b0RodG94M3ljaTNEQ0sxT3g2ZmlZSnlSeGFybDRjUG1Cak5Kck9ZcHVhcDZQZjdGaktQX0xPN1UxOGs5SFEzR0p3WHB3NHdTNVhVZzZDZW5jQVh6Ynk2b0dISDFzZ1N5TVRtLXpydUZxTTE3aldHMGxiYXNPaVRzeFZVUHhsWTVPSEE?oc=5"
+  },
+  {
+   "platform": "TikTok Ads",
+   "title": "Florida teen turns room into TikTok Times Square lined with advertising",
+   "source": "NewsBreak: Local News & Alerts",
+   "official": false,
+   "date": "2026-12-14",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWGNnRjJZWl9KSWF0b2hxUTJINVJlZm0wTVYtY3pVQkZld1ppZ01WSkFYT2NjUjk1N3E2ZHpNRDJxcmhpNGlVVzNQQnEtZnlXRjlrQUFQRkZOSXliU19ULTF0UTV1U2NBQ3R2YVByRy0xbjRxc2tDUFNuT1I3SVNualBWTmk1SjgwOTl2bF83Y3Z3eXpySUlBUG1xclo2LVY5NHgzM1RrN2FPa09HX1NfT2U5aGUxaWF2OXR4NXYxLXBabjNmM0FrZw?oc=5"
   },
   {
    "platform": "TikTok Ads",
@@ -1857,6 +1937,24 @@
   },
   {
    "platform": "AI & Agents",
+   "title": "From agent ads to human loyalty: Publishers make their 2027 bold calls",
+   "source": "Digiday",
+   "official": false,
+   "date": "2027-01-01",
+   "url": "https://digiday.com/media/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-calls/",
+   "description": "C-suite execs at WSJ, USA Today, Time, The Economist, The Guardian and more give their bold calls for 2027."
+  },
+  {
+   "platform": "AI & Agents",
+   "title": "Why indie agencies are handing over their operation to AI agents",
+   "source": "Digiday",
+   "official": false,
+   "date": "2027-01-01",
+   "url": "https://digiday.com/media-buying/why-indie-agencies-are-handing-over-their-operation-to-ai-agents/",
+   "description": "Smaller marketing agencies are throwing caution to the wind, by using AI agents to scale up their client rosters."
+  },
+  {
+   "platform": "AI & Agents",
    "title": "Businesses can now rename themselves in ChatGPT. Once every 60 days",
    "source": "PPC Land",
    "official": false,
@@ -2240,6 +2338,14 @@
   },
   {
    "platform": "AI & Agents",
+   "title": "Google forces outside AI agents onto its Workspace servers from February 1",
+   "source": "PPC Land",
+   "official": false,
+   "date": "2026-12-15",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVnZpYmRvdlRYMWFCOE81Y08wdXYzeElXRmpOQUFjUzlCZlhZU2twSkxSNWtyNGYzazUyaVdxcG9HaUxMQUNnejV4YXVObS1xWXJ2aEt0cFg1ZUxibXh3WG5RazdUc1ZmTnF6VUdqS3BPckw0NlAwS1I1eEJvaXRQTXFycUEyX01VVzlGcDhETmRpSmlHcjBZ?oc=5"
+  },
+  {
+   "platform": "AI & Agents",
    "title": "OpenAI reportedly taps Chinese ad agencies to sell ChatGPT ads abroad",
    "source": "MLQ.ai",
    "official": false,
@@ -2325,6 +2431,14 @@
    "official": true,
    "date": "2026-12-05",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5"
+  },
+  {
+   "platform": "AI & Agents",
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "source": "TechCrunch",
+   "official": false,
+   "date": "2026-12-05",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUW01N1BubkNRRHBqMVBmX001a0FmU1B1dFpFRVF1dHY2SHk5WkxMRjVTSkpTRDZLd1dUb2Q5WHg1cldtZk1BRHlESjdGMmxMeElmSkJIdE1mNXNvUTdHZ3R4ekJ3U0VUeFVWQWcySXhNY01CNnp6endfeWMyRVBsOTZxUWhPTUdCd3M1dGhKb0p6TnlVNUVSUk9lbllJN3g1WUMzQ0ZiMkdqTU4xNV83MHQxUlRERTBUeFZJMkl1RVk?oc=5"
   },
   {
    "platform": "AI & Agents",

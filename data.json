@@ -1,5 +1,5 @@
 {
-  "date": "1 January 2027",
+  "date": "2 January 2027",
   "lead": {
     "title": "No grade, no sponsored ad: Amazon's new junk food rule for the UAE",
     "deck": "Food graded C, D or E loses sponsored ads in the UAE from today, and so do ads showing only a brand. Prime Video stays open. Why do UK rules run the other way?",
@@ -29,7 +29,8 @@
           "source": "Search Engine Journal",
           "when": "31 Dec 2026",
           "url": "https://www.searchenginejournal.com/top-google-ads-updates-of-2026-you-need-to-revisit-for-2027/602039/",
-          "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-update.webp"
+          "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-update.webp",
+          "status": "Earlier update"
         },
         {
           "title": "Google Ads Expands Account Pauses For Missing Certification",
@@ -37,7 +38,8 @@
           "source": "Search Engine Journal",
           "when": "31 Dec 2026",
           "url": "https://www.searchenginejournal.com/google-ads-expands-account-pausing-certification/603175/",
-          "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/shutterstock_2425586877_1600x840-1-202.png"
+          "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/shutterstock_2425586877_1600x840-1-202.png",
+          "status": "Earlier update"
         },
         {
           "title": "Google Ads Can Now Separate New and Repeat Brand Searches",
@@ -112,7 +114,8 @@
           "source": "PPC Land",
           "when": "31 Dec 2026",
           "url": "https://ppc.land/new-billing-address-amazon-wants-a-credit-check-before-the-next-campaign/",
-          "image": "https://ppc.land/content/images/2026/12/Parcel_inspection_on_table_01c6f5d4.jpg"
+          "image": "https://ppc.land/content/images/2026/12/Parcel_inspection_on_table_01c6f5d4.jpg",
+          "status": "Earlier update"
         },
         {
           "title": "As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027",
@@ -135,15 +138,6 @@
           "when": "24 Dec 2026",
           "url": "https://digiday.com/marketing/tiktok-shop-looks-back-on-2026-and-sees-creators-everywhere/",
           "image": "https://digiday.com/wp-content/uploads/sites/3/2025/07/tiktok-jeans-digiday.png",
-          "status": "Earlier update"
-        },
-        {
-          "title": "Spider AF Adds TikTok Ads API Integration to Automate Audience Exclusions",
-          "summary": "",
-          "source": "The Courier-Journal",
-          "when": "18 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaEhkM3Jrd1B4OUFzbFd4NnM5cnBid0NnZnlBamttQ3BtTGVzaDBoU21MVno2RlBydjhUaURGTG5ZZExvcWExVDNwYVltOUYwMEhfNnY2SC1BYy10YzY5YVNlLUo1eXNMQ3l5cl9IVExVNkxqbGlKMmpLaGhEZXBQVzRxbTl2VGNnUl9DMktrV2UyNVBraUlpUFYya3NXQVdlbl8wMWxveW5KUmd4VTYzTy1FNDBHdGk3WFpDY1VpcEh3a1VvMG5rWFNRNXctdw?oc=5",
-          "image": "",
           "status": "Earlier update"
         }
       ]
@@ -244,7 +238,8 @@
           "source": "PPC Land",
           "when": "31 Dec 2026",
           "url": "https://ppc.land/businesses-can-now-rename-themselves-in-chatgpt-once-every-60-days/",
-          "image": "https://ppc.land/content/images/2026/12/Figure_looking_at_red_pointer_b0a26661.jpg"
+          "image": "https://ppc.land/content/images/2026/12/Figure_looking_at_red_pointer_b0a26661.jpg",
+          "status": "Earlier update"
         },
         {
           "title": "From agent ads to human loyalty: Publishers make their 2027 bold calls",
@@ -306,7 +301,8 @@
           "source": "PPC Land",
           "when": "31 Dec 2026",
           "url": "https://ppc.land/ecuador-puts-brain-data-off-limits-to-direct-marketing/",
-          "image": "https://ppc.land/content/images/2026/12/Objects_on_customs_inspection_table_aafdbc57.jpg"
+          "image": "https://ppc.land/content/images/2026/12/Objects_on_customs_inspection_table_aafdbc57.jpg",
+          "status": "Earlier update"
         },
         {
           "title": "Rival AI bots get WhatsApp for free in Turkey. Ordinary shops get a meter",

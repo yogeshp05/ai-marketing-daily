@@ -399,6 +399,26 @@
           }
         ],
         "bottom_line": "Compare the sources before acting, because each may report different details."
+      },
+      {
+        "topic": "Amazon Now Counts Store Ads Once Half Is on Screen",
+        "status": "Cross-source coverage",
+        "common_context": "2 publishers covered this development.",
+        "unique_points": [
+          {
+            "source": "www.thekeyword.co",
+            "when": "2 Jan 2027",
+            "point": "Amazon Now Counts Store Ads Once Half Is on Screen",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FdjhFeDZjRU9zSEVuOHVsd3A3bG1UU0ZMZzhhU1VZRjlfbjcxcnY2Tm9ReTVCYzFFSHNVMUVBY01hRTMtdXBzdzFsS0pYMWxPTHNaNHhJa0ZYQVU2N2ZIYkpFUWdvTDdzdW5KQUdCaWdrajBuMXc?oc=5"
+          },
+          {
+            "source": "PPC Land",
+            "when": "1 Jan 2027",
+            "point": "Amazon won't count a display ad on its store until half is on screen",
+            "url": "https://ppc.land/amazon-wont-count-a-display-ad-on-its-store-until-half-is-on-screen/"
+          }
+        ],
+        "bottom_line": "Compare the sources before acting, because each may report different details."
       }
     ]
   },
